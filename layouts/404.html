@@ -1,3 +1,8 @@
 {{ define "main" }}
-<script>document.body.classList.add('page-fullscreen');</script>
+  <section class="not-found" aria-labelledby="not-found-heading">
+    <p class="eyebrow">404 / Not found</p>
+    <h1 id="not-found-heading">This address has no current home.</h1>
+    <p>It may have belonged to an older version of the site.</p>
+    <a href="{{ "/" | relURL }}">Return to the index <span aria-hidden="true">&#8594;</span></a>
+  </section>
 {{ end }}

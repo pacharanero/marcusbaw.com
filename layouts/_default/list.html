@@ -1,23 +1,14 @@
 {{ define "main" }}
-<div class="container">
-  <div class="row">
-    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
-      <!-- Article List -->
-      <div class="mini-post-list">
-        {{ range .Pages.GroupByDate "2006" }}
-
-        <section class="">
-          <span class="fa listing-seperator">
-            <span class="tag-text">{{ .Key }}</span></span>
-            {{ range .Pages }}
-            {{ .Render "li" }}
-            {{ end }}
-        </section>
-        {{ end }}
-      </div>
-
+  <section class="prose">
+    <header>
+      <p class="eyebrow">Index</p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Content }}<div class="prose-body">{{ . }}</div>{{ end }}
+    </header>
+    <div class="page-list">
+      {{ range .Pages.ByDate.Reverse }}
+      <a href="{{ .RelPermalink }}"><span>{{ .Title }}</span><span aria-hidden="true">&#8594;</span></a>
+      {{ end }}
     </div>
-  </div>
-</div>
-
+  </section>
 {{ end }}

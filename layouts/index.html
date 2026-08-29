@@ -1,21 +1,76 @@
-{{ define "container" }}
-{{ $paginator := .Paginate .Site.RegularPages }}
-{{ range $paginator.Pages }}
-   {{ .Render "summary" }}
-{{ end }}
+{{ define "main" }}
+  <section class="intro" aria-labelledby="intro-heading">
+    <div class="intro-index" aria-hidden="true">
+      <span>MB</span>
+      <span>2026</span>
+    </div>
+    <div class="intro-copy">
+      <p class="eyebrow">Health / software / open work</p>
+      <h1 id="intro-heading">I work on the awkward bits between <em>health</em> and <em>software.</em></h1>
+      <p class="lede">My background spans clinical practice, software development, health informatics and community organising. I care about work that can be understood, questioned and improved by the people who use it.</p>
+    </div>
+    <aside class="intro-note" aria-label="About this site">
+      <p>This is a selective index, not a feed. The useful things have their own homes.</p>
+      <a href="#work">Start with the work <span aria-hidden="true">&#8595;</span></a>
+    </aside>
+  </section>
 
-{{ if or ($paginator.HasPrev) ($paginator.HasNext) }}
-<ul class="pager">
-  {{ if $paginator.HasPrev }}
-  <li class="previous">
-      <a href="{{ .Paginator.Prev.URL }}">&larr; Newer Posts</a>
-  </li>
-  {{ end }}
-  {{ if $paginator.HasNext }}
-  <li class="next">
-      <a href="{{ .Paginator.Next.URL }}">Older Posts &rarr;</a>
-  </li>
-  {{ end }}
-</ul>
-{{ end }}
+  <section class="work-section" id="work" aria-labelledby="work-heading">
+    <header class="section-heading">
+      <p class="eyebrow">Current map</p>
+      <h2 id="work-heading">Where the work lives</h2>
+      <p>Different work needs different homes. These are the places I currently point people.</p>
+    </header>
+    <ol class="work-list">
+      {{ range .Params.work }}
+      <li>
+        <a href="{{ .url }}">
+          <span class="work-number">{{ .number }}</span>
+          <span class="work-title">
+            <strong>{{ .name }}</strong>
+            <small>{{ .kind }}</small>
+          </span>
+          <span class="work-description">{{ .description }}</span>
+          <span class="arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </li>
+      {{ end }}
+    </ol>
+  </section>
+
+  <section class="ideas-section" id="ideas" aria-labelledby="ideas-heading">
+    <div class="ideas-intro">
+      <p class="eyebrow">In public</p>
+      <h2 id="ideas-heading">Longer conversations</h2>
+      <p>Ideas need more room than a profile biography. I use video, articles and talks to work through them properly.</p>
+    </div>
+    <div class="ideas-links">
+      {{ range .Params.editorial }}
+      <a href="{{ .url }}">
+        <strong>{{ .name }}</strong>
+        <span>{{ .description }}</span>
+        <span class="arrow" aria-hidden="true">&#8599;</span>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="elsewhere-section" id="elsewhere" aria-labelledby="elsewhere-heading">
+    <header class="section-heading">
+      <p class="eyebrow">Other coordinates</p>
+      <h2 id="elsewhere-heading">Elsewhere on the web</h2>
+    </header>
+    <div class="profile-list">
+      {{ range .Params.profiles }}
+      <a href="{{ .url }}">
+        <span>{{ .name }}</span>
+        <small>{{ .note }}</small>
+        <span class="arrow" aria-hidden="true">&#8599;</span>
+      </a>
+      {{ end }}
+    </div>
+    <div class="contact-note">
+      <p>Consultancy and delivery enquiries belong at <a href="https://bawmedical.co.uk/">Baw Medical</a>. For everything else, LinkedIn or Bluesky are the simplest public routes.</p>
+    </div>
+  </section>
 {{ end }}

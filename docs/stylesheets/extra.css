@@ -481,3 +481,12 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
 .mb-header-social .md-social__link:focus-visible {
   color: var(--mb-on-olive-muted);
 }
+
+/* First-slide image linking to a PDF deck, on talk pages without a web deck. */
+.md-typeset .deck-cover {
+  display: block;
+  width: 100%;
+  max-width: 40rem;
+  margin: 1.5rem 0;
+  border: 1px solid var(--mb-border);
+}

@@ -1,6 +1,13 @@
 ---
 title: "Rewired Health Developer Conference: introduction"
 description: "Opening slides for the first UK health developer conference: why it exists, the schedule and housekeeping."
+when: "2020"
+event: "Rewired Health Developer Conference 2020"
+nav_title: "Conference introduction (Rewired Dev Conf)"
+slides: https://pacharanero.github.io/2020-rewired-dev-conf-intro/
+pdf: rewired-dev-conf-intro.pdf
+tags:
+  - community
 ---
 
 # Rewired Health Developer Conference: introduction
@@ -15,4 +22,5 @@ Opening slides for the first UK health developer conference: why it exists, the 
 <iframe src="https://pacharanero.github.io/2020-rewired-dev-conf-intro/" title="Slides: Rewired Health Developer Conference: introduction" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
 </div>
 
+- Slides as PDF: [download](rewired-dev-conf-intro.pdf)
 - Slides source: [pacharanero/2020-rewired-dev-conf-intro](https://github.com/pacharanero/2020-rewired-dev-conf-intro)

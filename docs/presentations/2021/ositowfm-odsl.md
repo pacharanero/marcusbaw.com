@@ -1,6 +1,13 @@
 ---
 title: "Open source is the only way for medicine"
 description: "My talk on why open source is the only sustainable way to build software for medicine, given to the Open Data Saves Lives community."
+when: "2021"
+event: "Open Data Saves Lives"
+nav_title: "Open source for medicine (Open Data Saves Lives)"
+slides: https://pacharanero.github.io/2021-ositowfm-odsl/
+pdf: ositowfm-odsl.pdf
+tags:
+  - open-source
 ---
 
 # Open source is the only way for medicine
@@ -15,4 +22,5 @@ My talk on why open source is the only sustainable way to build software for med
 <iframe src="https://pacharanero.github.io/2021-ositowfm-odsl/" title="Slides: Open source is the only way for medicine" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
 </div>
 
+- Slides as PDF: [download](ositowfm-odsl.pdf)
 - Slides source: [pacharanero/2021-ositowfm-odsl](https://github.com/pacharanero/2021-ositowfm-odsl)

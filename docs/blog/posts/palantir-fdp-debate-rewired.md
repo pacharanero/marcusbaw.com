@@ -3,12 +3,8 @@ date: 2023-09-21
 slug: palantir-fdp-debate-rewired
 description: Part One of the Palantir FDP Debate, held at the Digital Health Rewired conference in London
 tags:
-  - palantir
-  - federated-data-platform
-  - digital-health
-  - nhs
-  - webinar
-  - article
+  - health-data
+  - nhs-it
 ---
 
 # Palantir FDP Debate @ Rewired

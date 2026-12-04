@@ -1,0 +1,119 @@
+#!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Marcus Baw
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Create a talk page with the standard front matter and layout, optionally
+# register its short URL, then run s/sync-talks so the year page, the
+# Presentations index and the nav pick it up.
+#
+#   s/new-talk 2027 digital-pews-rewired \
+#     --title "Digital PEWS: one year on" --when "12 March 2027" --date 2027-03-12 \
+#     --event "Digital Health Rewired 2027" --location London \
+#     --slides https://ohtf.github.io/rewired2027/ --short pews27 \
+#     --nav "Digital PEWS one year on (Rewired)" --tag child-health --tag open-source
+#
+# Then write the summary paragraph in the new page. Python rather than Bash
+# because it edits YAML and Markdown; see s/sync-talks.
+
+import argparse
+import pathlib
+import re
+import subprocess
+import sys
+
+ROOT = pathlib.Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip())
+# Top-level names a short URL must never take (spec/site.md, Short URLs).
+RESERVED = {
+    "cv", "blog", "presentations", "projects", "publications", "media", "making", "music", "tags",
+    "assets", "search", "stylesheets", "feed_rss_created.xml", "feed_rss_updated.xml",
+    "feed_json_created.json", "feed_json_updated.json", "rss.xsl", "search.json", "sitemap.xml",
+    "redirect.json", "404.html", "CNAME", "about", "archive", "posts", "_posts", "categories",
+    "series", "page",
+}
+SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+
+
+def q(value):
+    return '"' + value.replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Create a talk page and register it.")
+    ap.add_argument("year", type=int)
+    ap.add_argument("slug")
+    ap.add_argument("--title", required=True)
+    ap.add_argument("--when", required=True, help='as shown on the page, eg "12 March 2027" or "2027"')
+    ap.add_argument("--date", help="YYYY-MM-DD, when the exact date is known")
+    ap.add_argument("--event")
+    ap.add_argument("--location")
+    ap.add_argument("--slides", help="URL of the deck in its own repository")
+    ap.add_argument("--short", help="short URL name, eg pews for marcusbaw.com/pews")
+    ap.add_argument("--nav", help="short title for the sidebar; defaults to the title")
+    ap.add_argument("--tag", action="append", default=[], help="a tag from tags_allowed in mkdocs.yml")
+    args = ap.parse_args()
+
+    if not SLUG.match(args.slug):
+        sys.exit("slug must be lowercase letters, digits and single hyphens")
+    page = ROOT / "docs/presentations" / str(args.year) / f"{args.slug}.md"
+    if page.exists():
+        sys.exit(f"{page.relative_to(ROOT)} already exists")
+
+    mkdocs = ROOT / "mkdocs.yml"
+    config = mkdocs.read_text()
+    allowed = re.search(r"tags_allowed:\n((?:        - .*\n)+)", config)
+    allowed = {t.strip()[2:] for t in allowed.group(1).splitlines()} if allowed else set()
+    unknown = [t for t in args.tag if t not in allowed]
+    if unknown:
+        sys.exit(f"unknown tags {unknown}; allowed: {sorted(allowed)}")
+
+    if args.short:
+        if args.short in RESERVED or not SLUG.match(args.short):
+            sys.exit(f"short URL '{args.short}' is reserved or not a valid name")
+        if re.search(rf"^\s+{re.escape(args.short)}\.md:", config, re.M):
+            sys.exit(f"short URL '{args.short}' is already taken")
+        if not args.slides:
+            sys.exit("--short needs --slides: a short URL opens the deck")
+        marker = "        # Pages from the 2023 Hugo site"
+        if marker not in config:
+            sys.exit("could not find where to add the short URL in mkdocs.yml")
+        config = config.replace(marker, f"        {args.short}.md: {args.slides}\n{marker}", 1)
+        mkdocs.write_text(config)
+
+    fm = ["---", f"title: {q(args.title)}", 'description: "One sentence summary of the talk."']
+    if args.date:
+        fm.append(f"date: {args.date}")
+    fm.append(f"when: {q(args.when)}")
+    if args.event:
+        fm.append(f"event: {q(args.event)}")
+    if args.location:
+        fm.append(f"location: {q(args.location)}")
+    fm.append(f"nav_title: {q(args.nav or args.title)}")
+    if args.slides:
+        fm.append(f"slides: {args.slides}")
+    if args.short:
+        fm.append(f"short_url: {args.short}")
+    if args.tag:
+        fm.append("tags:")
+        fm += [f"  - {t}" for t in args.tag]
+    fm.append("---")
+
+    where = ", ".join(x for x in [args.event, args.location] if x)
+    body = [f"# {args.title}", "", f"**{args.when}**" + (f", {where}." if where else "."), "",
+            "One paragraph summarising the talk.", ""]
+    if args.slides:
+        body += [f"[Open slides]({args.slides}){{ .md-button .md-button--primary }}"
+                 + (f" Short URL: `marcusbaw.com/{args.short}`" if args.short else ""), "",
+                 '<div class="deck-embed" markdown>',
+                 f'<iframe src="{args.slides}" title="Slides: {args.title}" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>',
+                 "</div>", ""]
+    else:
+        body += ["- Slides: not online yet", ""]
+
+    page.parent.mkdir(parents=True, exist_ok=True)
+    page.write_text("\n".join(fm) + "\n\n" + "\n".join(body))
+    print(f"created {page.relative_to(ROOT)}")
+    subprocess.run([str(ROOT / "s/sync-talks")], check=True)
+
+
+if __name__ == "__main__":
+    main()

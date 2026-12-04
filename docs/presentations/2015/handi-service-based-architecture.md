@@ -1,6 +1,13 @@
 ---
 title: "Small services and progress"
 description: "Progress is making difficult things less difficult."
+when: "2015"
+event: "EHI Live 2015, HANDI stand"
+nav_title: "Small services and progress (EHI Live 2015)"
+slides: https://pacharanero.github.io/2015-letsmakeehealthservices/
+pdf: handi-service-based-architecture.pdf
+tags:
+  - interoperability
 ---
 
 # Small services and progress
@@ -15,4 +22,5 @@ Progress is making difficult things less difficult. Health IT is hard, and no mo
 <iframe src="https://pacharanero.github.io/2015-letsmakeehealthservices/" title="Slides: Small services and progress" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
 </div>
 
+- Slides as PDF: [download](handi-service-based-architecture.pdf)
 - Slides source: [pacharanero/2015-letsmakeehealthservices](https://github.com/pacharanero/2015-letsmakeehealthservices)

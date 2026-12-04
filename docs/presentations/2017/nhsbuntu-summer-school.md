@@ -1,6 +1,14 @@
 ---
 title: "NHSbuntu: an operating system for the NHS"
 description: "NHSbuntu, the open source desktop operating system for the NHS, presented at the 2017 Summer School."
+when: "2017"
+event: "Summer School 2017"
+nav_title: "NHSbuntu (Summer School)"
+slides: https://pacharanero.github.io/2017-nhsbuntu-summerschool/
+pdf: nhsbuntu-summer-school.pdf
+tags:
+  - open-source
+  - nhs-it
 ---
 
 # NHSbuntu: an operating system for the NHS
@@ -15,4 +23,5 @@ NHSbuntu, the open source desktop operating system for the NHS, presented at the
 <iframe src="https://pacharanero.github.io/2017-nhsbuntu-summerschool/" title="Slides: NHSbuntu: an operating system for the NHS" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
 </div>
 
+- Slides as PDF: [download](nhsbuntu-summer-school.pdf)
 - Slides source: [pacharanero/2017-nhsbuntu-summerschool](https://github.com/pacharanero/2017-nhsbuntu-summerschool)

@@ -2,12 +2,8 @@
 date: 2023-09-20
 description: NHS England Federated Data Platform debate 'Part Deux'
 tags:
-  - palantir
-  - federated-data-platform
-  - digital-health
-  - nhs
-  - webinar
-  - article
+  - health-data
+  - nhs-it
 ---
 
 # FDP Palantir Debate Part 2

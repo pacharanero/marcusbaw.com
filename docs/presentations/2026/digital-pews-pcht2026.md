@@ -2,6 +2,16 @@
 title: Open source is the only way you'll get digital PEWS charts everywhere
 description: Why open source is the only practical way to get standard digital PEWS charts into every NHS system. PCHT 2026, Sheffield.
 date: 2026-12-03
+when: "3 December 2026"
+event: "RCPCH Paediatric Clinical Health Technology conference (PCHT 2026)"
+location: "Sheffield"
+nav_title: "Digital PEWS everywhere (PCHT 2026)"
+slides: https://ohtf.github.io/pcht2026/
+short_url: pews
+tags:
+  - child-health
+  - open-source
+  - clinical-safety
 ---
 
 # Open source is the only way you'll get digital PEWS charts everywhere

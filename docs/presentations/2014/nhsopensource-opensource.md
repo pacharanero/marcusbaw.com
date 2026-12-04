@@ -1,6 +1,12 @@
 ---
 title: "#whyopensource"
 description: "The first version of my talk making the case for open source in medicine."
+when: "2014"
+nav_title: "#whyopensource (2014)"
+slides: https://pacharanero.github.io/2014-nhsopensource-opensource/
+pdf: nhsopensource-opensource.pdf
+tags:
+  - open-source
 ---
 
 # #whyopensource
@@ -15,4 +21,5 @@ The first version of my talk making the case for open source in medicine.
 <iframe src="https://pacharanero.github.io/2014-nhsopensource-opensource/" title="Slides: #whyopensource" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
 </div>
 
+- Slides as PDF: [download](nhsopensource-opensource.pdf)
 - Slides source: [pacharanero/2014-nhsopensource-opensource](https://github.com/pacharanero/2014-nhsopensource-opensource)

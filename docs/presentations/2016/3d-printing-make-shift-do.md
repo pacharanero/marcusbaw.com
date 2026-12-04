@@ -1,6 +1,11 @@
 ---
 title: "3D design and printing"
 description: "An introduction to 3D design and printing: what it is for, the stages from CAD design to printed object, and the tools to use."
+when: "2016"
+event: "Make Shift Do, Leigh Hackspace"
+nav_title: "3D design and printing (Make Shift Do)"
+tags:
+  - community
 ---
 
 # 3D design and printing

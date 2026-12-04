@@ -2,6 +2,15 @@
 title: "Open source is the only way for medicine"
 description: "An updated version of my long-running talk: why open source is the only way for the NHS to avoid procurement death, and what open source actually means for health software."
 date: 2024-12-18
+when: "18 December 2024"
+event: "Let's Do Digital Christmas webinar 2024"
+nav_title: "Open source for medicine (Let's Do Digital)"
+slides: https://pacharanero.github.io/2024-ositowfm-lets-do-digital/
+pdf: ositowfm-lets-do-digital.pdf
+recording: https://www.youtube.com/live/UwVBfJrRSss
+tags:
+  - open-source
+  - nhs-it
 ---
 
 # Open source is the only way for medicine
@@ -16,5 +25,6 @@ An updated version of my long-running talk: why open source is the only way for 
 <iframe src="https://pacharanero.github.io/2024-ositowfm-lets-do-digital/" title="Slides: Open source is the only way for medicine" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
 </div>
 
+- Slides as PDF: [download](ositowfm-lets-do-digital.pdf)
 - Slides source: [pacharanero/2024-ositowfm-lets-do-digital](https://github.com/pacharanero/2024-ositowfm-lets-do-digital)
 - Recording: [Watch on YouTube](https://www.youtube.com/live/UwVBfJrRSss)

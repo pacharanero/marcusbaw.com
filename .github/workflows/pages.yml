@@ -1,13 +1,35 @@
-# Builds the Hugo source and deploys the generated site to GitHub Pages.
-# Repository prerequisite: Settings -> Pages -> Source must be "GitHub Actions".
+# SPDX-FileCopyrightText: 2026 Marcus Baw
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Builds marcusbaw.com with Zensical and deploys it to GitHub Pages.
+#
+# Method: artifact-based deploy (actions/upload-pages-artifact +
+# actions/deploy-pages). The built site is handed straight to GitHub's Pages
+# servers as a workflow artifact - there is no `gh-pages` branch.
+#
+# Repo prerequisites (one-off, already set):
+#   - Settings -> Pages -> Source: "GitHub Actions".
+#   - Settings -> Pages -> Custom domain: marcusbaw.com (matches docs/CNAME),
+#     with "Enforce HTTPS" ticked.
+#
+# Action SHAs were verified against each action's latest release on
+# 2026-12-04 and carry the matching `# vX.Y.Z` comment per house style.
 
 name: pages
 
 on:
   push:
     branches:
-      - main
       - live
+      - main
+    # Only rebuild when something the site depends on has changed.
+    paths:
+      - "docs/**"
+      - "overrides/**"
+      - "mkdocs.yml"
+      - "requirements.txt"
+      - "s/build"
+      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
@@ -25,15 +47,22 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: peaceiris/actions-hugo@2752ce1d29631191ea3f27c23495fa06139a5b78 # v3.2.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          hugo-version: "0.165.0"
-          extended: true
+          python-version: "3.x"
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
-      - run: s/build
+      - run: echo "cache_id=$(date --utc '+%V')" >> "$GITHUB_ENV"
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          key: zensical-${{ env.cache_id }}
+          path: ~/.cache
+          restore-keys: |
+            zensical-
+      - run: pip install -r requirements.txt
+      - run: s/build --strict
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
-          path: public
+          path: site
 
   deploy:
     name: Deploy to GitHub Pages
@@ -47,4 +76,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@cd2ce8fcbc39b97be8ca5fce6e763baed58fa128 # v5.0.0
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

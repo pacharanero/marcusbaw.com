@@ -10,6 +10,7 @@ The first release replaces the 2023 Hugo site with a landing page, the CV, the t
 2. [ubiquitous-language.md](ubiquitous-language.md) - the terms to use for talks, decks and URLs.
 3. [content-inventory.md](content-inventory.md) - what exists today and where it lives.
 4. [forum-migration.md](forum-migration.md) - every bawmedical.co.uk topic that moves here, its target section and its migration state.
+   [other-writing.md](other-writing.md) - writing elsewhere (Medium, Hashnode, Open Health Hub) and what moves here.
 5. [roadmap.md](roadmap.md) - the work queue, with stable `R` codes.
 6. [queries.md](queries.md) - open questions that need Marcus's decision, with recommendations.
 

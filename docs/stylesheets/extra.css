@@ -444,3 +444,40 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------------------------------------------------------------------------
+ * Profile links in the header (overrides/partials/header.html)
+ * ------------------------------------------------------------------------ */
+
+.md-header__source.mb-header-social {
+  display: flex;
+  align-items: center;
+  width: auto;
+  margin-left: 0.6rem;
+}
+
+.mb-header-social .md-social {
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  gap: 0;
+}
+
+.mb-header-social .md-social__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mb-header-social .md-social__link svg {
+  vertical-align: middle;
+}
+
+[data-md-color-scheme] .mb-header-social .md-social__link {
+  color: var(--mb-on-olive);
+}
+
+.mb-header-social .md-social__link:hover,
+.mb-header-social .md-social__link:focus-visible {
+  color: var(--mb-on-olive-muted);
+}

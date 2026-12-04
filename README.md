@@ -1,27 +1,55 @@
 # marcusbaw.com
 
-Marcus Baw's personal Hugo site, based on the design introduced by Anchit Chandran in 2023.
+Marcus Baw's personal website: CV, presentations, media appearances and blog, at <https://marcusbaw.com/>.
 
-## Development
+[![ci](https://github.com/pacharanero/marcusbaw.com/actions/workflows/ci.yml/badge.svg)](https://github.com/pacharanero/marcusbaw.com/actions/workflows/ci.yml)
+[![pages](https://github.com/pacharanero/marcusbaw.com/actions/workflows/pages.yml/badge.svg)](https://github.com/pacharanero/marcusbaw.com/actions/workflows/pages.yml)
+[![Licence: CC BY-SA 4.0](https://img.shields.io/badge/Licence-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
-Install [Hugo Extended 0.165.0](https://github.com/gohugoio/hugo/releases/tag/v0.165.0), then run:
+![The marcusbaw.com home page: a portrait photo of Marcus Baw beside his name, role and links to his presentations and CV, on an olive and beige page.](img/home-page.webp)
+
+## Quick start
+
+Prerequisites: Python 3.11 or later, and Git.
 
 ```sh
-s/serve
+git clone https://github.com/pacharanero/marcusbaw.com.git
+cd marcusbaw.com
+python3 -m venv .venv
+./.venv/bin/pip install -r requirements.txt
+s/docs
 ```
 
-Open <http://localhost:1313/>. Build the production site into the ignored `public/` directory with:
+`s/docs` serves the site with live reload on the first free port from 8000 and opens it in your browser.
+
+## What it is
+
+A [Zensical](https://zensical.org/) site that is the canonical home for Marcus's personal content. It replaces the 2023 Hugo site, and over time takes over the personal archive now on the [Baw Medical forum](https://bawmedical.co.uk/). Slide decks are not stored here: each deck lives in its own repository, and the site gives every talk a page that embeds the deck, plus a short URL such as [`marcusbaw.com/pews`](https://marcusbaw.com/pews) that opens it full screen.
+
+The design and the plan are in [spec/](spec/README.md).
+
+## Layout
+
+- `docs/` - site content in Markdown, plus `assets/` (photo, logo, self-hosted Oswald font) and `stylesheets/` (brand tokens and styles).
+- `overrides/` - theme overrides: the home page template and social preview tags.
+- `mkdocs.yml` - Zensical configuration, navigation, and redirects for short URLs and old Hugo URLs.
+- `s/` - `s/docs` (serve), `s/build` (build into `site/`) and `s/check-docs-nav` (nav check).
+- `spec/` - specification, roadmap, open questions and the forum migration inventory.
+
+## Checks and deployment
 
 ```sh
-s/build
+s/check-docs-nav
+s/build --strict
+reuse lint
 ```
 
-## Deployment
+CI (`.github/workflows/ci.yml`) runs the nav check, a strict build, REUSE compliance and [zizmor](https://zizmor.sh/) on every push and pull request. `.github/workflows/pages.yml` builds and deploys the site to GitHub Pages on pushes to `live`. The custom domain is `marcusbaw.com`; GitHub redirects `www` to it. The `_atproto.marcusbaw.com` DNS TXT record verifies the [`@marcusbaw.com`](https://bsky.app/profile/marcusbaw.com) Bluesky handle and must be kept.
 
-`.github/workflows/pages.yml` builds and deploys the site to GitHub Pages on pushes to `main` or `live`. GitHub repository settings must use **Settings -> Pages -> Source: GitHub Actions**.
+## Contributing
 
-The Pages custom domain is `marcusbaw.com`; GitHub manages the deployment certificate and redirects `www` to the apex. Preserve the `_atproto.marcusbaw.com` TXT record with value `did=did:plc:zmd7o24k5bdpnwwkk7qrufd7` because it verifies the [`@marcusbaw.com`](https://bsky.app/profile/marcusbaw.com) Bluesky handle.
+This is a personal site, so outside contributions are not expected, but corrections are welcome as issues. Agents should start at [agent-instructions.md](agent-instructions.md). Report security problems as described in [SECURITY.md](SECURITY.md).
 
-## Baseline
+## Licence
 
-The design and content structure were restored from commit `d6daa2d`, the final 2023 version before the temporary 2026 holding page. The copied Puppet/Hux theme, Bootstrap, jQuery, Font Awesome, search code, StaticCMS configuration, copy, and public profile links are retained as an explicit migration baseline and require review before being treated as current.
+Everything in this repository, including content, templates, styles and scripts, is licensed [CC BY-SA 4.0](LICENSE), copyright Marcus Baw. The self-hosted Oswald font is by The Oswald Project Authors under the [SIL Open Font License 1.1](docs/assets/fonts/oswald/OFL.txt). Talk pages embed decks from other repositories, which keep their own licences.

@@ -1,0 +1,13 @@
+---
+title: "Clinical Software Usability Survey project"
+description: "The Clinical Software Usability Survey: collecting NHS clinicians' ratings of their clinical systems through the CCIO and Health CIO networks and Digital Health Intelligence."
+date: 2015-11-03
+---
+
+# Clinical Software Usability Survey project
+
+**3 November 2015**, EHI Live 2015. With Jon Hoeksma and Joe McDonald.
+
+The Clinical Software Usability Survey: collecting NHS clinicians' ratings of their clinical systems through the CCIO and Health CIO networks and Digital Health Intelligence.
+
+- Slides: not online yet

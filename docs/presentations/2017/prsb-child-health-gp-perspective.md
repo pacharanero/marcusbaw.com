@@ -1,0 +1,18 @@
+---
+title: "A GP perspective on child health events"
+description: "What child health events, research and public health look like from general practice, for the PRSB's child health records standards work."
+---
+
+# A GP perspective on child health events
+
+**2017**, Professional Record Standards Body, child health project.
+
+What child health events, research and public health look like from general practice, for the PRSB's child health records standards work.
+
+[Open slides](https://pacharanero.github.io/prsb-child-health-gp-perspective/){ .md-button .md-button--primary }
+
+<div class="deck-embed" markdown>
+<iframe src="https://pacharanero.github.io/prsb-child-health-gp-perspective/" title="Slides: A GP perspective on child health events" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
+</div>
+
+- Slides source: [pacharanero/prsb-child-health-gp-perspective](https://github.com/pacharanero/prsb-child-health-gp-perspective)

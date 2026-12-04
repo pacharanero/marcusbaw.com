@@ -11,6 +11,11 @@
 -#}
 {% extends "main.html" %}
 
+{#- The page title would otherwise repeat the site name. -#}
+{% block htmltitle %}
+  <title>{{ config.site_name }}</title>
+{% endblock %}
+
 {% block tabs %}
   {{ super() }}
   {% set intro = page.meta.intro %}

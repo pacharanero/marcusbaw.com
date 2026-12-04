@@ -48,3 +48,40 @@ The forum topics move by section. Presentations from the forum join their year i
 - [ ] **R32 - Making and music.** `/making/` and `/music/` from the forum items marked `Making` and `Music`.
 - [ ] **R33 - Retire script.** `s/retire-forum-topic` using the Discourse API, with the API key read from the environment, never committed. Dry run by default: it lists each topic, re-checks for replies from anyone other than Marcus, and shows the permalink it would create. `--apply` deletes the topic (or closes it and adds the pointer note, if it has outside replies) and creates the permalink.
 - [ ] **R34 - Retire forum copies.** In batches approved by Marcus, starting with the CV topics: run R33 for every `migrated` topic, check each old URL in a browser, mark the topic `retired` in `forum-migration.md`, and update the emptied category descriptions.
+
+## House-Style Audit
+
+Audit date: 2026-12-04
+
+Standards reviewed: `AGENTS.md`, `new-repos.md`, `agents.md`, `security.md`, `licensing.md`, `scripts.md`, `repo-presentation.md`, `docs.md`, `specs.md`, `ci.md`, `dependencies.md`, `commits.md`, `ui.md`, `design.md`, `writing.md`, `private-workspace.md` and `publicity.md`.
+
+Strongest compliant patterns: a spec folder with stable `R` and `Q` codes; thin `AGENTS.md` and `CLAUDE.md` pointing at `agent-instructions.md`; Zensical with no MkDocs or Material leftovers; every action SHA-pinned and checked against its latest release; CI running the nav check, a strict build, REUSE and zizmor; Dependabot with cooldown and grouping; full REUSE compliance; self-hosted fonts; axe-core reporting no WCAG 2.2 AA violations on every page in both schemes at phone and desktop widths.
+
+### P1 - Safety, Supply Chain, Release, And CI
+
+- [ ] **HS-1 - Protect `live` at the Solo tier.** `live` had no branch protection or ruleset. `ci.md` requires required CI checks and blocks on force-push and deletion, with direct pushes still allowed for a solo maintainer. Done when one ruleset blocks deletion and non-fast-forward pushes on `live` with no bypass, and a second requires the `Site builds`, `REUSE compliance` and `GitHub Actions security` checks with a repository-admin bypass so Marcus can still push directly.
+- [ ] **HS-2 - Turn on secret scanning and push protection.** The repository's `security_and_analysis` settings show both disabled; they are free for public repositories. `security.md` treats a committed secret as compromised. Done when both show `enabled`.
+
+### P2 - Workflow And Standards
+
+- [ ] **HS-3 - Fix the GitHub repository metadata.** The description still reads "DEPRECATED- old website, now mostly replicated on bawmedical.co.uk", the website field points at bawmedical.co.uk, and there are no topics. `repo-presentation.md` wants the description to match the README one-liner and the docs site linked. Done when the description matches `README.md`, the website is `https://marcusbaw.com/`, and 3-8 topics are set.
+- [ ] **HS-4 - Enable private vulnerability reporting.** `SECURITY.md` tells reporters to use it, but it is off. Done when the repository's private vulnerability reporting setting is enabled.
+- [ ] **HS-5 - Delete head branches automatically.** `deleteBranchOnMerge` is `false`. `new-repos.md` step 8 requires it. Done when `gh repo view pacharanero/marcusbaw.com --json deleteBranchOnMerge` returns `true`.
+- [ ] **HS-6 - Match the local directory to the repository name.** The working copy is `marcusbaw.com-website` but the repository is `pacharanero/marcusbaw.com`. `new-repos.md` asks for them to match. Done when one is renamed to match the other (renaming the local directory is the cheaper change).
+
+### P3 - Polish And Future Enforcement
+
+- [ ] **HS-7 - Set a social preview image.** No custom social preview is set for the repository. `repo-presentation.md` asks for a 1200x630 PNG. GitHub has no API for this, so it is a manual upload under Settings. Done when shared links to the repository show a site-branded card.
+- [ ] **HS-8 - Choose the brand mark.** `docs/assets/mb-mark.svg` is a placeholder "MB" monogram made without the `designer` companion repository, which was not checked out. `design.md` asks for candidates compared at favicon size and in monochrome, with the chosen vector master and the reason kept. Done when Marcus has picked a mark from compared candidates and the reason is recorded in `spec/site.md`.
+- [x] **HS-9 - Add opt-in local hooks.** There is no `.githooks/` or `s/install-hooks`. `scripts.md` and `ci.md` encourage a pre-commit hook running the same fast checks as CI. Done when `s/install-hooks` sets `core.hooksPath=.githooks` and the pre-commit hook runs `s/check-docs-nav` and `reuse lint`.
+
+Deliberate exceptions, recorded so later audits do not reopen them:
+
+- The default branch is `live`, not `main` (`spec/site.md`, Stack).
+- Code, templates and styles are CC-BY-SA-4.0 rather than a separate software licence (`spec/site.md`, Licensing).
+- The deploy workflow keeps its existing name, `pages.yml`, as `docs.md` allows.
+- No `CONTRIBUTING.md`, code of conduct or issue templates: this is a personal site that does not seek contributions.
+- No `repo_url` header link: the footer links to the source instead, so the personal site does not look like project documentation.
+- Link checking and the size budget check are tracked as R26, not as audit items.
+
+Not applicable: `rust-cli.md`, `testing.md`, `distribution.md`, `library-extraction.md`, `mcp.md`, `tauri-gui.md`, `skills.md`, `clinical-safety.md` (the site has no clinical logic), and `presentations.md` for this repository itself (decks live in their own repositories).

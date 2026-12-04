@@ -28,6 +28,7 @@ This file is the entry point for AI coding agents. Read it before changing anyth
 - `s/docs` - serve the site locally with live reload and open the browser.
 - `s/build` - build into `site/`, exactly as CI does (`s/build --strict` turns warnings into errors).
 - `s/check-docs-nav` - fail on pages missing from the nav or nav entries with no page.
+- `s/install-hooks` - opt in to the pre-commit hook in `.githooks/`, which runs the nav check and `reuse lint`.
 
 First-time setup: `python3 -m venv .venv && ./.venv/bin/pip install -r requirements.txt`.
 

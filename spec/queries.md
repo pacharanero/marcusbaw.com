@@ -4,14 +4,7 @@ Open questions that need Marcus's decision. Each has a recommendation an agent m
 
 ## Open
 
-- **Q1 - Short URL form.** Options: `marcusbaw.com/<short>`, `marcusbaw.com/t/<short>`, or no short URLs (give out the deck repo's GitHub Pages URL). Recommendation: `marcusbaw.com/<short>`, with the reserved names list in `site.md`. It is the easiest to read aloud. Blocks R7.
-- **Q2 - Short URL target.** Should a short URL open the deck or the talk page? Recommendation: the deck, because the AV desk needs it and the audience usually wants the slides. The deck's final slide links to the talk page. Blocks R7.
-- **Q3 - Home for repo-less 2026 decks** (GitEHR pitch deck, NHS data centres, sct walkthrough). Options: site-owned decks in this repo, or one new deck repo each. Recommendation: site-owned decks. This tests "the site owns content", and short URLs give them AV-friendly addresses without separate repos. Blocks R8.
-- **Q4 - Which 2026 talks are public?** In particular the GitEHR pitch deck, which may be commercially sensitive, and the digital preservation deck, which looks undelivered. Blocks R6.
-- **Q5 - Missing talk details.** Event, date and location for the NHS data centres talk (24 February 2026?) and the sct walkthrough. Blocks R6.
-- **Q7 - Profile links.** Current Hugo links: GitHub, LinkedIn, Twitter (`marcus_baw`), Mastodon (`hachyderm.io/@marcus_baw`). Bluesky (`@marcusbaw.com`) is verified on this domain but not linked. Recommendation: GitHub, Bluesky, Mastodon, LinkedIn and Baw Medical; drop Twitter unless still used. Blocks R5.
-- **Q8 - Copyright holder and code licence.** Holder: `Marcus Baw` (personal) or `Marcus Baw and Baw Medical Ltd`. Content is CC-BY-SA-4.0. Templates, CSS and scripts need a licence choice. Recommendation: personal holder, since this is a personal site; Marcus chooses the code licence. Blocks R13.
-- **Q9 - CV details.** Keep the GMC and Irish Medical Council numbers and the contact email shown in the current forum CV? What has changed since September 2026 (for example the PCHT 2026 talk on 3 December 2026)? Blocks R14.
+- **Q7 - Mastodon and X handles.** The profile links are otherwise settled (see Resolved). Remaining: the exact Mastodon handle on `mastodon.social`, and confirmation that X is still `@marcus_baw` (the socials account inventory records a rejoin under the same handle on 17 October 2026). Blocks the footer links in R5.
 - **Q10 - Typos in the 2023 posts.** The Palantir post has typos ("irregulr", "lewith"). Fix them or keep the text as originally published? Recommendation: fix obvious typos and say so in the migration commit. Blocks R10.
 - **Q11 - User-site custom domain.** Revisit the rejected option in `site.md` of making this repo the `pacharanero` user site so every deck repo appears at `marcusbaw.com/<repo>/`? Recommendation: no, for the reasons given there. Recorded so the option is not rediscovered and adopted by accident.
 - **Q12 - Cutover timing.** When should the new site replace the Hugo site on `live`? Recommendation: as soon as the first-release definition of done in `site.md` is met, rather than waiting for more content. Blocks R12.
@@ -21,7 +14,17 @@ Open questions that need Marcus's decision. Each has a recommendation an agent m
 - **Q16 - Media tab.** One `Media` tab with Appearances and Press sections, or two tabs? Recommendation: one tab, because neither is large enough alone to justify a top-level tab, and eight tabs is already the limit for a phone menu. Blocks R31.
 - **Q17 - Making and music tab.** One tab holding both sections, or two tabs, and what label? Recommendation: one tab labelled "Making and music", last in the nav. Blocks R32.
 - **Q18 - Who runs the retire script.** The Discourse API key for bawmedical.co.uk gives admin rights. Recommendation: Marcus runs `s/retire-forum-topic --apply` himself after reviewing the agent's dry run, so the key never enters an agent session. Blocks R33 and R34.
+- **Q19 - Where PDFs of old decks live.** Old pptx and odp decks have no web home. Options: one deck repo per talk holding the PDF (consistent with Q3), one shared `pacharanero/old-decks` repo, or committed here under the talk's year as the one exception to "the site does not host decks". Recommendation: here, next to the talk page, because a PDF is a static document rather than a deck project, and dozens of single-file repos would be noise. Blocks the PDF step of R18.
 
 ## Resolved
 
 - **Q6 - Visual identity.** Resolved 4 December 2026: the site gets its own Marcus Baw identity, not the Solarized deck theme, and must look different from the OHTF site. Dusty earth tones with olive leading, plus aubergine, brown and burnt orange on beige; Oswald headings with a plain sans body; light and dark schemes following the system. Decks stay Solarized. Recorded in `site.md` under Visual identity.
+
+- **Q1 - Short URL form.** Resolved 4 December 2026: `marcusbaw.com/<short>`, checked against the reserved names list in `site.md`.
+- **Q2 - Short URL target.** Resolved 4 December 2026 by Marcus's Q3 answer ("a short URL link to them"): a short URL opens the deck. The talk page is the site's index entry for the talk and links to the same deck.
+- **Q3 - Where decks live.** Resolved 4 December 2026: decks stay where Marcus made them, in their own deck repos; the site links to them with short URLs and indexes them on talk pages. The site does not host decks, so R8 is dropped.
+- **Q4 - Which 2026 talks are public?** Resolved 4 December 2026: the GitEHR pitch deck is not public. The digital preservation deck stays out because it was not delivered.
+- **Q5 - Missing talk details.** Resolved 4 December 2026: the NHS data centres and `sct` walkthrough decks were never delivered, so they are not talks and have no talk pages.
+- **Q8 - Copyright holder and licence.** Resolved 4 December 2026: holder `Marcus Baw`; CC-BY-SA-4.0 for the whole repository, recorded in `site.md` under Licensing.
+- **Q9 - CV details.** Resolved 4 December 2026: keep the GMC and IMC numbers; contact email `marcus@marcusbaw.com`; the post-September 2026 changes are listed in `site.md` under CV.
+- **Q7 (part) - Profile links.** Resolved 4 December 2026: GitHub, LinkedIn, Bluesky, Mastodon (now on `mastodon.social`) and X, plus organisation links to OHTF, Koloki and Baw Medical. The handles still to confirm stay open as Q7.

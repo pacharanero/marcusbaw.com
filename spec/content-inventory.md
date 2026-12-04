@@ -26,6 +26,8 @@ What exists today and where it lives. The 2026 rows were checked on 4 December 2
 
 The forum's `cv` (3 topics), `blog` (40) and `marcus-baw` (73) categories move here in full. Every topic is listed, with its proposed target section and migration state, in [forum-migration.md](forum-migration.md). The `services` category (Contact, List of Baw Medical Discourses, Discourse Forums as a Service) is Baw Medical business and stays on the forum.
 
+Marcus's local `~/code/blog/published/` holds Markdown exports of 31 of the forum blog posts. The forum's `/raw/<id>` output stays the import source, because it is complete and current, but the local copies are useful for comparison. One local file, `pyenv-setup-on-linux-and-initial-virtualenv-creation.md`, matches no topic in the `blog` category; find out whether it was published elsewhere or unlisted before deciding whether it moves.
+
 ## 2026 talks
 
 The source material is in the presentations workspace, Marcus's local cloud-synced folder of decks. Its path contains a personal email address, so it is not recorded here; ask Marcus for it.
@@ -33,10 +35,10 @@ The source material is in the presentations workspace, Marcus's local cloud-sync
 | Workspace folder | Talk | Date | Event | Format | Current home | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | `2026-digital-pews-pcht2026` | Open Source Is The ONLY Way You'll Get Digital PEWS Charts Everywhere! | 2026-12-03 | RCPCH Paediatric Clinical Health Technology conference (PCHT 2026), Sheffield | Marp | Deck repo `ohtf/pcht2026`, live at <https://ohtf.github.io/pcht2026/> | OHTF-owned; stays there. PDF exists. Chart is pre-alpha; data synthetic. |
-| `2026-gitehr` | GitEHR pitch deck | 2026, unknown | Not a talk at a public event | Reveal.js, unpinned CDN, rebuilt from the original PDF; original in Google Slides | Local only, no repo | Q4: should a pitch deck be public? |
-| `2026-presentations/2026.02.24-nhs-data-centres.html` | NHS data centres | 2026-02-24 | Unknown | Single-file Reveal.js 5 | Local only, no repo | Page title is the placeholder "Deck". Q5. |
-| `2026-sct-walkthrough` | sct - SNOMED CT walkthrough | 2026, folder dated June | Unknown | Reveal.js 5.1.0 with Chart.js | Local only, no repo | Folder includes Puppeteer screenshot tooling and `node_modules`; copy only `presentation.html`, `styles.css` and assets. Q5. |
-| `2026-digital-preservation-in-healthcare` | Digital preservation in healthcare | Not delivered? | Possibly Digital Health Rewired or HETT | Reveal.js stub; title still "TITLE" | Deck repo `pacharanero/digital-preservation-in-healthcare`, Pages not published | Looks like a draft. Leave out until Marcus says it was delivered. |
+| `2026-gitehr` | GitEHR pitch deck | 2026, unknown | Not a talk at a public event | Reveal.js, unpinned CDN, rebuilt from the original PDF; original in Google Slides | Local only, no repo | Not public (Q4). Not on the site. |
+| `2026-presentations/2026.02.24-nhs-data-centres.html` | NHS data centres | 2026-02-24 | Unknown | Single-file Reveal.js 5 | Local only, no repo | Never delivered (Q5), so not a talk. Not on the site. |
+| `2026-sct-walkthrough` | sct - SNOMED CT walkthrough | 2026, folder dated June | Unknown | Reveal.js 5.1.0 with Chart.js | Local only, no repo | Never delivered (Q5), so not a talk. Not on the site. |
+| `2026-digital-preservation-in-healthcare` | Digital preservation in healthcare | Not delivered? | Possibly Digital Health Rewired or HETT | Reveal.js stub; title still "TITLE" | Deck repo `pacharanero/digital-preservation-in-healthcare`, Pages not published | Not delivered (Q4, Q5). Not on the site. |
 
 ## Earlier presentations
 

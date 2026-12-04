@@ -8,27 +8,27 @@ Work on a branch until R12. Pushing to `live` or `main` deploys the public site,
 
 - [ ] **R1 - Agent instructions.** Add `agent-instructions.md`, with thin `AGENTS.md` and `CLAUDE.md` pointers, per house-style `agents.md`. Cover read-first order (`spec/README.md` first), the validation commands (`s/build`, rendered checks), the rule that pushing to `live` or `main` deploys, and the rule against committing media or third-party material.
 - [ ] **R2 - Zensical scaffold.** On a working branch, add `mkdocs.yml`, a pinned `requirements.txt`, `docs/`, `docs/CNAME`, `docs/stylesheets/extra.css`, and new `s/serve` and `s/build`. Leave the Hugo files in place until R12. Add `site/` to `.gitignore`.
-- [ ] **R3 - Spike: decks, embeds and templates.** Prove with one real deck of each kind: (a) a site-owned HTML deck with assets copied verbatim into `site/` and served at `/presentations/2026/<slug>/slides/`; (b) an iframe embed of a cross-origin deck (`https://ohtf.github.io/pcht2026/`), including fullscreen and keyboard focus; (c) a top-level short URL from the `redirects` plugin that points to an external URL; (d) talk front matter rendered by a theme override, or by macros if overrides cannot do it; (e) whether the `exclude` plugin makes keeping decks inside `docs/` safe. Record the results in `site.md`.
+- [ ] **R3 - Spike: embeds and short URLs.** Prove with the PCHT 2026 deck: (a) an iframe embed of a cross-origin deck (`https://ohtf.github.io/pcht2026/`) inside a Markdown talk page, including the 16:9 frame, fullscreen and keyboard focus; (b) a top-level short URL from the `redirects` plugin that points to an external URL, opened in an ordinary browser. Record the results in `site.md`. (The earlier site-owned deck, template override and `exclude` checks were dropped when Q3 decided the site does not host decks.)
 - [ ] **R4 - Visual identity.** Implement the Marcus Baw identity from `site.md` (Visual identity): self-hosted Oswald in `fonts.css`, the light and dark token sets in `extra.css` mapped to Zensical's custom palette hooks, and the scheme toggle. Re-check every colour pair in the built site against WCAG 2.2 AA, in both schemes. Q6 is resolved.
-- [ ] **R5 - Home page.** Theme override without documentation sidebars, intro, photo, recent talks and profile links, as `site.md` describes. Depends on Q7 and Q13.
-- [ ] **R6 - Presentations section.** `/presentations/` index, the 2026 year page, and talk pages for every 2026 talk Marcus has cleared (Q4, Q5). Each page follows the talk front matter and content rules in `site.md`.
-- [ ] **R7 - Short URLs.** One short URL per 2026 talk, checked against the reserved names list, and tested in a browser. Depends on Q1 and Q2.
-- [ ] **R8 - Site-owned 2026 decks.** Import each repo-less 2026 deck that has been cleared into `decks/2026/<slug>/`: pin the Reveal.js CDN version, drop tooling and `node_modules`, and add a final slide linking to the talk page. Depends on Q3.
+- [ ] **R5 - Home page.** Theme override without documentation sidebars, intro, photo, recent talks, profile links and organisation links, as `site.md` describes. Depends on Q13 and the Mastodon handle in Q7.
+- [ ] **R6 - Presentations section.** `/presentations/` index, the 2026 year page, and talk pages for every 2026 talk Marcus has cleared (Q4, Q5). Each page follows the talk page rules in `site.md`. Q4 and Q5 are resolved: on current knowledge the only 2026 talk is the PCHT 2026 PEWS talk.
+- [ ] **R7 - Short URLs.** One short URL per 2026 talk, checked against the reserved names list, and tested in a browser. Q1 and Q2 are resolved.
+- [ ] **R8 - Site-owned 2026 decks.** Dropped: Q3 decided decks stay in their own repos, and the repo-less 2026 decks are either private or undelivered (Q4, Q5).
 - [ ] **R9 - CV page.** Migrate the forum CV (topic 12) to `docs/cv/index.md` without changing its content. Updates belong to R14.
 - [ ] **R10 - Blog.** Enable `blog` and `rss`, migrate the two 2023 posts, and add the Hugo redirects listed in `site.md`.
-- [ ] **R11 - Deploy workflow.** Switch `.github/workflows/pages.yml` from Hugo to Python and Zensical, with action SHAs revalidated. Confirm the deploy artifact contains `CNAME` and the copied decks.
+- [ ] **R11 - Deploy workflow.** Switch `.github/workflows/pages.yml` from Hugo to Python and Zensical, with action SHAs revalidated. Confirm the deploy artifact contains `CNAME`.
 - [ ] **R12 - Cutover.** With Marcus's approval: merge to `live`, then remove Hugo, Netlify and StaticCMS files, the vendored Bootstrap, jQuery and Glyphicons, `archetypes/`, `layouts/`, `resources/`, `theme.toml`, and `.hugo_build.lock`. Rewrite the README for the Zensical site. Then verify the definition of done in `site.md` against the live domain, including `www`, HTTPS and the Bluesky handle.
-- [ ] **R13 - Licensing.** Add `LICENSE`, `REUSE.toml`, SPDX headers on scripts and templates, the `mkdocs.yml` copyright line and a README licensing section. Depends on Q8.
+- [ ] **R13 - Licensing.** Add `LICENSE`, `REUSE.toml`, SPDX headers on scripts and templates, the `mkdocs.yml` copyright line and a README licensing section, as `site.md` (Licensing) records. Q8 is resolved.
 
 ## Phase 2 - growing the archive
 
-- [ ] **R14 - CV updates.** Bring the CV up to date with activity since September 2026. Needs Marcus's input (Q9).
+- [ ] **R14 - CV updates.** Bring the CV up to date with the changes listed in `site.md` (CV), and switch its contact email to `marcus@marcusbaw.com`. Q9 is resolved.
 - [ ] **R15 - Repoint forum CVs.** Superseded: the three CV topics are retired and redirected with everything else in R34, and the first R34 batch should be the CV topics.
 - [ ] **R16 - PDF CV.** Produce a downloadable PDF from the CV page with WeasyPrint or a print stylesheet.
 - [ ] **R17 - Tags.** Define a small agreed tag vocabulary (`tags_allowed`), add the `/tags/` index, and tag talks and posts.
-- [ ] **R18 - Earlier presentations, year by year.** Start with 2025 and work backwards. For each year: inventory the talks, check rights and patient data, write talk pages, export PDFs for pptx and odp decks, link recordings, and add short URLs only for talks that need them. Each year is a separate commit.
+- [ ] **R18 - Earlier presentations, year by year.** Start with 2025 and work backwards. For each year: inventory the talks, check rights and patient data, write talk pages, export PDFs for pptx and odp decks (home decided by Q19), link recordings, and add short URLs only for talks that need them. Each year is a separate commit.
 - [ ] **R19 - Decade grouping.** Once the Presentations sidebar holds more than about eight years, group the years into decades.
-- [ ] **R20 - New talk scaffold.** Add `s/new-talk <year> <slug>` to create a talk page with the standard front matter and register its short URL.
+- [ ] **R20 - New talk scaffold.** Add `s/new-talk <year> <slug>` to create a talk page with the standard layout and register its short URL.
 - [ ] **R21 - Projects section.** Includes the forum project items in `forum-migration.md` (for example the Epilepsy12 audit engine, the RCGP COVID response forum, Leigh Hackspace).
 - [ ] **R22 - Publications section.** Start with the 2025 *Archives of Disease in Childhood* paper and the 2004 JICS letter, both from the forum.
 - [ ] **R23 - Recordings.** Choose the host for recordings (Internet Archive, YouTube or Vimeo), upload the existing recordings that Marcus owns, and embed them from talk and appearance pages.

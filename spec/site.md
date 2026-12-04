@@ -8,8 +8,8 @@ It also takes over the personal content currently on the Baw Medical forum (bawm
 
 - Ship a small site that looks finished, then migrate content in one content type and one year at a time. No big-bang migration.
 - marcusbaw.com is canonical. Once an item has moved here, the forum copy is retired and redirected, so there is only ever one copy.
-- This repository owns content by default. A talk whose deck already lives in a deck repo, particularly one owned by an organisation such as `ohtf`, stays there and is embedded.
-- Every talk has a short URL that can be read aloud or typed at an AV desk.
+- This repository owns the writing: CV, posts, talk pages and the other section pages. It does not own decks. Each deck stays where Marcus made it, in its own deck repo with its own GitHub Pages URL, and the site indexes, embeds and links to it (Q3).
+- Every current talk has a short URL that can be read aloud or typed at an AV desk.
 - Content is plain Markdown and static HTML, so it survives a change of site generator.
 - Video and other large binaries are never committed.
 - Publish only material Marcus has the right to publish, and nothing containing patient-identifiable information.
@@ -18,8 +18,8 @@ It also takes over the personal content currently on the Baw Medical forum (bawm
 ## Stack
 
 - **Generator:** Zensical, configured in `mkdocs.yml` as house-style `docs.md` specifies, with `theme.variant: modern`. Pin `zensical` in `requirements.txt` at a current version confirmed at implementation time, and no lower than the highest "native since" version of any plugin enabled.
-- **Plugins for the first release:** `blog`, `redirects`, `rss` and `tags` (search is on by default). Add `social` for Open Graph cards when the landing page is done. Everything else must be justified when added. Zensical does not run custom MkDocs plugins or `gen-files`, so any generated content comes from scripts in `s/` that run before `zensical build`.
-- **Scripts:** `s/serve` runs `zensical serve` on the first free port in 8000-8030, as `docs.md` describes. `s/build` runs the build, including the deck copy step described below. Both replace the Hugo scripts of the same names.
+- **Plugins for the first release:** `blog`, `redirects`, `rss` and `tags` (search is on by default). All four were native in Zensical by 0.0.65; the current release on 4 December 2026 is 0.1.5. Zensical has no `social` plugin, so Open Graph tags and a social card come from a small `overrides/main.html`, as on the OHTF site. Everything else must be justified when added. Zensical does not run custom MkDocs plugins or `gen-files`, so any generated content comes from scripts in `s/` that run before `zensical build`.
+- **Scripts:** `s/serve` runs `zensical serve` on the first free port in 8000-8030, as `docs.md` describes. `s/build` runs `zensical build --clean`. Both replace the Hugo scripts of the same names.
 - **Deployment:** adapt the existing `.github/workflows/pages.yml`, which already uses the artifact-based GitHub Pages deploy with SHA-pinned actions. Replace the Hugo setup with Python setup, `pip install -r requirements.txt` and `s/build`, and upload `site/`. Keep the existing `live` and `main` triggers. Revalidate every action SHA before changing it.
 - **Domain:** `docs/CNAME` contains `marcusbaw.com`. GitHub serves the apex and redirects `www`. Do not touch the `_atproto.marcusbaw.com` TXT record, which verifies the `@marcusbaw.com` Bluesky handle.
 - **Removed at cutover:** Hugo config, layouts, theme files, `netlify.toml`, the StaticCMS admin under `static/admin/`, and vendored Bootstrap, jQuery and Glyphicons. They stay in Git history; commit `50ad564` is the last Hugo state.
@@ -55,56 +55,54 @@ docs/presentations/
 `-- 2026/
     |-- index.md        year page
     `-- <slug>.md       talk page
-decks/
-`-- 2026/<slug>/        site-owned deck, copied verbatim into the built site
 ```
 
 The talk slug is the presentations-workspace folder name without its `YYYY-` prefix, for example `2026-digital-pews-pcht2026` becomes `/presentations/2026/digital-pews-pcht2026/`.
 
-### Talk page front matter
+### Talk pages
 
-Every talk page uses the same front matter, so pages can be generated or listed from it later:
+A talk page is an ordinary Markdown page in this Zensical site, one per talk, built like any other documentation page. It is the site's index entry for a talk: when and where it was given, what it was about, and the deck itself embedded so a visitor can flick through it without leaving the site. No template override or macro is needed; the details are plain Markdown in the page body, and only the standard Zensical fields go in front matter.
 
-```yaml
+```markdown
 ---
 title: Open source is the only way you'll get digital PEWS charts everywhere
-description: One-sentence summary used in listings and social cards.
+description: Why an openly maintained chart is the realistic route to digital PEWS in every trust.
 date: 2026-12-03
-event: RCPCH Paediatric Clinical Health Technology conference (PCHT 2026)
-event_url:
-location: Sheffield
-format: marp            # reveal | marp | pdf | google-slides | video
-slides_url: https://ohtf.github.io/pcht2026/
-short_url: /pews
-pdf:                    # optional, URL or repo path
-video:                  # optional, external URL only
-source: https://github.com/ohtf/pcht2026
 tags: [digital-pews, open-source]
 ---
+
+# Open source is the only way you'll get digital PEWS charts everywhere
+
+**3 December 2026**, RCPCH Paediatric Clinical Health Technology conference (PCHT 2026), Sheffield.
+
+One-paragraph summary of the talk.
+
+[Open slides](https://ohtf.github.io/pcht2026/){ .md-button .md-button--primary } Short URL: `marcusbaw.com/pews`
+
+<div class="deck-embed">
+<iframe src="https://ohtf.github.io/pcht2026/" title="Slides: Open source is the only way you'll get digital PEWS charts everywhere" allow="fullscreen" loading="lazy"></iframe>
+</div>
+
+- Source: <https://github.com/ohtf/pcht2026>
+- PDF, recording: where they exist.
 ```
 
-`title`, `description` and `tags` are standard Zensical fields. The others are custom fields. They should be rendered into the talk header by a theme override template; the macros plugin, which exposes `page.meta`, is the fallback if overrides cannot do it. R3 decides which.
-
-### Talk page content
-
-1. Title, date, event, and location.
-2. A one-paragraph summary.
-3. An "Open slides" link to the slides URL, with the short URL shown as text.
-4. An embedded preview of the deck in a 16:9 frame: an `iframe` with `allow="fullscreen"`, `loading="lazy"` and a `title`. PDF decks use a browser-independent viewer such as PDF.js, or a first-page image linking to the PDF. Google Slides decks use the publish-to-web embed URL.
-5. Links to the PDF, video and source repository where they exist.
-6. Tags.
+Every talk page has, in this order: title; date, event and location; a one-paragraph summary; an "Open slides" button with the short URL shown as text; the embedded deck in a 16:9 `deck-embed` frame (styled in `extra.css`); then links to the PDF, recording and source where they exist. Tags come from front matter. A PDF-only deck shows a first-page image linking to the PDF instead of an iframe; a Google Slides deck embeds its publish-to-web URL.
 
 ### Where decks live
 
-- A deck that already has a deck repo with a working Pages URL stays there. The talk page embeds the slides URL. Example: `ohtf/pcht2026`.
-- A deck with no repo becomes a site-owned deck under `decks/<year>/<slug>/`. `s/build` copies it verbatim to `site/presentations/<year>/<slug>/slides/` after `zensical build`. Decks are kept out of `docs/` so that Zensical does not turn their `README.md`, `AGENTS.md` or Marp Markdown into site pages. If R3 shows that the `exclude` plugin handles this cleanly inside `docs/`, record the switch here.
-- Site-owned decks pin Reveal.js to a specific CDN version as house-style `presentations.md` requires. Unpinned `reveal.js/dist` URLs are pinned when the deck is imported.
-- No `node_modules`, `.private/`, screenshot tooling or editor workspace files are copied into this repo.
+Decision (Q3, 4 December 2026): decks stay where Marcus made them. The site never copies or hosts a deck.
+
+- A deck in a deck repo with a working GitHub Pages URL is linked and embedded from its talk page. Example: `ohtf/pcht2026`.
+- A deck that exists only in the presentations workspace cannot be linked until it has a public home. If Marcus wants one published, it gets its own deck repo with GitHub Pages, as his other decks have, and is then indexed here.
+- Decks keep house-style `presentations.md` conventions (pinned Reveal.js CDN, Solarized, Oswald). Fixing an old deck is work in its own repo, not here.
 
 ### Short URLs
 
-- Every talk has a short URL at the top level, such as `marcusbaw.com/pews`, created with the `redirects` plugin.
-- A short URL opens the deck directly, because it is what the AV desk and the audience type. The deck's final slide links to the talk page.
+Decision (Q1, Q2 and Q3, 4 December 2026):
+
+- Every current talk has a short URL at the top level, such as `marcusbaw.com/pews`, created with the `redirects` plugin. Older talks get one only if they need it.
+- A short URL opens the deck directly, because it is what the AV desk and the audience type. Where the deck repo is Marcus's own, its final slide links to the talk page.
 - GitHub Pages cannot issue server-side redirects, so these are HTML pages that redirect in the browser. Test them in an ordinary browser before relying on them at an event.
 - Reserved top-level names that a short URL must never use: `cv`, `blog`, `presentations`, `projects`, `publications`, `media`, `making`, `music`, `tags`, `assets`, `search`, `stylesheets`, `feed_rss_created.xml`, `feed_rss_updated.xml`, `404.html`, `CNAME`. Add any new top-level path here when it is created.
 
@@ -119,7 +117,10 @@ This is not adopted. It would move every `pacharanero` project Pages site, inclu
 - Name, the one-line description from the CV ("Clinical informatician, clinical safety officer and software developer"), and a photo stored in this repo (not loaded from Gravatar).
 - Two or three short paragraphs drawn from the CV profile.
 - A "Recent" list of the latest talks and, once there are new ones, posts.
-- Links to CV, Presentations, Blog, GitHub (`pacharanero`), Bluesky (`@marcusbaw.com`), Mastodon (`@marcus_baw@hachyderm.io`), LinkedIn and Baw Medical. Q7 settles the final list.
+- Links to the site's own sections (CV, Presentations, Blog), then two link groups, decided in Q7:
+  - **Profiles:** GitHub ([`pacharanero`](https://github.com/pacharanero)), LinkedIn ([`marcusbaw`](https://www.linkedin.com/in/marcusbaw/), not the old `marcus-baw-74418118b` URL in the Hugo config), Bluesky ([`@marcusbaw.com`](https://bsky.app/profile/marcusbaw.com)), Mastodon (on `mastodon.social`, no longer `hachyderm.io`; handle to confirm, Q7) and X ([`@marcus_baw`](https://x.com/marcus_baw), rejoined under the same handle in October 2026 according to the socials account inventory; Marcus to confirm).
+  - **Organisations Marcus founded or runs:** Open Health Technology Foundation ([openhealthtechnology.org](https://openhealthtechnology.org/)), Koloki Ltd ([koloki.co](https://koloki.co/)) and Baw Medical ([bawmedical.co.uk](https://bawmedical.co.uk/)). Each gets a one-line description of Marcus's role.
+- The same profile links appear in the footer on every page through `extra.social`, with `rel="me"` on the Mastodon link so Mastodon can verify the site.
 - A theme override template for the home page that hides the documentation sidebars, so the page reads as a personal site. Keep the override small; content stays in Markdown.
 - Follow house-style `ui.md`: concrete copy, no generic SaaS hero or card grid, WCAG 2.2 AA, and checks of the rendered page on mobile, tablet and desktop before calling it done.
 
@@ -130,7 +131,7 @@ Decision (Q6, 4 December 2026): the site has its own Marcus Baw identity rather 
 - **Character:** earth tones in dusty, muted variants, never bright or saturated. Olive leads; aubergine, brown and burnt orange support it on a warm beige paper background.
 - **Type:** Oswald for headings and short display text, self-hosted (OFL) so no request goes to Google Fonts, with `Arial Narrow, Arial, sans-serif` fallbacks. Body text uses the system sans-serif stack, so only one web font loads. Set `theme.font: false` and declare the faces in `docs/stylesheets/fonts.css`, as the OHTF site does.
 - **Schemes:** light and dark, following `prefers-color-scheme`, with a toggle in the header.
-- **Decks stay Solarized.** House-style `presentations.md` keeps Solarized and Oswald for decks. The shared Oswald headings are the visual link between site and decks; the palettes differ deliberately. Site-owned decks are not restyled to match the site.
+- **Decks stay Solarized.** House-style `presentations.md` keeps Solarized and Oswald for decks. The shared Oswald headings are the visual link between site and decks; the palettes differ deliberately. Decks are not restyled to match the site.
 - **Tokens** live only in the `:root` block of `docs/stylesheets/extra.css`, mapped onto Zensical's `primary: custom` and `accent: custom` palette hooks. The values below are the R4 starting point. Contrast is WCAG 2.1 ratio against the scheme background unless stated.
 
 | Token | Light | Use | Contrast | Dark | Contrast |
@@ -151,7 +152,8 @@ Burnt orange passes AA for text on paper only narrowly, so in the light scheme i
 ## CV
 
 - Source: the "Dr Marcus Baw - CV 2026" topic on bawmedical.co.uk (<https://bawmedical.co.uk/t/dr-marcus-baw-cv-2026/12>, raw Markdown at <https://bawmedical.co.uk/raw/12>), last updated September 2026. Migrate it to `docs/cv/index.md` without changing its content, then update it as a separate change.
-- The CV is full and public. It never includes a home address or personal phone number. The contact email is the one the current CV uses. Q9 covers registration numbers.
+- The CV is full and public. It never includes a home address or personal phone number. Decision (Q9): it keeps the GMC and Irish Medical Council registration numbers. Its contact email becomes `marcus@marcusbaw.com` (the domain's mail is already routed through Proton Mail) in the R14 update, not in the R9 migration.
+- R14 adds what has changed since September 2026: Marcus founded the Open Health Technology Foundation (Open Health Technology CIC) and is its founder and director; he is founder and director of Koloki Ltd; he was a Clinical Specialist Adviser in NHS England's Digital Vaccinations Programme from March to June 2026; and he gave the PCHT 2026 talk on 3 December 2026.
 - Later, the CV's talks and publications sections link to their site pages, and a PDF CV is produced from the same source (R16). Use WeasyPrint or a print stylesheet; the `with-pdf` plugin is unsupported in Zensical.
 - After launch, the three CV topics on bawmedical.co.uk are retired and redirected to `marcusbaw.com/cv/` like every other migrated topic (R34). That is a public change on another site and needs Marcus's approval.
 
@@ -197,8 +199,8 @@ The old RSS feed at `/index.xml` cannot be redirected with an HTML page. Accept 
 
 - Never commit video or audio. Host recordings on YouTube, Vimeo or the Internet Archive and embed or link them. The Internet Archive is preferred for old recordings Marcus wants preserved.
 - No single committed file over 10 MB without a reason recorded in the commit message. GitHub rejects files over 100 MB.
-- Keep the built site well under GitHub Pages' 1 GB limit. Aim for under 500 MB, and add a CI size check once decks from earlier years arrive (R26).
-- PDFs for old pptx/odp decks are exported once with LibreOffice and committed.
+- Keep the built site well under GitHub Pages' 1 GB limit. Aim for under 500 MB, and add a CI size check once images and PDFs from earlier years arrive (R26).
+- Old pptx/odp decks have no web home. R18 exports a PDF of each once with LibreOffice; whether those PDFs live in a deck repo or here, as the one exception to "the site does not host decks", is decided when R18 starts (Q19).
 
 ## Rights and privacy
 
@@ -207,10 +209,11 @@ The old RSS feed at `/index.xml` cannot be redirected with an HTML page. Accept 
 - Review pre-2010 clinical talks for patient-identifiable images or case details before publishing them.
 - Keep existing caveats with their talks, such as the PEWS deck's note that its chart is pre-alpha and its patient data synthetic.
 - Each talk is published deliberately. A talk not yet cleared stays out of the repo rather than sitting in it as a draft.
+- Not public (Q4): the 2026 GitEHR pitch deck. Not talks, because they were never delivered (Q5): the 2026 NHS data centres deck, the 2026 `sct` walkthrough and the digital preservation draft. None of these appears on the site unless Marcus decides otherwise.
 
 ## Licensing
 
-Written content is CC-BY-SA-4.0, per house style. Q8 settles the copyright holder and the licence for site code (templates, CSS and scripts). Record the decision in a root `LICENSE`, `REUSE.toml`, the `mkdocs.yml` copyright line and the README.
+Decision (Q8, 4 December 2026): the copyright holder is `Marcus Baw`, and the whole repository is CC-BY-SA-4.0: content, templates, CSS and the small scripts in `s/` and `tools/`. This follows the OHTF site, which licenses its templates and CSS the same way. House-style `licensing.md` expects code to have a separately chosen software licence; this repository's chosen exception is that its code is small site glue, not a reusable product, so one licence for everything is simpler. Record it in a root `LICENSE`, `REUSE.toml`, SPDX headers, the `mkdocs.yml` copyright line and the README.
 
 ## Definition of done for the first release
 

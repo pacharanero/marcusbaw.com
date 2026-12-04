@@ -11,7 +11,7 @@ Use these terms in page copy, front matter, file names, scripts and commit messa
 | Slides URL | The canonical URL where the deck is served full screen. The talk page embeds it and the short URL redirects to it. | "Deck link", "presentation URL" |
 | Short URL | A top-level redirect such as `marcusbaw.com/pews` that opens the deck. It is the URL Marcus gives to the AV desk and puts on the final slide. | "Vanity URL", "alias" in copy |
 | Deck repo | A separate Git repository that holds one deck and publishes it to its own GitHub Pages URL, such as `ohtf/pcht2026`. | |
-| Site-owned deck | A deck stored in this repository under `decks/` and published by this site. | |
+| Site-owned deck | Not used: the site does not host decks (Q3). Every deck lives in its own deck repo. | |
 | Year page | The page listing the talks for one year, such as `/presentations/2026/`. | |
 | Post | A blog entry under `/blog/`. | "Article", "entry" |
 | Media | The site section (top tab and `/media/`) for appearances and press. | "Media" for a video file; say "recording" |

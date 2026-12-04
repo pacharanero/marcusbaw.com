@@ -1,9 +1,29 @@
-public/
-.hugo_build.lock
-resources/_gen/
-.private/
-.playwright-mcp/
-.playwright/
-playwright-report/
-blob-report/
-test-results/
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*~
+
+# Python and Zensical
+.venv/
+__pycache__/
+.cache/
+/site/
+
+# Disposable agent and browser-automation artefacts
+/.claude
+/.playwright-mcp
+/.playwright
+/playwright-report
+/blob-report
+/test-results
+
+# Intentionally retained local-only work (see house-style private-workspace.md)
+/.private

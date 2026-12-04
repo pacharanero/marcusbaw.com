@@ -1,0 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Marcus Baw
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Zensical 0.1.5 includes every plugin mkdocs.yml enables: blog (0.0.64),
+# redirects (0.0.58) and rss (0.0.65).
+zensical==0.1.5

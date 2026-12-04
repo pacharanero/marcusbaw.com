@@ -1,0 +1,134 @@
+# SPDX-FileCopyrightText: 2026 Marcus Baw
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Zensical configuration for marcusbaw.com. The design decisions behind this
+# file are in spec/site.md.
+
+site_name: Marcus Baw
+site_url: https://marcusbaw.com/
+site_description: Clinical informatician, clinical safety officer and software developer.
+site_author: Marcus Baw
+
+copyright: >-
+  &copy; 2026 Marcus Baw. Content licensed
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+  <a href="https://github.com/pacharanero/marcusbaw.com">Site source</a>.
+
+theme:
+  variant: modern
+  custom_dir: overrides
+  language: en
+  logo: assets/mb-mark.svg
+  favicon: assets/mb-mark.svg
+  # Oswald is self-hosted by fonts.css in extra_css and the body uses the
+  # system sans-serif stack; false stops the theme loading Google Fonts.
+  font: false
+  features:
+    - navigation.footer
+    - navigation.indexes
+    - navigation.sections
+    - navigation.tabs
+    - navigation.top
+    - navigation.tracking
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/moon
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/sun
+        name: Switch to light mode
+
+extra_css:
+  - stylesheets/fonts.css
+  - stylesheets/extra.css
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/pacharanero
+      name: Marcus Baw on GitHub
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/marcusbaw/
+      name: Marcus Baw on LinkedIn
+    - icon: fontawesome/brands/bluesky
+      link: https://bsky.app/profile/marcusbaw.com
+      name: Marcus Baw on Bluesky
+    - icon: fontawesome/brands/mastodon
+      link: https://mastodon.social/@marcusbaw
+      name: Marcus Baw on Mastodon
+    - icon: fontawesome/brands/x-twitter
+      link: https://x.com/marcus_baw
+      name: Marcus Baw on X
+    - icon: lucide/mail
+      link: mailto:marcus@marcusbaw.com
+      name: Email Marcus Baw
+    - icon: lucide/rss
+      link: https://marcusbaw.com/feed_rss_created.xml
+      name: Blog feed (RSS)
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+  - blog:
+      blog_toc: true
+      post_date_format: d MMMM yyyy
+  - rss:
+      match_path: blog/posts/.*
+      date_from_meta:
+        as_creation: date
+  - redirects:
+      redirect_maps:
+        # Short URLs for talks. They open the deck itself (spec/site.md,
+        # Short URLs). Check new names against the reserved list there.
+        pews.md: https://ohtf.github.io/pcht2026/
+        # Pages from the 2023 Hugo site (spec/site.md, Redirects).
+        about/index.md: index.md
+        archive/index.md: blog/index.md
+        posts/index.md: blog/index.md
+        posts/test-post/index.md: blog/index.md
+        _posts/index.md: blog/index.md
+        _posts/blog/sample-post/index.md: blog/index.md
+        _posts/blog/palantir-fdp-debate-rewired/index.md: blog/posts/palantir-fdp-debate-rewired.md
+        _posts/blog/fdp-palantir-debate-part-2/index.md: blog/posts/fdp-palantir-debate-part-2.md
+        categories/index.md: blog/index.md
+        series/index.md: blog/index.md
+        page/1/index.md: index.md
+        page/2/index.md: index.md
+        tags/index.md: blog/index.md
+        tags/article/index.md: blog/index.md
+        tags/digital-health/index.md: blog/index.md
+        tags/federated-data-platform/index.md: blog/index.md
+        tags/nhs/index.md: blog/index.md
+        tags/palantir/index.md: blog/index.md
+        tags/webinar/index.md: blog/index.md
+        tags/tag1/index.md: blog/index.md
+        tags/tag2/index.md: blog/index.md
+        tags/tag3/index.md: blog/index.md
+
+nav:
+  - Home: index.md
+  - CV: cv/index.md
+  - Presentations:
+      - presentations/index.md
+      - "2026":
+          - presentations/2026/index.md
+          - Digital PEWS everywhere (PCHT 2026): presentations/2026/digital-pews-pcht2026.md
+  - Media: media/index.md
+  - Blog:
+      - blog/index.md

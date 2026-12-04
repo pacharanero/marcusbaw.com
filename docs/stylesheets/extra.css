@@ -1,0 +1,446 @@
+/*
+ * SPDX-FileCopyrightText: 2026 Marcus Baw
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ *
+ * Marcus Baw identity on top of the Zensical modern variant: dusty earth
+ * tones led by olive, with aubergine links and burnt orange indicators on
+ * warm beige paper. spec/site.md (Visual identity) records the decision and
+ * the contrast ratio of each pair. Colour values live only in the two token
+ * blocks below; everything else refers to the tokens.
+ */
+
+/* ---------------------------------------------------------------------------
+ * Tokens
+ * ------------------------------------------------------------------------ */
+
+[data-md-color-scheme="default"] {
+  --mb-paper: #f3eee2;
+  --mb-paper-translucent: rgba(243, 238, 226, 0.92);
+  --mb-surface: #e8e0ce;
+  --mb-border: #cfc5ae;
+  --mb-ink: #2b2720;
+  --mb-muted: #5c5447;
+  --mb-olive: #5c6435;
+  --mb-on-olive: #f3eee2;
+  --mb-on-olive-muted: #e3e5cf;
+  --mb-heading: #454b27;
+  --mb-link: #5e3b52;
+  --mb-brown: #6e4f38;
+  --mb-indicator: #a4552a;
+}
+
+[data-md-color-scheme="slate"] {
+  --mb-paper: #1e1c17;
+  --mb-paper-translucent: rgba(30, 28, 23, 0.92);
+  --mb-surface: #29261f;
+  --mb-border: #433e33;
+  --mb-ink: #e9e2d1;
+  --mb-muted: #b5ac98;
+  --mb-olive: #4f5630;
+  --mb-on-olive: #e9e2d1;
+  --mb-on-olive-muted: #d6d9bf;
+  --mb-heading: #b3bc86;
+  --mb-link: #cda7bf;
+  --mb-brown: #c8a587;
+  --mb-indicator: #de9161;
+}
+
+/* Zensical palette hooks for `primary: custom` / `accent: custom`. */
+[data-md-color-scheme][data-md-color-primary="custom"] {
+  --md-primary-fg-color: var(--mb-olive);
+  --md-primary-fg-color--light: var(--mb-olive);
+  --md-primary-fg-color--dark: var(--mb-olive);
+  --md-primary-bg-color: var(--mb-on-olive);
+  --md-primary-bg-color--light: var(--mb-on-olive-muted);
+  --md-typeset-a-color: var(--mb-link);
+}
+
+/* The theme uses the accent for text (active and hovered navigation), so it
+   is the link colour; burnt orange is kept for non-text indicators. */
+[data-md-color-scheme][data-md-color-accent="custom"] {
+  --md-accent-fg-color: var(--mb-link);
+  --md-accent-fg-color--transparent: color-mix(in srgb, var(--mb-indicator) 12%, transparent);
+  --md-accent-bg-color: var(--mb-paper);
+  --md-accent-bg-color--light: var(--mb-paper-translucent);
+}
+
+[data-md-color-scheme] {
+  --md-default-bg-color: var(--mb-paper);
+  --md-default-bg-color--light: var(--mb-paper-translucent);
+  --md-default-fg-color: var(--mb-ink);
+  --md-default-fg-color--light: var(--mb-muted);
+  --md-default-fg-color--lighter: color-mix(in srgb, var(--mb-muted) 55%, transparent);
+  --md-default-fg-color--lightest: color-mix(in srgb, var(--mb-muted) 18%, transparent);
+  --md-typeset-color: var(--mb-ink);
+  --md-code-bg-color: var(--mb-surface);
+  --md-code-fg-color: var(--mb-ink);
+  --md-admonition-bg-color: var(--mb-surface);
+  --md-footer-bg-color: var(--mb-olive);
+  --md-footer-bg-color--dark: var(--mb-olive);
+  --md-footer-fg-color: var(--mb-on-olive);
+  --md-footer-fg-color--light: var(--mb-on-olive-muted);
+  --md-footer-fg-color--lighter: var(--mb-on-olive-muted);
+}
+
+/* ---------------------------------------------------------------------------
+ * Type
+ * ------------------------------------------------------------------------ */
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-header__title,
+.mb-intro h1 {
+  font-family: var(--mb-display-font);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+[data-md-color-scheme] .md-typeset h1,
+[data-md-color-scheme] .md-typeset h2,
+[data-md-color-scheme] .md-typeset h3,
+[data-md-color-scheme] .md-typeset h4 {
+  color: var(--mb-heading);
+}
+
+.md-typeset h1 {
+  line-height: 1.2;
+}
+
+.md-typeset a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+.md-typeset a:hover {
+  color: var(--mb-link);
+  text-decoration-color: var(--mb-indicator);
+  text-decoration-thickness: 2px;
+}
+
+/* Headings' permalink anchors and buttons are not prose links. */
+.md-typeset .headerlink,
+.md-typeset .md-button {
+  text-decoration: none;
+}
+
+:focus-visible,
+.md-typeset a:focus-visible,
+.md-button:focus-visible {
+  outline: 3px solid var(--mb-indicator);
+  outline-offset: 2px;
+}
+
+/* Burnt orange is too close to olive to show focus on the olive bands. */
+.md-header :focus-visible,
+.md-tabs :focus-visible,
+.md-footer :focus-visible {
+  outline-color: var(--mb-on-olive);
+}
+
+/* ---------------------------------------------------------------------------
+ * Header, tabs and footer: one olive band
+ * ------------------------------------------------------------------------ */
+
+[data-md-color-scheme] .md-header,
+[data-md-color-scheme] .md-tabs {
+  background-color: var(--mb-olive);
+  color: var(--mb-on-olive);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+[data-md-color-scheme] .md-header__title,
+[data-md-color-scheme] .md-header .md-header__button,
+[data-md-color-scheme] .md-header .md-icon {
+  color: var(--mb-on-olive);
+}
+
+.md-header__title {
+  font-size: 1.05rem;
+}
+
+[data-md-color-scheme] .md-tabs__link {
+  color: var(--mb-on-olive-muted);
+  opacity: 1;
+}
+
+[data-md-color-scheme] .md-tabs__item--active .md-tabs__link,
+[data-md-color-scheme] .md-tabs__link:hover {
+  color: var(--mb-on-olive);
+}
+
+.md-tabs__item--active .md-tabs__link {
+  text-decoration: underline;
+  text-decoration-color: var(--mb-indicator);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.45em;
+}
+
+.md-tabs {
+  box-shadow: none;
+}
+
+.md-header {
+  box-shadow: none;
+}
+
+/* The search button sits on olive, so give it a paper field. */
+@media screen and (min-width: 45em) {
+  [data-md-color-scheme] .md-search__button,
+  [data-md-color-scheme] .md-search__button:hover,
+  [data-md-color-scheme] .md-search__button:focus {
+    background-color: var(--mb-paper);
+    color: var(--mb-ink);
+  }
+}
+
+[data-md-color-scheme] .md-search__button::before {
+  background-color: var(--mb-muted);
+}
+
+[data-md-color-scheme] .md-search__button::after {
+  background-color: var(--mb-surface);
+  color: var(--mb-ink);
+}
+
+[data-md-color-scheme] .md-footer,
+[data-md-color-scheme] .md-footer-meta {
+  background-color: var(--mb-olive);
+  color: var(--mb-on-olive);
+}
+
+html [data-md-color-scheme] .md-footer a,
+html [data-md-color-scheme] .md-footer-meta.md-typeset a:not(:focus, :hover),
+html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
+[data-md-color-scheme] .md-social__link {
+  color: var(--mb-on-olive);
+}
+
+[data-md-color-scheme] .md-footer__direction {
+  color: var(--mb-on-olive-muted);
+  opacity: 1;
+}
+
+[data-md-color-scheme] .md-copyright,
+[data-md-color-scheme] .md-copyright__highlight {
+  color: var(--mb-on-olive);
+}
+
+.md-copyright a {
+  text-decoration: underline;
+}
+
+/* ---------------------------------------------------------------------------
+ * Buttons
+ * ------------------------------------------------------------------------ */
+
+[data-md-color-scheme] .md-typeset .md-button {
+  min-height: 44px;
+  border: 1px solid var(--mb-link);
+  border-radius: 3px;
+  color: var(--mb-link);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+[data-md-color-scheme] .md-typeset .md-button--primary {
+  border-color: var(--mb-olive);
+  background-color: var(--mb-olive);
+  color: var(--mb-on-olive);
+}
+
+[data-md-color-scheme] .md-typeset .md-button:hover {
+  border-color: var(--mb-indicator);
+  background-color: var(--mb-olive);
+  color: var(--mb-on-olive);
+}
+
+/* ---------------------------------------------------------------------------
+ * Lists of talks and appearances
+ * ------------------------------------------------------------------------ */
+
+[dir] .md-typeset .talk-list ul {
+  list-style: none;
+  margin-left: 0;
+  margin-right: 0;
+  padding: 0;
+  border-top: 1px solid var(--mb-border);
+}
+
+[dir] .md-typeset .talk-list ul li {
+  margin: 0;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--mb-border);
+}
+
+.md-typeset .talk-list li > a:first-child {
+  font-weight: 600;
+}
+
+.md-typeset .talk-meta {
+  display: block;
+  color: var(--mb-muted);
+  font-size: 0.8rem;
+}
+
+/* ---------------------------------------------------------------------------
+ * Embedded decks on talk pages
+ * ------------------------------------------------------------------------ */
+
+.md-typeset .deck-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 1.5rem 0;
+  border: 1px solid var(--mb-border);
+  background-color: var(--mb-surface);
+}
+
+.md-typeset .deck-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ---------------------------------------------------------------------------
+ * Home page (overrides/home.html)
+ * ------------------------------------------------------------------------ */
+
+.md-content.mb-home {
+  max-width: none;
+}
+
+/* The introduction carries the page heading, so hide the Markdown H1. */
+.mb-home .md-content__inner > h1,
+.mb-home .md-content__inner > .md-content__button {
+  display: none;
+}
+
+.mb-intro {
+  border-bottom: 1px solid var(--mb-border);
+}
+
+.mb-intro__inner {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+  padding: 2.5rem 0.8rem 2.25rem;
+}
+
+.mb-intro__photo {
+  display: block;
+  width: 11rem;
+  height: 11rem;
+  border-radius: 50%;
+  border: 4px solid var(--mb-olive);
+  object-fit: cover;
+}
+
+.mb-intro h1 {
+  margin: 0 0 0.3rem;
+  color: var(--mb-heading);
+  font-size: 2.6rem;
+  line-height: 1.1;
+}
+
+.mb-intro__role {
+  margin: 0 0 1rem;
+  color: var(--mb-brown);
+  font-family: var(--mb-display-font);
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+.mb-intro__lead {
+  max-width: 38rem;
+  margin: 0 0 1.5rem;
+  color: var(--mb-ink);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.mb-intro__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.mb-intro__actions .md-button {
+  margin: 0;
+}
+
+/* The intro's buttons sit outside .md-typeset, so restate the button look. */
+[data-md-color-scheme] .mb-intro .md-button {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.6rem 1.4rem;
+  border: 1px solid var(--mb-link);
+  border-radius: 3px;
+  color: var(--mb-link);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+[data-md-color-scheme] .mb-intro .md-button--primary {
+  border-color: var(--mb-olive);
+  background-color: var(--mb-olive);
+  color: var(--mb-on-olive);
+}
+
+[data-md-color-scheme] .mb-intro .md-button:hover {
+  border-color: var(--mb-indicator);
+  background-color: var(--mb-olive);
+  color: var(--mb-on-olive);
+}
+
+/* Wide screens show the tabs, so hide the drawer navigation there. Below
+   this width the sidebar is the menu drawer and must stay. */
+@media screen and (min-width: 76.25em) {
+  .mb-home ~ .md-sidebar--primary,
+  .md-main__inner:has(.mb-home) > .md-sidebar {
+    display: none;
+  }
+}
+
+.mb-home .md-content__inner {
+  max-width: 44rem;
+  padding-top: 0;
+}
+
+.md-main__inner:has(.mb-home) {
+  margin-top: 0.5rem;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .mb-intro__inner {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding-top: 1.75rem;
+  }
+
+  .mb-intro__photo {
+    width: 7.5rem;
+    height: 7.5rem;
+  }
+
+  .mb-intro h1 {
+    font-size: 2.1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+}

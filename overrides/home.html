@@ -1,0 +1,51 @@
+{#-
+  SPDX-FileCopyrightText: 2026 Marcus Baw
+  SPDX-License-Identifier: CC-BY-SA-4.0
+
+  Home page template. The introduction renders under the tabs, the sidebars
+  are hidden on wide screens, and the page's own Markdown (docs/index.md)
+  renders below it as normal content.
+
+  The introduction's copy lives in the `intro:` front matter of docs/index.md,
+  so it can be edited without touching this template.
+-#}
+{% extends "main.html" %}
+
+{% block tabs %}
+  {{ super() }}
+  {% set intro = page.meta.intro %}
+  <section class="mb-intro" aria-labelledby="mb-intro-name">
+    <a id="__skip" tabindex="-1"></a>
+    <div class="md-grid">
+      <div class="mb-intro__inner">
+        <img class="mb-intro__photo" src="{{ intro.photo | url }}" alt="{{ intro.photo_alt | e }}" width="800" height="800">
+        <div class="mb-intro__text">
+          <h1 id="mb-intro-name">{{ intro.name }}</h1>
+          <p class="mb-intro__role">{{ intro.role }}</p>
+          <p class="mb-intro__lead">{{ intro.lead }}</p>
+          <div class="mb-intro__actions">
+            {% for action in intro.actions %}
+              <a href="{{ action.link | url }}" class="md-button{% if loop.first %} md-button--primary{% endif %}">{{ action.label }}</a>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}
+
+{#- The navigation sidebar is kept, because on phones and tablets it is the
+    menu drawer. extra.css hides it on wide screens, where the tabs replace
+    it. Do not empty the site_nav block or add `hide: navigation`. -#}
+
+{#- Same as base.html's container, minus the skip anchor (it sits in the
+    introduction above) and with a hook class for the home page styles. -#}
+{% block container %}
+  <div class="md-content mb-home" data-md-component="content">
+    <article class="md-content__inner md-typeset">
+      {% block content %}
+        {% include "partials/content.html" %}
+      {% endblock %}
+    </article>
+  </div>
+{% endblock %}

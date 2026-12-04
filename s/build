@@ -1,4 +1,25 @@
 #!/usr/bin/env bash
-set -euo pipefail
+# SPDX-FileCopyrightText: 2026 Marcus Baw
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Build the site into site/, exactly as CI does. Pass --strict to turn
+# warnings into errors, as CI does.
+#
+# First-time setup, from the repo root:
+#
+#   python3 -m venv .venv
+#   ./.venv/bin/pip install -r requirements.txt
 
-exec hugo --minify --cleanDestinationDir --panicOnWarning "$@"
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+
+if [[ -x .venv/bin/zensical ]]; then
+  ZENSICAL=.venv/bin/zensical
+elif command -v zensical >/dev/null 2>&1; then
+  ZENSICAL=zensical
+else
+  echo "zensical is not installed. Run: python3 -m venv .venv && ./.venv/bin/pip install -r requirements.txt" >&2
+  exit 1
+fi
+
+exec "$ZENSICAL" build --clean "$@"

@@ -11,17 +11,29 @@ description: CV of Dr Marcus Baw, clinical informatician, clinical safety office
 
 York, United Kingdom | [marcus@marcusbaw.com](mailto:marcus@marcusbaw.com) | [bawmedical.co.uk](https://bawmedical.co.uk/) | [GitHub: pacharanero](https://github.com/pacharanero)
 
-British and Irish citizen. Updated September 2026.
+British and Irish citizen. Updated December 2026.
 
 ## Profile
 
 I combine clinical safety, clinical data modelling and hands-on software development. My work spans openEHR International, NHS England and the Royal College of Paediatrics and Child Health (RCPCH), translating clinical knowledge into interoperable data, usable software and practical safety assurance.
 
-I am a member of the openEHR Software Program Board, Clinical Safety Officer across RCPCH codebases, and a developer of the RCPCH Digital Growth Charts platform. Recent work includes SMART-on-FHIR applications, computable vaccination schedules and local SNOMED CT tooling. I helped pioneer the RCPCH Incubator model of clinically led, reusable open-source software, described in our 2025 paper in *Archives of Disease in Childhood*.
+I founded, and am a director of, the Open Health Technology Foundation, a neutral, long-term home for open-source health technology. I am a member of the openEHR Software Program Board, Clinical Safety Officer across RCPCH codebases, and a developer of the RCPCH Digital Growth Charts platform. Recent work includes SMART-on-FHIR applications, computable vaccination schedules and local SNOMED CT tooling. I helped pioneer the RCPCH Incubator model of clinically led, reusable open-source software, described in our 2025 paper in *Archives of Disease in Childhood*.
 
 My NHS clinical background spans general practice, emergency medicine, anaesthesia, intensive care, prison healthcare and palliative care. I now work in health technology rather than clinical practice, bringing that clinical experience directly into requirements, modelling, implementation and safety decisions. I work comfortably with developers and clinical teams, and with customers through demonstrations, workshops, tenders and implementation support.
 
 ## Current and recent work
+
+### Open Health Technology Foundation - founder and director
+
+**2026 - present**
+
+- Founded the **[Open Health Technology Foundation](https://openhealthtechnology.org/)** (Open Health Technology CIC), a neutral, long-term home for open-source health technology.
+- Director. Foundation projects include **[Digital PEWS](https://github.com/ohtf/digital-pews)**, the `nhs-number` Python package, `clincalc` and Open Clinical Terminology (`oct`).
+- Presented *Open source is the only way you'll get digital PEWS charts everywhere* at the RCPCH Paediatric Clinical Health Technology conference (PCHT 2026), Sheffield, 3 December 2026.
+
+### Koloki Ltd - founder and director
+
+- Founder and director of **[Koloki Ltd](https://koloki.co/)**, providing digital health consultancy, user research and evaluation, and hosted, fully managed Discourse community platforms.
 
 ### RCPCH - software development, clinical safety and the Incubator
 
@@ -41,9 +53,11 @@ My NHS clinical background spans general practice, emergency medicine, anaesthes
 - Bring earlier training and experience in openEHR clinical data modelling, experience with EtherCIS, EHRbase and the Ripple stack, and a contribution to the Ruby implementation of the openEHR specification.
 - Advocate practical, reusable implementations of open standards, with documentation and tools that make clinical data easier for developers to work with.
 
-### NHS England - clinical consultant, MAVIS vaccinations platform
+### NHS England - Clinical Specialist Adviser, Digital Vaccinations Programme
 
-- Provide clinical consultancy for the MAVIS vaccinations platform.
+**March - June 2026**
+
+- Clinical Specialist Adviser in NHS England's Digital Vaccinations Programme, providing clinical consultancy for the MAVIS vaccinations platform.
 - Developed **[greenbook](https://github.com/pacharanero/greenbook)** out of this work: a prototype that evaluates FHIR vaccination histories against computable, versioned UK immunisation schedules, including historical schedules.
 - Model the relationship between vaccination records, product terminology, age and dose intervals, and the schedule applicable over time. The prototype separates schedule rules from its evaluation engine, with Rust and JavaScript implementations checked against shared conformance tests.
 - Use this work to explore how published clinical guidance can become explicit, testable data and software. `greenbook` is a proof of concept, not an authoritative replacement for national immunisation guidance or an approved clinical decision-support service.

@@ -22,7 +22,7 @@ Pushing to `live` deploys the public site, so push only when Marcus asks.
 
 ## Phase 2 - growing the archive
 
-- [ ] **R14 - CV updates.** Bring the CV up to date with the changes listed in `site.md` (CV), and switch its contact email to `marcus@marcusbaw.com`. Q9 is resolved.
+- [x] **R14 - CV updates.** Bring the CV up to date with the changes listed in `site.md` (CV), and switch its contact email to `marcus@marcusbaw.com`. Q9 is resolved.
 - [ ] **R15 - Repoint forum CVs.** Superseded: the three CV topics are retired and redirected with everything else in R34, and the first R34 batch should be the CV topics.
 - [ ] **R16 - PDF CV.** Produce a downloadable PDF from the CV page with WeasyPrint or a print stylesheet.
 - [ ] **R17 - Tags.** Define a small agreed tag vocabulary (`tags_allowed`), add the `/tags/` index, and tag talks and posts.

@@ -1,0 +1,49 @@
+# Content inventory
+
+What exists today and where it lives. The 2026 rows were checked on 4 December 2026. Update this file as content is migrated.
+
+## Current marcusbaw.com (Hugo)
+
+| Item | Path | Action |
+| --- | --- | --- |
+| Palantir FDP Debate @ Rewired, 2023-09-21 | `content/_posts/blog/palantir-fdp-debate-rewired.md` | Migrate to blog (R10) |
+| FDP Palantir Debate Part 2, 2023-09-20 | `content/_posts/blog/fdp-palantir-debate-part-2.md` | Migrate to blog (R10) |
+| Sample post, test post | `content/_posts/blog/sample-post.md`, `content/posts/test-post/` | Drop |
+| About page ("Here's a bit about me.") | `content/about/index.md` | Drop; redirect to `/` |
+| Site description and bio | `config.toml` `[params]` | Superseded by the CV profile |
+| Social links: GitHub, LinkedIn, Twitter, Mastodon | `config.toml` `[params.social]` | Review in Q7 |
+| Background images | `static/img/` | Drop unless Marcus wants one kept |
+
+## CV
+
+| Source | Status |
+| --- | --- |
+| <https://bawmedical.co.uk/t/dr-marcus-baw-cv-2026/12> (raw: <https://bawmedical.co.uk/raw/12>) | Current consolidated CV, updated September 2026. Migrate (R9). |
+| <https://bawmedical.co.uk/t/clinical-medicine-cv/703> | Already points to topic 12. Repoint to the site after launch (R15). |
+| <https://bawmedical.co.uk/t/software-developer-sysadmin-and-health-technology-cv/69> | Already points to topic 12. Repoint to the site after launch (R15). |
+
+## 2026 talks
+
+The source material is in the presentations workspace, Marcus's local cloud-synced folder of decks. Its path contains a personal email address, so it is not recorded here; ask Marcus for it.
+
+| Workspace folder | Talk | Date | Event | Format | Current home | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| `2026-digital-pews-pcht2026` | Open Source Is The ONLY Way You'll Get Digital PEWS Charts Everywhere! | 2026-12-03 | RCPCH Paediatric Clinical Health Technology conference (PCHT 2026), Sheffield | Marp | Deck repo `ohtf/pcht2026`, live at <https://ohtf.github.io/pcht2026/> | OHTF-owned; stays there. PDF exists. Chart is pre-alpha; data synthetic. |
+| `2026-gitehr` | GitEHR pitch deck | 2026, unknown | Not a talk at a public event | Reveal.js, unpinned CDN, rebuilt from the original PDF; original in Google Slides | Local only, no repo | Q4: should a pitch deck be public? |
+| `2026-presentations/2026.02.24-nhs-data-centres.html` | NHS data centres | 2026-02-24 | Unknown | Single-file Reveal.js 5 | Local only, no repo | Page title is the placeholder "Deck". Q5. |
+| `2026-sct-walkthrough` | sct - SNOMED CT walkthrough | 2026, folder dated June | Unknown | Reveal.js 5.1.0 with Chart.js | Local only, no repo | Folder includes Puppeteer screenshot tooling and `node_modules`; copy only `presentation.html`, `styles.css` and assets. Q5. |
+| `2026-digital-preservation-in-healthcare` | Digital preservation in healthcare | Not delivered? | Possibly Digital Health Rewired or HETT | Reveal.js stub; title still "TITLE" | Deck repo `pacharanero/digital-preservation-in-healthcare`, Pages not published | Looks like a draft. Leave out until Marcus says it was delivered. |
+
+## Earlier presentations
+
+- The presentations workspace holds about 70 folders from 1998 to 2025. Its `presentations.md` indexes 31 Reveal.js decks, and `non-reveal-presentations.md` lists the pptx, odp, PDF and video-only talks.
+- Many Reveal.js decks already have deck repos under `pacharanero`, some with live Pages URLs (for example <https://pacharanero.github.io/2025-lets-talk-digital-clinical-safety/>).
+- About 2.4 GB of the workspace is video, and several files exceed GitHub's 100 MB limit. None of it is committed (see Media and size budget in `site.md`).
+- `2025-child-health-tech-conference-cht2025-presentation-slides` contains other speakers' slides and recordings. Check rights before publishing anything from it.
+- These are migrated year by year from R18 onwards.
+
+## Other sources for later sections
+
+- Publications: the 2025 *Archives of Disease in Childhood* paper on the RCPCH Incubator (<https://doi.org/10.1136/archdischild-2025-329017>), plus older work from the 1998-2009 clinical talks.
+- Projects: those named in the CV, including Digital Growth Charts, `sct`, `greenbook`, `nhs-number`, `SAFETY.md`, Digital PEWS and GitEHR.
+- Writing: posts on bawmedical.co.uk and other forums, imported selectively (R24).

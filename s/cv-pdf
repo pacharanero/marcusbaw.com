@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Marcus Baw
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Build docs/cv/marcus-baw-cv.pdf from docs/cv/index.md with WeasyPrint and
+# the print stylesheet in design/cv-print.css, and record the hash of the
+# CV source in docs/cv/marcus-baw-cv.pdf.sha256 so CI can tell when the
+# PDF is out of date without installing WeasyPrint.
+#
+#   s/cv-pdf           rebuild the PDF (run after editing the CV)
+#   s/cv-pdf --check   change nothing; exit 1 if the CV changed since the PDF
+#
+# One-time setup: ./.venv/bin/pip install -r requirements-pdf.txt
+# Python rather than Bash because it renders Markdown and calls WeasyPrint.
+
+import hashlib
+import os
+import pathlib
+import re
+import subprocess
+import sys
+
+ROOT = pathlib.Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip())
+SOURCE = ROOT / "docs/cv/index.md"
+PDF = ROOT / "docs/cv/marcus-baw-cv.pdf"
+STAMP = PDF.with_name(PDF.name + ".sha256")
+CSS = ROOT / "design/cv-print.css"
+# The CV page's link to this PDF; not wanted inside the PDF itself.
+DOWNLOAD_LINK = re.compile(r"^.*\{ ?\.cv-download ?\}.*\n", re.M)
+
+
+def source_hash():
+    return hashlib.sha256(SOURCE.read_bytes()).hexdigest()
+
+
+def main():
+    if "--check" in sys.argv[1:]:
+        recorded = STAMP.read_text().split()[0] if STAMP.exists() else ""
+        if recorded != source_hash():
+            sys.exit("docs/cv/marcus-baw-cv.pdf is out of date with docs/cv/index.md; run s/cv-pdf")
+        print("CV PDF is up to date")
+        return
+
+    try:
+        import markdown
+        from weasyprint import CSS as WCSS, HTML
+        from weasyprint.text.fonts import FontConfiguration
+    except ImportError:
+        venv_python = ROOT / ".venv/bin/python"
+        if venv_python.exists() and sys.executable != str(venv_python):
+            os.execv(str(venv_python), [str(venv_python), *sys.argv])
+        sys.exit("WeasyPrint is missing. Run: ./.venv/bin/pip install -r requirements-pdf.txt")
+
+    text = SOURCE.read_text()
+    text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
+    text = DOWNLOAD_LINK.sub("", text)
+    body = markdown.markdown(text, extensions=["attr_list", "tables"])
+    html = (
+        "<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
+        "<title>Dr Marcus Baw - CV</title>"
+        "<meta name=\"author\" content=\"Marcus Baw\">"
+        "</head><body>" + body + "</body></html>"
+    )
+    # @font-face only applies when the stylesheet and the render share one
+    # FontConfiguration.
+    fonts = FontConfiguration()
+    HTML(string=html, base_url=str(ROOT / "docs/cv/")).write_pdf(
+        PDF, stylesheets=[WCSS(filename=str(CSS), font_config=fonts)], font_config=fonts
+    )
+    STAMP.write_text(f"{source_hash()}  docs/cv/index.md\n")
+    print(f"wrote {PDF.relative_to(ROOT)} ({PDF.stat().st_size // 1024} KB)")
+
+
+if __name__ == "__main__":
+    main()

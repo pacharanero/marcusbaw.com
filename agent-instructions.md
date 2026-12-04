@@ -15,7 +15,8 @@ This file is the entry point for AI coding agents. Read it before changing anyth
 
 - Use the terms in `spec/ubiquitous-language.md`: a **talk** is one delivery of a **deck** at one event; every talk has one **talk page**; a **short URL** opens the deck.
 - Decks are never copied into this repository. Link and embed them from their own repositories (Q3).
-- Every talk page follows the layout in `spec/site.md` (Talk pages). Every short URL is checked against the reserved names list there before it is added to `redirects` in `mkdocs.yml`.
+- Every talk page follows the layout in `spec/site.md` (Talk pages). Its front matter is the source of truth: never edit the generated year pages, Presentations list or nav by hand; run `s/sync-talks`.
+- Every PDF of slides is checked page by page for patient data, identifiable people and third-party material before it is committed (`spec/site.md`, PDFs of decks). Every short URL is checked against the reserved names list there before it is added to `redirects` in `mkdocs.yml`.
 - Colour values live only in the token blocks at the top of `docs/stylesheets/extra.css`. Keep every text pair at WCAG 2.2 AA in both the light and dark schemes; `spec/site.md` (Visual identity) records the palette and its contrast ratios. Do not load fonts from a CDN; Oswald is self-hosted and `theme.font` stays `false`.
 - Every page under `docs/` appears in `nav:` in `mkdocs.yml`, except blog posts, which the blog plugin lists.
 - Publish only material Marcus has the right to publish. Never publish patient-identifiable information, other people's slides or recordings without permission, or the full text of press articles (`spec/site.md`, Rights and privacy).
@@ -28,7 +29,12 @@ This file is the entry point for AI coding agents. Read it before changing anyth
 - `s/docs` - serve the site locally with live reload and open the browser.
 - `s/build` - build into `site/`, exactly as CI does (`s/build --strict` turns warnings into errors).
 - `s/check-docs-nav` - fail on pages missing from the nav or nav entries with no page.
-- `s/install-hooks` - opt in to the pre-commit hook in `.githooks/`, which runs the nav check and `reuse lint`.
+- `s/sync-talks` - regenerate the year pages, the Presentations list and the nav from talk front matter (`--check` in CI).
+- `s/new-talk` - create a talk page, register its short URL and sync.
+- `s/cv-pdf` - rebuild the PDF CV after editing `docs/cv/index.md` (`--check` in CI; needs `requirements-pdf.txt`).
+- `s/install-hooks` - opt in to the pre-commit hook in `.githooks/`, which runs the checks below except the build.
+
+See [s/README.md](s/README.md) for options.
 
 First-time setup: `python3 -m venv .venv && ./.venv/bin/pip install -r requirements.txt`.
 
@@ -36,6 +42,8 @@ First-time setup: `python3 -m venv .venv && ./.venv/bin/pip install -r requireme
 
 ```sh
 s/check-docs-nav
+s/sync-talks --check
+s/cv-pdf --check
 s/build --strict
 reuse lint
 ```

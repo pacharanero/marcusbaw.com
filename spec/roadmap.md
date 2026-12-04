@@ -24,7 +24,7 @@ Pushing to `live` deploys the public site, so push only when Marcus asks.
 
 - [x] **R14 - CV updates.** Bring the CV up to date with the changes listed in `site.md` (CV), and switch its contact email to `marcus@marcusbaw.com`. Q9 is resolved.
 - [x] **~~R15 - Repoint forum CVs.~~** Superseded: the three CV topics are retired and redirected with everything else in R34, and the first R34 batch should be the CV topics.
-- [ ] **R16 - PDF CV.** Produce a downloadable PDF from the CV page with WeasyPrint or a print stylesheet.
+- [x] **R16 - PDF CV.** `s/cv-pdf` renders `docs/cv/index.md` with WeasyPrint and `design/cv-print.css` (site palette, self-hosted Oswald) into a three-page A4 `docs/cv/marcus-baw-cv.pdf`, linked from the CV page. It records a hash of the CV source so CI fails when the CV changes without the PDF being rebuilt (4 December 2026).
 - [x] **R17 - Tags.** Define a small agreed tag vocabulary (`tags_allowed`), add the `/tags/` index, and tag talks and posts. Done 4 December 2026 with 13 tags (`spec/site.md`, Tags); Marcus to review the vocabulary.
 - [~] **R18 - Earlier presentations.** Talk pages for 53 earlier talks from 2003 to 2025 (done and live 4 December 2026). 30 show their slides: 26 embedded Reveal.js decks (less the 2 paused under Q22), 2 published Google Slides, and 3 PDFs. Remaining: the decks held back for rights or patient data (Q21), the missing events and dates (Q20), and recordings (R23).
 - [x] **~~R19 - Decade grouping.~~** Dropped 4 December 2026: Marcus chose one folding sidebar item per year instead (`spec/site.md`, Information architecture).

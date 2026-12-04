@@ -33,13 +33,16 @@ The design and the plan are in [spec/](spec/README.md).
 - `docs/` - site content in Markdown, plus `assets/` (photo, logo, self-hosted Oswald font) and `stylesheets/` (brand tokens and styles).
 - `overrides/` - theme overrides: the home page template and social preview tags.
 - `mkdocs.yml` - Zensical configuration, navigation, and redirects for short URLs and old Hugo URLs.
-- `s/` - `s/docs` (serve), `s/build` (build into `site/`), `s/check-docs-nav` (nav check) and `s/install-hooks` (opt-in pre-commit checks).
+- `s/` - scripts for serving, building, checking and generating the site; see [s/README.md](s/README.md).
+- `design/` - sources for generated designs, such as the PDF CV's print stylesheet.
 - `spec/` - specification, roadmap, open questions and the forum migration inventory.
 
 ## Checks and deployment
 
 ```sh
 s/check-docs-nav
+s/sync-talks --check
+s/cv-pdf --check
 s/build --strict
 reuse lint
 ```

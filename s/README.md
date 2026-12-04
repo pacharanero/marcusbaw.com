@@ -1,0 +1,43 @@
+# `s/`
+
+The `s/` directory holds the scripts for the repeated jobs on this site. Each starts with a comment explaining it. Most are Bash; the three that parse YAML or Markdown (`sync-talks`, `new-talk`, `cv-pdf`) are Python and use the `.venv` that `requirements.txt` sets up.
+
+## `s/docs`
+
+Serve the site with live reload on the first free port from 8000, and open it in the browser.
+
+- `s/docs`
+- `s/docs --no-open` - serve without opening a browser
+
+## `s/build`
+
+Build the site into `site/`, as CI does.
+
+- `s/build --strict` - fail on warnings, as CI does
+
+## `s/check-docs-nav`
+
+Fail if a page under `docs/` is missing from the nav, or the nav names a page that does not exist. Blog posts are exempt.
+
+## `s/sync-talks`
+
+Regenerate the year pages, the Presentations list and the Presentations nav from talk pages' front matter.
+
+- `s/sync-talks` - rewrite them
+- `s/sync-talks --check` - fail if they are out of date (CI and the pre-commit hook)
+
+## `s/new-talk`
+
+Create a talk page, register its short URL, and run `s/sync-talks`.
+
+- `s/new-talk 2027 my-talk --title "My talk" --when "12 March 2027" --date 2027-03-12 --event "Event" --slides https://... --short mytalk --tag open-source`
+
+## `s/cv-pdf`
+
+Rebuild `docs/cv/marcus-baw-cv.pdf` from the CV page with WeasyPrint. Run it after editing the CV; needs `./.venv/bin/pip install -r requirements-pdf.txt` once.
+
+- `s/cv-pdf --check` - fail if the CV changed since the PDF was built (CI and the pre-commit hook)
+
+## `s/install-hooks`
+
+Opt in to the pre-commit hook in `.githooks/`, which runs the nav, talk-list and CV checks and `reuse lint`.

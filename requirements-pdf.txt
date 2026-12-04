@@ -1,0 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Marcus Baw
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Only for s/cv-pdf, which builds the PDF CV locally; CI does not need it.
+# WeasyPrint is BSD-3-Clause and needs Pango, which most Linux desktops have.
+weasyprint==70.0

@@ -5,6 +5,8 @@ description: CV of Dr Marcus Baw, clinical informatician, clinical safety office
 
 # Dr Marcus Baw
 
+[Download this CV as a PDF](marcus-baw-cv.pdf){ .cv-download }
+
 **MBChB (Hons), MRCGP | Fellowship of the Faculty of Clinical Informatics awarded 2018 (FFCI)**
 
 ## Clinical informatician, clinical safety officer and software developer

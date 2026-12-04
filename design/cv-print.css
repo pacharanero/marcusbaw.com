@@ -1,0 +1,103 @@
+/*
+ * SPDX-FileCopyrightText: 2026 Marcus Baw
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ *
+ * Print stylesheet for the PDF CV built by s/cv-pdf with WeasyPrint. Uses the
+ * site's palette (spec/site.md, Visual identity) on white paper, with the
+ * site's self-hosted Oswald for headings.
+ */
+
+@font-face {
+  font-family: "Oswald";
+  src: url("../docs/assets/fonts/oswald/oswald-latin.woff2") format("woff2");
+}
+
+@page {
+  size: A4;
+  margin: 15mm 16mm 17mm;
+
+  @bottom-left {
+    content: "Dr Marcus Baw · marcusbaw.com/cv";
+    font: 8pt "Noto Sans", "DejaVu Sans", Arial, sans-serif;
+    color: #5c5447;
+  }
+
+  @bottom-right {
+    content: "Page " counter(page) " of " counter(pages);
+    font: 8pt "Noto Sans", "DejaVu Sans", Arial, sans-serif;
+    color: #5c5447;
+  }
+}
+
+html {
+  font-family: "Noto Sans", "DejaVu Sans", Arial, sans-serif;
+  font-size: 9.2pt;
+  line-height: 1.4;
+  color: #2b2720;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Oswald", "Arial Narrow", Arial, sans-serif;
+  font-weight: 500;
+  color: #454b27;
+  line-height: 1.15;
+  page-break-after: avoid;
+}
+
+h1 {
+  font-size: 26pt;
+  margin: 0 0 2mm;
+}
+
+h2 {
+  font-size: 14pt;
+  margin: 6mm 0 2mm;
+  padding-bottom: 1mm;
+  border-bottom: 0.6pt solid #a4552a;
+}
+
+h3 {
+  font-size: 11pt;
+  margin: 4mm 0 1mm;
+}
+
+/* The line under the name and the role heading straight after it. */
+h1 + p {
+  margin-top: 0;
+  color: #5c5447;
+}
+
+h1 + p + h2 {
+  border-bottom: none;
+  margin-top: 1mm;
+  color: #6e4f38;
+}
+
+p {
+  margin: 0 0 2mm;
+}
+
+ul {
+  margin: 0 0 2mm;
+  padding-left: 5mm;
+}
+
+li {
+  margin-bottom: 1mm;
+}
+
+a {
+  color: #5e3b52;
+  text-decoration: none;
+}
+
+strong {
+  color: #2b2720;
+}
+
+li,
+p {
+  page-break-inside: avoid;
+}

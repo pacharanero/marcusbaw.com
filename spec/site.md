@@ -64,14 +64,22 @@ The talk slug is the presentations-workspace folder name without its `YYYY-` pre
 
 ### Talk pages
 
-A talk page is an ordinary Markdown page in this Zensical site, one per talk, built like any other documentation page. It is the site's index entry for a talk: when and where it was given, what it was about, and the deck itself embedded so a visitor can flick through it without leaving the site. No template override or macro is needed; the details are plain Markdown in the page body, and only the standard Zensical fields go in front matter.
+A talk page is an ordinary Markdown page in this Zensical site, one per talk, built like any other documentation page. It is the site's index entry for a talk: when and where it was given, what it was about, and the deck itself embedded so a visitor can flick through it without leaving the site. No template override or macro is needed.
+
+Each talk page's front matter is the single source of its details: `title`, `description`, `date` (only when exact), `when` (as displayed: a date, a month or a year), `event`, `location`, `with`, `nav_title` (the short sidebar title), `slides` (the deck's URL), `pdf` (a file beside the page), `recording` (a public URL), `short_url` and `tags`. `s/sync-talks` generates the year pages, the list on the Presentations page and the Presentations nav in `mkdocs.yml` from it; CI and the pre-commit hook run `s/sync-talks --check`. `s/new-talk` creates a new talk page and registers its short URL. The page body repeats the details in prose, written once when the page is created.
 
 ```markdown
 ---
 title: Open source is the only way you'll get digital PEWS charts everywhere
 description: Why an openly maintained chart is the realistic route to digital PEWS in every trust.
 date: 2026-12-03
-tags: [digital-pews, open-source]
+when: "3 December 2026"
+event: "RCPCH Paediatric Clinical Health Technology conference (PCHT 2026)"
+location: "Sheffield"
+nav_title: "Digital PEWS everywhere (PCHT 2026)"
+slides: https://ohtf.github.io/pcht2026/
+short_url: pews
+tags: [child-health, open-source, clinical-safety]
 ---
 
 # Open source is the only way you'll get digital PEWS charts everywhere
@@ -92,7 +100,7 @@ One-paragraph summary of the talk.
 
 R3 result (4 December 2026): a cross-origin GitHub Pages deck embeds cleanly in a Markdown talk page with no template override. GitHub Pages sends no frame-blocking headers, the deck's own controls work inside the frame, and Marp decks also need `screen-wake-lock` in the iframe's `allow` list to avoid a console error. The `redirects` plugin writes an HTML redirect page for an external URL, and `/pews` and `/pews/` both reached the deck in Chromium.
 
-A talk whose deck has no public web home still gets a talk page, with "Slides: not online yet" in place of the button and embed. Unknown details are left out rather than guessed: a talk with no recorded event shows only its date.
+A talk whose deck has no public web home still gets a talk page. If its PDF has been cleared (see PDFs of decks below), the page shows the first slide linking to the PDF and an "Open slides (PDF)" button; otherwise it says "Slides: not online yet". Unknown details are left out rather than guessed: a talk with no recorded event shows only its date.
 
 Every talk page has, in this order: title; date, event and location; a one-paragraph summary; an "Open slides" button with the short URL shown as text; the embedded deck in a 16:9 `deck-embed` frame (styled in `extra.css`); then links to the PDF, recording and source where they exist. Tags come from front matter. A PDF-only deck shows a first-page image linking to the PDF instead of an iframe; a Google Slides deck embeds its publish-to-web URL.
 
@@ -103,6 +111,19 @@ Decision (Q3, 4 December 2026): decks stay where Marcus made them. The site neve
 - A deck in a deck repo with a working GitHub Pages URL is linked and embedded from its talk page. Example: `ohtf/pcht2026`.
 - A deck that exists only in the presentations workspace cannot be linked until it has a public home. If Marcus wants one published, it gets its own deck repo with GitHub Pages, as his other decks have, and is then indexed here.
 - Decks keep house-style `presentations.md` conventions (pinned Reveal.js CDN, Solarized, Oswald). Fixing an old deck is work in its own repo, not here.
+
+### PDFs of decks
+
+Decision (Q19 and R25, 4 December 2026): PDFs live in this repository next to their talk page, `docs/presentations/<year>/<slug>.pdf`, compressed with Ghostscript (`/ebook`). This is the one exception to "the site does not host decks": a PDF is a static record, not a deck project. Two kinds:
+
+- **The only copy online**, for decks with no web home. The talk page shows the first slide (`<slug>.webp`) linking to the PDF.
+- **A snapshot of a live web deck**, offered as "Slides as PDF: download" so the talk survives if the deck breaks. Reveal.js decks are printed with Reveal's `?print-pdf` mode through Chromium; DeckTape loops on the older decks.
+
+Every PDF is checked page by page before it is committed: a text scan for NHS numbers, dates of birth and similar, then a visual check of every page for clinical-system screenshots, photographs of people and third-party material. A deck is held back when it shows real patient record content, identifiable people without known consent (especially children), heavy use of other people's copyrighted images, or co-presenters' material they have not agreed to publish; Q21 lists the held decks. PDFs and cover images carry `LicenseRef-Slides` (`LICENSES/LicenseRef-Slides.txt`): Marcus's own words are CC-BY-SA-4.0, third-party material is not licensed for reuse.
+
+### Tags
+
+Decision (R17, 4 December 2026, proposed for Marcus's review): a fixed vocabulary of 13 tags, enforced by `tags_allowed` in `mkdocs.yml`: `best-practice-as-code`, `child-health`, `clinical-medicine`, `clinical-safety`, `community`, `general-practice`, `growth-charts`, `health-data`, `interoperability`, `nhs-it`, `open-source`, `productivity`, `usability`. Every talk and post has at least one. `/tags/` lists them; the old Hugo tag URLs redirect there.
 
 ### Short URLs
 
@@ -216,6 +237,7 @@ The old RSS feed at `/index.xml` cannot be redirected with an HTML page. Accept 
 
 - Press items are other people's articles. Their entries give the headline, publication, date, a short attributed quotation where it helps, and a link. Never copy the full article text, even where the forum post did. Link to an Internet Archive snapshot alongside the original where the original is at risk of disappearing.
 - Do not publish other people's slides or recordings without their permission. The 2025 Child Health Tech conference folder contains other speakers' material.
+- Two decks already public in their own repositories, `2014-nhsopensource-centiles` and `2014-scimp-curriculum`, contain clinical-system screenshots with what may be real patient details (Q22). Their talk pages do not embed or link them until Marcus has checked.
 - Review pre-2010 clinical talks for patient-identifiable images or case details before publishing them. Until each is reviewed, these talks have talk pages but no slides online; at least one (carbon monoxide poisoning, 2003) includes a case history.
 - Written work in the presentations workspace that was not a talk (a 1998 essay, the 1999 Cohen Prize case report, 2001 bradycardia notes and 2004 salicylate teaching notes) is not published. The 1999 report contains patient details and must never be published.
 - Keep existing caveats with their talks, such as the PEWS deck's note that its chart is pre-alpha and its patient data synthetic.

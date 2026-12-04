@@ -26,14 +26,15 @@ Pushing to `live` deploys the public site, so push only when Marcus asks.
 - [ ] **R15 - Repoint forum CVs.** Superseded: the three CV topics are retired and redirected with everything else in R34, and the first R34 batch should be the CV topics.
 - [ ] **R16 - PDF CV.** Produce a downloadable PDF from the CV page with WeasyPrint or a print stylesheet.
 - [ ] **R17 - Tags.** Define a small agreed tag vocabulary (`tags_allowed`), add the `/tags/` index, and tag talks and posts.
-- [ ] **R18 - Earlier presentations, year by year.** Start with 2025 and work backwards. For each year: inventory the talks, check rights and patient data, write talk pages, export PDFs for pptx and odp decks (home decided by Q19), link recordings, and add short URLs only for talks that need them. Each year is a separate commit.
-- [ ] **R19 - Decade grouping.** Once the Presentations sidebar holds more than about eight years, group the years into decades.
+- [~] **R18 - Earlier presentations.** Talk pages for 53 earlier talks from 2003 to 2025, from the presentations workspace and the forum, done 4 December 2026. 28 embed their live deck (26 Reveal.js deck repos and 2 published Google Slides); the rest say "Slides: not online yet". Remaining: PDFs for decks with no web home (Q19, then a rights and patient-data check per deck), the missing events and dates (Q20), and recordings (R23).
+- [ ] **R19 - Decade grouping.** Dropped 4 December 2026: Marcus chose one folding sidebar item per year instead (`spec/site.md`, Information architecture).
 - [ ] **R20 - New talk scaffold.** Add `s/new-talk <year> <slug>` to create a talk page with the standard layout and register its short URL.
 - [ ] **R21 - Projects section.** Includes the forum project items in `forum-migration.md` (for example the Epilepsy12 audit engine, the RCGP COVID response forum, Leigh Hackspace).
 - [ ] **R22 - Publications section.** Start with the 2025 *Archives of Disease in Childhood* paper and the 2004 JICS letter, both from the forum.
 - [ ] **R23 - Recordings.** Choose the host for recordings (Internet Archive, YouTube or Vimeo), upload the existing recordings that Marcus owns, and embed them from talk and appearance pages.
 - [ ] **R24 - Older writing.** Import selected posts from forums other than bawmedical.co.uk (whose blog moves in full in R30) with their original dates and a link to the original.
 - [ ] **R25 - Static snapshots of old decks.** Export a PDF of each old Reveal.js deck with DeckTape as a fallback against CDN or embedded-content rot.
+- [ ] **R35 - Broken files in old deck repos.** Five embedded decks load with missing files, found on 4 December 2026: `nhos-redhat-leeds-2017.11.14` (theme `css/theme/nhsbuntu.css`, so its white logo is invisible on the first slide), `prsb-child-health-gp-perspective` (four screenshots), `2021-hett-dgc-rc3.0-ositowfm` (`paper.css`), `2014-nhsopensource-centiles` (one EMIS screenshot) and `hackyourproductivity` (an embedded Google document that returns 410). Fix each in its own repo; check the screenshots contain no patient data before restoring them.
 - [ ] **R26 - CI checks.** Add link checking, a nav orphan check, and a check that the built site and individual files stay within the size budget in `site.md`.
 
 ## Phase 3 - taking over from bawmedical.co.uk

@@ -46,7 +46,8 @@ The source material is in the presentations workspace, Marcus's local cloud-sync
 - Many Reveal.js decks already have deck repos under `pacharanero`, some with live Pages URLs (for example <https://pacharanero.github.io/2025-lets-talk-digital-clinical-safety/>).
 - About 2.4 GB of the workspace is video, and several files exceed GitHub's 100 MB limit. None of it is committed (see Media and size budget in `site.md`).
 - `2025-child-health-tech-conference-cht2025-presentation-slides` contains other speakers' slides and recordings. Check rights before publishing anything from it.
-- These are migrated year by year from R18 onwards.
+- Migrated on 4 December 2026 (R18): 53 talk pages from 2003 to 2025. Two pairs of folders were one talk each (`2016-hackyourproductivity` and `2016-productivity-workshop`; `2021-hett-dgc-rc3.0-apis` and `2021-hett-dgc-rc3.0-ositowfm`), as were the 2017 "Why are health apps so hard?" deck and its recording, and the two 2018 Pint of Science folders. Left out: four pieces of written work that were not talks (1998, 1999, 2001, 2004 salicylate; see `site.md`, Rights and privacy) and five folders whose status is unclear (Q20).
+- The CHT 2025 folder holds other speakers' slides and recordings, which stay out. Marcus's own talk there has its own deck repo, `pacharanero/2025-rcpch-incubator-child-health-tech-conference`, which is embedded.
 
 ## Other sources for later sections
 

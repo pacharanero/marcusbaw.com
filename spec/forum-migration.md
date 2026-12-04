@@ -78,24 +78,24 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 1248 | 2025-11-18 | Archives of Disease in Childhood - RCPCH incubator: a new model for building open, sustainable digital health | Publications | 2 | listed |
 | 1210 | 2025-08-27 | Reasons Not To Use WhatsApp for Professional Purposes | Check: Blog or Publications | | listed |
 | 1094 | 2025-04-08 | Guitarist on several songs on Harrison Rimmer album "Cheaper Than Therapy" | Music | | listed |
-| 1044 | 2024-12-19 | Let's Do Digital 'In-House Development' Debate 2022 | Media: appearance | | listed |
-| 1043 | 2024-12-18 | Let's Do Digital Christmas Webinar 2024 | Media: appearance | | listed |
-| 953 | 2024-06-15 | 2012 OpenGPSoC Presentation | Presentations 2012 | | listed |
+| 1044 | 2024-12-19 | Let's Do Digital 'In-House Development' Debate 2022 | Presentations 2022 | | migrated |
+| 1043 | 2024-12-18 | Let's Do Digital Christmas Webinar 2024 | Presentations 2024 | | migrated |
+| 953 | 2024-06-15 | 2012 OpenGPSoC Presentation | Presentations 2012 | | migrated |
 | 917 | 2024-02-23 | Forth Valley goes live with RCPCH GrowthAPI, Morse EPR integration | Media: press | | listed |
 | 906 | 2024-01-31 | Quoted in article on GP remote working (iQ magazine) | Media: press | | listed |
 | 904 | 2024-01-29 | Instructable: Hack a Swiss Army Knife to Have a Carbon Steel Blade | Making | | listed |
 | 892 | 2024-01-18 | Concerns over new laws that could end use of WhatsApp in the NHS | Media: press | 2 | listed |
 | 880 | 2023-12-12 | Debunk of Observer Article on Federated Data Platform | Check: Blog or Media: press | | listed |
 | 875 | 2023-11-15 | On what planet is this sale of identifiable patient data acceptable? | Check: Blog or Media: press | | listed |
-| 871 | 2023-11-08 | RCPCH Digital Growth Charts presentation at BCS PHCSG Conference 2023 | Presentations 2023; see Q15 with 820 | | listed |
-| 872 | 2023-11-08 | "Digital Child Growth Assessment - from print to digital for better child health" - HTN NOW November 2020 | Presentations 2020 | | listed |
+| 871 | 2023-11-08 | RCPCH Digital Growth Charts presentation at BCS PHCSG Conference 2023 | Presentations 2023; absorbs 820 | | migrated |
+| 872 | 2023-11-08 | "Digital Child Growth Assessment - from print to digital for better child health" - HTN NOW November 2020 | Presentations 2020 | | migrated |
 | 860 | 2023-10-23 | Set up the 2020 Official RCGP COVID Response Forum | Projects | | listed |
 | 859 | 2023-10-23 | Founded Leigh Hackspace | Projects | | listed |
 | 824 | 2023-10-21 | Volunteer-led NHoS project ending after legal challenge | Media: press | | listed |
 | 823 | 2023-10-21 | Campaigners warn NHS still not transparent about FDP bidder | Media: press | | listed |
 | 822 | 2023-10-21 | Rewired Big Debate: How can the NHS Gain Maximum Benefit from Tech and Data? | Media: appearance | | listed |
 | 821 | 2023-10-21 | Exclusive: NHS hospitals told to share patient data with US 'spy-tech' firm | Media: press | | listed |
-| 820 | 2023-10-21 | BCS Primary Health Care Specialist Group Conference 2023 | Check: may duplicate 871 (Q15) | | listed |
+| 820 | 2023-10-21 | BCS Primary Health Care Specialist Group Conference 2023 | Merge into 871 (Presentations 2023) | | migrated |
 | 795 | 2023-09-25 | A Modern Guide To Networks (book) | Check: Publications? | | listed |
 | 826 | 2023-09-18 | Digital Health Networks webinar debates Federated Data Platform | Media: appearance | | listed |
 | 827 | 2023-07-13 | Digital Health Networks Debate: "The NHS is ready for clinical use of AI - Ep 2" | Media: appearance | | listed |
@@ -121,8 +121,8 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 832 | 2021-06-06 | Interview Series: clinicians that code, Dr Marcus Baw and Dr Simon Chapman - htn | Media: press; see Q15 with 428 | | listed |
 | 196 | 2020-11-10 | Royal Colleges 3.0 | Check: Presentations 2020; see Q15 with 203 | 3 | listed |
 | 830 | 2020-10-11 | SARDisms 06 - Marcus Baw | Media: appearance | 3 | listed |
-| 857 | 2020-09-19 | FCI Webinar - "How to fix a national clinical safety issue...." - starting the conversation | Media: appearance | | listed |
-| 848 | 2020-09-17 | International Federation for Integrated Care (ICIC) Virtual Conference 2020 | Check: Presentations 2020 | | listed |
+| 857 | 2020-09-19 | FCI Webinar - "How to fix a national clinical safety issue...." - starting the conversation | Presentations 2020 (chaired, with slides) | | migrated |
+| 848 | 2020-09-17 | International Federation for Integrated Care (ICIC) Virtual Conference 2020 | Presentations 2020 | | migrated |
 | 852 | 2020-08-26 | Microsoft mono-culture 'putting NHS at risk of cyber attack' | Media: press | | listed |
 | 829 | 2020-07-08 | The NHS as a Public-Private Wealth Transfer Mechanism | Merge into blog 1077 (Q15) | | listed |
 | 853 | 2019-07-09 | Amazon in NHS deal to give patients medical tips | Media: press | | listed |
@@ -131,13 +131,13 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 846 | 2018-08-23 | Cawoodstock - a free grassroots music festival in Cawood, Yorkshire | Music | | listed |
 | 847 | 2018-07-16 | Digital Health Summer Schools - Hack Days 2019 | Check: Projects | | listed |
 | 854 | 2018-01-18 | NHS: Thanks for the free work, Linux nerds, now face our trademark cops | Media: press | | listed |
-| 1150 | 2017-11-14 | 2017 NHoS Presentation RedHat Leeds | Presentations 2017 | | listed |
-| 868 | 2017-10-11 | Essential Apps for the busy GP - presentation at BCS PHCSG Education Day | Presentations 2017 | | listed |
+| 1150 | 2017-11-14 | 2017 NHoS Presentation RedHat Leeds | Presentations 2017 | | migrated |
+| 868 | 2017-10-11 | Essential Apps for the busy GP - presentation at BCS PHCSG Education Day | Presentations 2017 | | migrated |
 | 835 | 2017-04-17 | An appointment with Dr Hacker \| BCS | Media: press | | listed |
 | 845 | 2016-11-01 | Clinical Usability Survey - Dr Marcus Baw & Jon Hoeksma | Check: Projects or Publications | 2 | listed |
 | 855 | 2016-08-16 | Leigh Hackspace fuels a small town's creativity and digital ambitions | Media: press | | listed |
 | 841 | 2015-09-23 | NHS Hack Day Manchester 2015 | Check: Projects | | listed |
-| 838 | 2014-10-20 | SCIMP 2014 Update on Informatics in the nMRCGP Curriculum | Presentations 2014 | | listed |
+| 838 | 2014-10-20 | SCIMP 2014 Update on Informatics in the nMRCGP Curriculum | Presentations 2014 | | migrated |
 | 903 | 2014-06-28 | Instructable: Hack a Weber Rapidfire into an Awesome Woodstove | Making | 2 | listed |
 | 901 | 2014-06-07 | Instructable: Simple Self-filter Mash Tun for All-grain Beer | Making | | listed |
 | 62 | 2013-08-01 | Jan-Aug 2013 - SNOMED-CT Expert Group of the Joint GP IT Committee (JGPITC) | Check: Projects or CV only | | listed |

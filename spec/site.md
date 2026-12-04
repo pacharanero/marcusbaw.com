@@ -44,7 +44,9 @@ Professional sections come first in the nav; Making and music comes last so the 
 
 Tags (`/tags/`) give the cross-cutting topic view, for example open source, clinical safety or growth charts across talks, posts, appearances and projects. They come after the first release (R17).
 
-Decision: tabs by type, not by year. The first idea was a top tab per year for a presentations-only site, but with several content types and talks spread over about 20 years from 1998 to 2026, year tabs would crowd out the other sections. Once the Presentations sidebar holds more than about eight years, group years into decades (2020s, 2010s, 2000s, 1990s).
+Decision: tabs by type, not by year. The first idea was a top tab per year for a presentations-only site, but with several content types and talks spread over more than 20 years, year tabs would crowd out the other sections.
+
+Decision (4 December 2026, Marcus): inside Presentations, each year is a top-level item in the left sidebar and folds open to show its talks; only the current page's year is open. This replaces the earlier plan to group years into decades (R19): the list of years is long but scannable, and search covers the rest. The `navigation.sections` feature is off so that sections fold rather than render as fixed headings.
 
 ## Presentations
 
@@ -58,7 +60,7 @@ docs/presentations/
     `-- <slug>.md       talk page
 ```
 
-The talk slug is the presentations-workspace folder name without its `YYYY-` prefix, for example `2026-digital-pews-pcht2026` becomes `/presentations/2026/digital-pews-pcht2026/`.
+The talk slug is the presentations-workspace folder name without its `YYYY-` prefix, for example `2026-digital-pews-pcht2026` becomes `/presentations/2026/digital-pews-pcht2026/`. Slugs are lowercased and keep only letters, digits and hyphens, and a long or unclear folder name may be shortened (`2025-child-health-tech-conference-cht2025-presentation-slides` became `rcpch-incubator-cht2025`). When two folders hold the same talk (a deck and its recording, or a deck and a copy), they share one talk page.
 
 ### Talk pages
 
@@ -89,6 +91,8 @@ One-paragraph summary of the talk.
 ```
 
 R3 result (4 December 2026): a cross-origin GitHub Pages deck embeds cleanly in a Markdown talk page with no template override. GitHub Pages sends no frame-blocking headers, the deck's own controls work inside the frame, and Marp decks also need `screen-wake-lock` in the iframe's `allow` list to avoid a console error. The `redirects` plugin writes an HTML redirect page for an external URL, and `/pews` and `/pews/` both reached the deck in Chromium.
+
+A talk whose deck has no public web home still gets a talk page, with "Slides: not online yet" in place of the button and embed. Unknown details are left out rather than guessed: a talk with no recorded event shows only its date.
 
 Every talk page has, in this order: title; date, event and location; a one-paragraph summary; an "Open slides" button with the short URL shown as text; the embedded deck in a 16:9 `deck-embed` frame (styled in `extra.css`); then links to the PDF, recording and source where they exist. Tags come from front matter. A PDF-only deck shows a first-page image linking to the PDF instead of an iframe; a Google Slides deck embeds its publish-to-web URL.
 
@@ -212,7 +216,8 @@ The old RSS feed at `/index.xml` cannot be redirected with an HTML page. Accept 
 
 - Press items are other people's articles. Their entries give the headline, publication, date, a short attributed quotation where it helps, and a link. Never copy the full article text, even where the forum post did. Link to an Internet Archive snapshot alongside the original where the original is at risk of disappearing.
 - Do not publish other people's slides or recordings without their permission. The 2025 Child Health Tech conference folder contains other speakers' material.
-- Review pre-2010 clinical talks for patient-identifiable images or case details before publishing them.
+- Review pre-2010 clinical talks for patient-identifiable images or case details before publishing them. Until each is reviewed, these talks have talk pages but no slides online; at least one (carbon monoxide poisoning, 2003) includes a case history.
+- Written work in the presentations workspace that was not a talk (a 1998 essay, the 1999 Cohen Prize case report, 2001 bradycardia notes and 2004 salicylate teaching notes) is not published. The 1999 report contains patient details and must never be published.
 - Keep existing caveats with their talks, such as the PEWS deck's note that its chart is pre-alpha and its patient data synthetic.
 - Each talk is published deliberately. A talk not yet cleared stays out of the repo rather than sitting in it as a draft.
 - Not public (Q4): the 2026 GitEHR pitch deck. Not talks, because they were never delivered (Q5): the 2026 NHS data centres deck, the 2026 `sct` walkthrough and the digital preservation draft. None of these appears on the site unless Marcus decides otherwise.

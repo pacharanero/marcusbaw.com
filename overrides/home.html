@@ -7,7 +7,9 @@
   renders below it as normal content.
 
   The introduction's copy lives in the `intro:` front matter of docs/index.md,
-  so it can be edited without touching this template.
+  so it can be edited without touching this template. Action links are site
+  paths such as `cv/`, not Markdown paths: front matter is not rewritten the
+  way links in the page body are. s/linkcheck catches a wrong one.
 -#}
 {% extends "main.html" %}
 

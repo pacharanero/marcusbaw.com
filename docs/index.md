@@ -12,9 +12,9 @@ intro:
   photo_alt: Black and white portrait photograph of Marcus Baw.
   actions:
     - label: Presentations
-      link: presentations/index.md
+      link: presentations/
     - label: CV
-      link: cv/index.md
+      link: cv/
 ---
 
 # Marcus Baw

@@ -1,16 +1,17 @@
 # marcusbaw.com specification
 
-This folder specifies the rebuild of marcusbaw.com as a Zensical personal site that will grow into an archive of Marcus Baw's work: presentations, CV, writing, projects, publications and media.
+This folder specifies the rebuild of marcusbaw.com as a Zensical personal site that becomes the canonical home for everything about Marcus Baw: presentations, CV, writing, media appearances and press, projects, publications, and making and music. It takes over the personal content now on the Baw Medical forum.
 
-The first release replaces the 2023 Hugo site with a landing page, the CV, the two existing blog posts and the 2026 presentations. Everything else is migrated in afterwards, one content type and one year at a time.
+The first release replaces the 2023 Hugo site with a landing page, the CV, the two existing blog posts and the 2026 presentations. Everything else, including the forum content, is migrated in afterwards, one content type and one year at a time.
 
 ## Reading order
 
 1. [site.md](site.md) - what the site is, how it is built, and the decisions already made.
 2. [ubiquitous-language.md](ubiquitous-language.md) - the terms to use for talks, decks and URLs.
 3. [content-inventory.md](content-inventory.md) - what exists today and where it lives.
-4. [roadmap.md](roadmap.md) - the work queue, with stable `R` codes.
-5. [queries.md](queries.md) - open questions that need Marcus's decision, with recommendations.
+4. [forum-migration.md](forum-migration.md) - every bawmedical.co.uk topic that moves here, its target section and its migration state.
+5. [roadmap.md](roadmap.md) - the work queue, with stable `R` codes.
+6. [queries.md](queries.md) - open questions that need Marcus's decision, with recommendations.
 
 ## Which file owns what
 

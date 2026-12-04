@@ -19,8 +19,12 @@ What exists today and where it lives. The 2026 rows were checked on 4 December 2
 | Source | Status |
 | --- | --- |
 | <https://bawmedical.co.uk/t/dr-marcus-baw-cv-2026/12> (raw: <https://bawmedical.co.uk/raw/12>) | Current consolidated CV, updated September 2026. Migrate (R9). |
-| <https://bawmedical.co.uk/t/clinical-medicine-cv/703> | Already points to topic 12. Repoint to the site after launch (R15). |
-| <https://bawmedical.co.uk/t/software-developer-sysadmin-and-health-technology-cv/69> | Already points to topic 12. Repoint to the site after launch (R15). |
+| <https://bawmedical.co.uk/t/clinical-medicine-cv/703> | Already points to topic 12. Retire and redirect to `/cv/` (R34). |
+| <https://bawmedical.co.uk/t/software-developer-sysadmin-and-health-technology-cv/69> | Already points to topic 12. Retire and redirect to `/cv/` (R34). |
+
+## bawmedical.co.uk
+
+The forum's `cv` (3 topics), `blog` (40) and `marcus-baw` (73) categories move here in full. Every topic is listed, with its proposed target section and migration state, in [forum-migration.md](forum-migration.md). The `services` category (Contact, List of Baw Medical Discourses, Discourse Forums as a Service) is Baw Medical business and stays on the forum.
 
 ## 2026 talks
 
@@ -46,4 +50,4 @@ The source material is in the presentations workspace, Marcus's local cloud-sync
 
 - Publications: the 2025 *Archives of Disease in Childhood* paper on the RCPCH Incubator (<https://doi.org/10.1136/archdischild-2025-329017>), plus older work from the 1998-2009 clinical talks.
 - Projects: those named in the CV, including Digital Growth Charts, `sct`, `greenbook`, `nhs-number`, `SAFETY.md`, Digital PEWS and GitEHR.
-- Writing: posts on bawmedical.co.uk and other forums, imported selectively (R24).
+- Writing: the forum `blog` category moves in full (R30). Posts on other forums are imported selectively (R24).

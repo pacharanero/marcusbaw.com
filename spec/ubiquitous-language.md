@@ -14,5 +14,13 @@ Use these terms in page copy, front matter, file names, scripts and commit messa
 | Site-owned deck | A deck stored in this repository under `decks/` and published by this site. | |
 | Year page | The page listing the talks for one year, such as `/presentations/2026/`. | |
 | Post | A blog entry under `/blog/`. | "Article", "entry" |
-| Media | Recorded video or audio of Marcus's work. Never committed to Git; hosted elsewhere and embedded or linked. | |
+| Media | The site section (top tab and `/media/`) for appearances and press. | "Media" for a video file; say "recording" |
+| Appearance | One podcast episode, webinar, panel debate or broadcast interview in which Marcus took part without presenting his own deck. If he presented a deck, it is a talk. | "Guest spot", "feature" |
+| Press | Articles by other people that quote, interview in writing, or report on Marcus or his work. One article is a press item. | "Coverage" as a heading, "mention" |
+| Recording | Video or audio of a talk or appearance. Never committed to Git; hosted elsewhere and embedded or linked. | "Media" for a single file |
+| Making | The section for instructables, builds and recipes for things Marcus has made. | "Hobbies", "DIY" |
+| Music | The section for Marcus's guitar work on recordings and music events he has run or played. | |
+| Forum topic | A topic on bawmedical.co.uk, identified by its numeric ID. | "Thread" |
+| Migrated | A forum topic whose content now has a live page on marcusbaw.com. | |
+| Retired | A migrated forum topic that has been deleted (or, with outside replies, closed) and redirected to its page here. | "Archived", "removed" |
 | Presentations workspace | Marcus's local, cloud-synced folder holding every historical deck in `YYYY-slug` folders. It is source material, not part of this repo. | |

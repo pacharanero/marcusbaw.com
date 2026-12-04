@@ -9,7 +9,7 @@ Work on a branch until R12. Pushing to `live` or `main` deploys the public site,
 - [ ] **R1 - Agent instructions.** Add `agent-instructions.md`, with thin `AGENTS.md` and `CLAUDE.md` pointers, per house-style `agents.md`. Cover read-first order (`spec/README.md` first), the validation commands (`s/build`, rendered checks), the rule that pushing to `live` or `main` deploys, and the rule against committing media or third-party material.
 - [ ] **R2 - Zensical scaffold.** On a working branch, add `mkdocs.yml`, a pinned `requirements.txt`, `docs/`, `docs/CNAME`, `docs/stylesheets/extra.css`, and new `s/serve` and `s/build`. Leave the Hugo files in place until R12. Add `site/` to `.gitignore`.
 - [ ] **R3 - Spike: decks, embeds and templates.** Prove with one real deck of each kind: (a) a site-owned HTML deck with assets copied verbatim into `site/` and served at `/presentations/2026/<slug>/slides/`; (b) an iframe embed of a cross-origin deck (`https://ohtf.github.io/pcht2026/`), including fullscreen and keyboard focus; (c) a top-level short URL from the `redirects` plugin that points to an external URL; (d) talk front matter rendered by a theme override, or by macros if overrides cannot do it; (e) whether the `exclude` plugin makes keeping decks inside `docs/` safe. Record the results in `site.md`.
-- [ ] **R4 - Visual identity.** Implement the Oswald and Solarized-derived identity in `extra.css` and check contrast against WCAG 2.2 AA. Depends on Q6.
+- [ ] **R4 - Visual identity.** Implement the Marcus Baw identity from `site.md` (Visual identity): self-hosted Oswald in `fonts.css`, the light and dark token sets in `extra.css` mapped to Zensical's custom palette hooks, and the scheme toggle. Re-check every colour pair in the built site against WCAG 2.2 AA, in both schemes. Q6 is resolved.
 - [ ] **R5 - Home page.** Theme override without documentation sidebars, intro, photo, recent talks and profile links, as `site.md` describes. Depends on Q7 and Q13.
 - [ ] **R6 - Presentations section.** `/presentations/` index, the 2026 year page, and talk pages for every 2026 talk Marcus has cleared (Q4, Q5). Each page follows the talk front matter and content rules in `site.md`.
 - [ ] **R7 - Short URLs.** One short URL per 2026 talk, checked against the reserved names list, and tested in a browser. Depends on Q1 and Q2.
@@ -23,15 +23,28 @@ Work on a branch until R12. Pushing to `live` or `main` deploys the public site,
 ## Phase 2 - growing the archive
 
 - [ ] **R14 - CV updates.** Bring the CV up to date with activity since September 2026. Needs Marcus's input (Q9).
-- [ ] **R15 - Repoint forum CVs.** Edit the three CV topics on bawmedical.co.uk so they point at `marcusbaw.com/cv/`. This is a public change on another site; Marcus approves the wording first.
+- [ ] **R15 - Repoint forum CVs.** Superseded: the three CV topics are retired and redirected with everything else in R34, and the first R34 batch should be the CV topics.
 - [ ] **R16 - PDF CV.** Produce a downloadable PDF from the CV page with WeasyPrint or a print stylesheet.
 - [ ] **R17 - Tags.** Define a small agreed tag vocabulary (`tags_allowed`), add the `/tags/` index, and tag talks and posts.
 - [ ] **R18 - Earlier presentations, year by year.** Start with 2025 and work backwards. For each year: inventory the talks, check rights and patient data, write talk pages, export PDFs for pptx and odp decks, link recordings, and add short URLs only for talks that need them. Each year is a separate commit.
 - [ ] **R19 - Decade grouping.** Once the Presentations sidebar holds more than about eight years, group the years into decades.
 - [ ] **R20 - New talk scaffold.** Add `s/new-talk <year> <slug>` to create a talk page with the standard front matter and register its short URL.
-- [ ] **R21 - Projects section.**
-- [ ] **R22 - Publications section.** Start with the 2025 *Archives of Disease in Childhood* paper.
-- [ ] **R23 - Media section.** Choose the host for recordings (Internet Archive, YouTube or Vimeo), upload the existing recordings that Marcus owns, and embed them from talk pages.
-- [ ] **R24 - Older writing.** Import selected posts from bawmedical.co.uk and elsewhere into the blog with their original dates and a link to the original.
+- [ ] **R21 - Projects section.** Includes the forum project items in `forum-migration.md` (for example the Epilepsy12 audit engine, the RCGP COVID response forum, Leigh Hackspace).
+- [ ] **R22 - Publications section.** Start with the 2025 *Archives of Disease in Childhood* paper and the 2004 JICS letter, both from the forum.
+- [ ] **R23 - Recordings.** Choose the host for recordings (Internet Archive, YouTube or Vimeo), upload the existing recordings that Marcus owns, and embed them from talk and appearance pages.
+- [ ] **R24 - Older writing.** Import selected posts from forums other than bawmedical.co.uk (whose blog moves in full in R30) with their original dates and a link to the original.
 - [ ] **R25 - Static snapshots of old decks.** Export a PDF of each old Reveal.js deck with DeckTape as a fallback against CDN or embedded-content rot.
 - [ ] **R26 - CI checks.** Add link checking, a nav orphan check, and a check that the built site and individual files stay within the size budget in `site.md`.
+
+## Phase 3 - taking over from bawmedical.co.uk
+
+The forum topics move by section. Presentations from the forum join their year in R18; projects and publications join R21 and R22.
+
+- [~] **R27 - Forum inventory.** `forum-migration.md` lists all 116 topics with proposed targets. Remaining: Marcus confirms the `Check` rows and duplicates (Q14, Q15).
+- [ ] **R28 - Forum importer.** `tools/import-forum-topic.py` with an `s/import-forum-topic <id> <target>` wrapper, as `site.md` describes. Test it on one topic of each kind: a plain blog post, a post with uploaded images, a topic with follow-ups, and a press item that is mostly a onebox.
+- [ ] **R29 - Spike: Discourse permalinks.** On one test topic, with Marcus's approval, prove that deleting a topic and adding a permalink redirects `/t/<slug>/<id>`, `/t/<id>`, `/t/<slug>/<id>/<n>` and `/raw/<id>` to an external URL, using `permalink_normalizations` if needed. Record the result in `site.md`.
+- [ ] **R30 - Forum blog.** Import the 40 `blog` topics into `docs/blog/posts/` with their original dates.
+- [ ] **R31 - Media section.** `/media/` with appearances and press, newest first, built from the forum items marked `Media` in `forum-migration.md`. Appearances link or embed their recording; press items follow the press rule in `site.md`.
+- [ ] **R32 - Making and music.** `/making/` and `/music/` from the forum items marked `Making` and `Music`.
+- [ ] **R33 - Retire script.** `s/retire-forum-topic` using the Discourse API, with the API key read from the environment, never committed. Dry run by default: it lists each topic, re-checks for replies from anyone other than Marcus, and shows the permalink it would create. `--apply` deletes the topic (or closes it and adds the pointer note, if it has outside replies) and creates the permalink.
+- [ ] **R34 - Retire forum copies.** In batches approved by Marcus, starting with the CV topics: run R33 for every `migrated` topic, check each old URL in a browser, mark the topic `retired` in `forum-migration.md`, and update the emptied category descriptions.

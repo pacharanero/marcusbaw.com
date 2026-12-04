@@ -35,7 +35,7 @@ Pushing to `live` deploys the public site, so push only when Marcus asks.
 - [ ] **R24 - Older writing.** Import selected posts from forums other than bawmedical.co.uk (whose blog moves in full in R30) with their original dates and a link to the original.
 - [~] **R25 - Static snapshots of old decks.** PDF snapshots of 24 of the 26 live Reveal.js decks, offered as downloads (4 December 2026). Remaining: the 2014 centiles and SCIMP decks, after Q22.
 - [x] **R35 - Broken files in old deck repos.** Fixed 4 December 2026 in each deck's own repo: `nhos-redhat-leeds-2017.11.14` (restored its NHSbuntu theme from history), `prsb-child-health-gp-perspective` (restored three images from history with alt text, dropped the scanned-document slide rather than restore it (see Q22), and loaded League Gothic from the Reveal.js CDN) and `2021-hett-dgc-rc3.0-ositowfm` (removed the Reveal.js 3 print stylesheet loader). Left as they are: `hackyourproductivity`, whose dead Google document is one of several live-website demos embedded in a 2016 workshop deck, and `2014-nhsopensource-centiles`, whose missing EMIS screenshot is moot until Q22 is settled.
-- [~] **R26 - CI checks.** The nav orphan check (`s/check-docs-nav`) runs in CI. Remaining: link checking, and a check that the built site and individual files stay within the size budget in `site.md`.
+- [x] **R26 - CI checks.** CI runs the nav orphan check, `s/linkcheck` (every internal link, asset and anchor in the built site; external links are deliberately not checked) and `s/check-size` (10 MB per committed file, 500 MB for the site). The first link check found the home page's two buttons broken on the live site (fixed 4 December 2026).
 
 ## Phase 3 - taking over from bawmedical.co.uk
 

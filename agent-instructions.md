@@ -32,6 +32,8 @@ This file is the entry point for AI coding agents. Read it before changing anyth
 - `s/sync-talks` - regenerate the year pages, the Presentations list and the nav from talk front matter (`--check` in CI).
 - `s/new-talk` - create a talk page, register its short URL and sync.
 - `s/cv-pdf` - rebuild the PDF CV after editing `docs/cv/index.md` (`--check` in CI; needs `requirements-pdf.txt`).
+- `s/linkcheck` - after a build, check internal links and anchors resolve.
+- `s/check-size` - enforce the 10 MB per file and 500 MB site budget.
 - `s/install-hooks` - opt in to the pre-commit hook in `.githooks/`, which runs the checks below except the build.
 
 See [s/README.md](s/README.md) for options.
@@ -45,6 +47,8 @@ s/check-docs-nav
 s/sync-talks --check
 s/cv-pdf --check
 s/build --strict
+s/linkcheck
+s/check-size
 reuse lint
 ```
 

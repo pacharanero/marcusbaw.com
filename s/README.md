@@ -38,6 +38,14 @@ Rebuild `docs/cv/marcus-baw-cv.pdf` from the CV page with WeasyPrint. Run it aft
 
 - `s/cv-pdf --check` - fail if the CV changed since the PDF was built (CI and the pre-commit hook)
 
+## `s/linkcheck`
+
+After `s/build`, check that every internal link, asset and `#anchor` in `site/` resolves. External links are not checked.
+
+## `s/check-size`
+
+Fail if a committed file is over 10 MB, or the built site is over 500 MB.
+
 ## `s/install-hooks`
 
 Opt in to the pre-commit hook in `.githooks/`, which runs the nav, talk-list and CV checks and `reuse lint`.

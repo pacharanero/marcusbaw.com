@@ -44,10 +44,12 @@ s/check-docs-nav
 s/sync-talks --check
 s/cv-pdf --check
 s/build --strict
+s/linkcheck
+s/check-size
 reuse lint
 ```
 
-CI (`.github/workflows/ci.yml`) runs the nav check, a strict build, REUSE compliance and [zizmor](https://zizmor.sh/) on every push and pull request. `.github/workflows/pages.yml` builds and deploys the site to GitHub Pages on pushes to `live`. The custom domain is `marcusbaw.com`; GitHub redirects `www` to it. The `_atproto.marcusbaw.com` DNS TXT record verifies the [`@marcusbaw.com`](https://bsky.app/profile/marcusbaw.com) Bluesky handle and must be kept.
+CI (`.github/workflows/ci.yml`) runs these checks, REUSE compliance and [zizmor](https://zizmor.sh/) on every push and pull request. `.github/workflows/pages.yml` builds and deploys the site to GitHub Pages on pushes to `live`. The custom domain is `marcusbaw.com`; GitHub redirects `www` to it. The `_atproto.marcusbaw.com` DNS TXT record verifies the [`@marcusbaw.com`](https://bsky.app/profile/marcusbaw.com) Bluesky handle and must be kept.
 
 ## Contributing
 

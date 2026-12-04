@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Marcus Baw
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Check every internal link and asset in the built site (site/) resolves to
+# a file, and every same-page or cross-page #anchor exists. External links
+# are not checked: they fail for reasons outside this repository, which
+# would make CI flaky. Run s/build first.
+#
+#   s/linkcheck
+#
+# Standard library only. Python rather than Bash because it parses HTML.
+
+import pathlib
+import subprocess
+import sys
+from html.parser import HTMLParser
+from urllib.parse import unquote, urldefrag, urlparse
+
+ROOT = pathlib.Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip())
+SITE = ROOT / "site"
+SITE_URL = "https://marcusbaw.com/"
+
+
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.ids = set()
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if a.get("id"):
+            self.ids.add(a["id"])
+        if tag == "a" and a.get("name"):
+            self.ids.add(a["name"])
+        for attr in ("href", "src"):
+            if a.get(attr) and not (tag == "link" and a.get("rel") in ("canonical", "alternate")):
+                self.links.append(a[attr])
+
+
+def parse(path, cache={}):
+    if path not in cache:
+        p = Page()
+        p.feed(path.read_text(errors="ignore"))
+        cache[path] = p
+    return cache[path]
+
+
+def target_file(page, url):
+    """Map a link to the file it should resolve to, or None if external."""
+    if url.startswith(SITE_URL):
+        url = "/" + url[len(SITE_URL):]
+    parsed = urlparse(url)
+    if parsed.scheme or parsed.netloc or url.startswith(("mailto:", "tel:", "javascript:", "data:")):
+        return None
+    path = unquote(parsed.path)
+    if not path:
+        return page
+    base = SITE if path.startswith("/") else page.parent
+    target = (base / path.lstrip("/")).resolve()
+    if target.is_dir() or path.endswith("/"):
+        target = target / "index.html"
+    return target
+
+
+def main():
+    if not SITE.is_dir():
+        sys.exit("site/ is missing; run s/build first")
+    pages = sorted(SITE.rglob("*.html"))
+    broken = []
+    for page in pages:
+        # Redirect pages point outside or at pages checked elsewhere.
+        if "http-equiv=\"refresh\"" in page.read_text(errors="ignore")[:600]:
+            continue
+        for link in parse(page).links:
+            url, fragment = urldefrag(link)
+            target = target_file(page, url or "")
+            if target is None:
+                continue
+            if not target.exists():
+                broken.append(f"{page.relative_to(SITE)}: {link} (no such file)")
+            elif fragment and target.suffix == ".html" and fragment not in parse(target).ids:
+                broken.append(f"{page.relative_to(SITE)}: {link} (no such anchor)")
+    if broken:
+        print(*sorted(set(broken)), sep="\n", file=sys.stderr)
+        sys.exit(f"{len(set(broken))} broken internal links")
+    print(f"links OK: {len(pages)} pages checked")
+
+
+if __name__ == "__main__":
+    main()

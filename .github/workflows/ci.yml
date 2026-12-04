@@ -2,8 +2,9 @@
 # SPDX-License-Identifier: CC-BY-SA-4.0
 #
 # Checks every pull request and push: the nav has no orphaned or missing
-# pages, the site builds without warnings, every file has licence
-# information, and the workflows pass zizmor. Deployment lives in pages.yml.
+# pages, talk lists and the PDF CV are up to date, the site builds without
+# warnings, internal links resolve, files stay within the size budget,
+# every file has licence information, and the workflows pass zizmor. Deployment lives in pages.yml.
 #
 # Action SHAs and the zizmor version were verified against their latest
 # releases on 2026-12-04 and carry the matching `# vX.Y.Z` comment.
@@ -37,6 +38,8 @@ jobs:
       - run: pip install -r requirements.txt
       - run: s/sync-talks --check
       - run: s/build --strict
+      - run: s/linkcheck
+      - run: s/check-size
 
   reuse:
     name: REUSE compliance

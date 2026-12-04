@@ -229,7 +229,9 @@ nav:
           - presentations/2003/index.md
           - "Carbon monoxide and hyperbaric oxygen": presentations/2003/carbon-monoxide-poisoning-and-hyperbaric-oxygen.md
       # END talks nav
+  - Projects: projects/index.md
+  - Publications: publications/index.md
   - Media: media/index.md
-  - Tags: tags.md
   - Blog:
       - blog/index.md
+  - Tags: tags.md

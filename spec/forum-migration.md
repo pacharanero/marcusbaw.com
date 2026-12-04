@@ -75,7 +75,7 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 794 | 2023-09-27 | About the marcus-baw category | Drop; category redirects to `/` | | listed |
 | 1688 | 2026-08-13 | Bristol NHS FT launches website built on new open source platform | Media: press | | listed |
 | 1439 | 2026-02-24 | The case for NHS-owned, open software - Digital Health podcast | Media: appearance | 2 | migrated |
-| 1248 | 2025-11-18 | Archives of Disease in Childhood - RCPCH incubator: a new model for building open, sustainable digital health | Publications | 2 | listed |
+| 1248 | 2025-11-18 | Archives of Disease in Childhood - RCPCH incubator: a new model for building open, sustainable digital health | Publications | 2 | migrated |
 | 1210 | 2025-08-27 | Reasons Not To Use WhatsApp for Professional Purposes | Check: Blog or Publications | | listed |
 | 1094 | 2025-04-08 | Guitarist on several songs on Harrison Rimmer album "Cheaper Than Therapy" | Music | | listed |
 | 1044 | 2024-12-19 | Let's Do Digital 'In-House Development' Debate 2022 | Presentations 2022 | | migrated |
@@ -89,14 +89,14 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 875 | 2023-11-15 | On what planet is this sale of identifiable patient data acceptable? | Check: Blog or Media: press | | listed |
 | 871 | 2023-11-08 | RCPCH Digital Growth Charts presentation at BCS PHCSG Conference 2023 | Presentations 2023; absorbs 820 | | migrated |
 | 872 | 2023-11-08 | "Digital Child Growth Assessment - from print to digital for better child health" - HTN NOW November 2020 | Presentations 2020 | | migrated |
-| 860 | 2023-10-23 | Set up the 2020 Official RCGP COVID Response Forum | Projects | | listed |
-| 859 | 2023-10-23 | Founded Leigh Hackspace | Projects | | listed |
+| 860 | 2023-10-23 | Set up the 2020 Official RCGP COVID Response Forum | Projects | | migrated |
+| 859 | 2023-10-23 | Founded Leigh Hackspace | Projects | | migrated |
 | 824 | 2023-10-21 | Volunteer-led NHoS project ending after legal challenge | Media: press | | listed |
 | 823 | 2023-10-21 | Campaigners warn NHS still not transparent about FDP bidder | Media: press | | listed |
 | 822 | 2023-10-21 | Rewired Big Debate: How can the NHS Gain Maximum Benefit from Tech and Data? | Media: appearance | | listed |
 | 821 | 2023-10-21 | Exclusive: NHS hospitals told to share patient data with US 'spy-tech' firm | Media: press | | listed |
 | 820 | 2023-10-21 | BCS Primary Health Care Specialist Group Conference 2023 | Merge into 871 (Presentations 2023) | | migrated |
-| 795 | 2023-09-25 | A Modern Guide To Networks (book) | Check: Publications? | | listed |
+| 795 | 2023-09-25 | A Modern Guide To Networks (book) | Publications (book chapter with Louise Wilson) | | migrated |
 | 826 | 2023-09-18 | Digital Health Networks webinar debates Federated Data Platform | Media: appearance | | listed |
 | 827 | 2023-07-13 | Digital Health Networks Debate: "The NHS is ready for clinical use of AI - Ep 2" | Media: appearance | | listed |
 | 840 | 2023-05-17 | Yorkshire Bylines: "A very dangerous precedent": doctors share concerns over Palantir bid for NHS England data contract | Media: press | | listed |
@@ -109,7 +109,7 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 839 | 2022-11-25 | NHS breaks up £400mn data contract in response to privacy concerns | Media: press | 2 | listed |
 | 844 | 2022-11-23 | The 2022 Digital Academy Summit - Operational Uses of Data for Improvements to Clinical Pathways | Check: Presentations 2022 | | listed |
 | 850 | 2022-04-21 | Guitarist on 'The South' on Harrison Rimmer's debut album 'Larkholme' | Music | | listed |
-| 861 | 2022-03-27 | About the RCPCH Epilepsy12 Audit Engine | Projects | | listed |
+| 861 | 2022-03-27 | About the RCPCH Epilepsy12 Audit Engine | Projects (and Presentations 2022) | | migrated |
 | 700 | 2022-03-03 | I'm an Electronic Frontier Foundation Member! | Check: keep or drop | | listed |
 | 833 | 2022-02-01 | NHS-R Podcast Episode 6 - Marcus Baw | Media: appearance | | listed |
 | 851 | 2021-09-28 | Open Data Saves Lives: Unconference | Media: appearance | | listed |
@@ -140,11 +140,11 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 838 | 2014-10-20 | SCIMP 2014 Update on Informatics in the nMRCGP Curriculum | Presentations 2014 | | migrated |
 | 903 | 2014-06-28 | Instructable: Hack a Weber Rapidfire into an Awesome Woodstove | Making | 2 | listed |
 | 901 | 2014-06-07 | Instructable: Simple Self-filter Mash Tun for All-grain Beer | Making | | listed |
-| 62 | 2013-08-01 | Jan-Aug 2013 - SNOMED-CT Expert Group of the Joint GP IT Committee (JGPITC) | Check: Projects or CV only | | listed |
-| 63 | 2013-07-01 | July-Aug 2013 CTV3 to SNOMED-CT mapping tables clinical assurance | Check: Projects or CV only | | listed |
+| 62 | 2013-08-01 | Jan-Aug 2013 - SNOMED-CT Expert Group of the Joint GP IT Committee (JGPITC) | Projects (SNOMED CT in general practice) | | migrated |
+| 63 | 2013-07-01 | July-Aug 2013 CTV3 to SNOMED-CT mapping tables clinical assurance | Projects (SNOMED CT in general practice) | | migrated |
 | 842 | 2013-04-28 | NHS Hack Day presses for free wi-fi \| Digital Health | Media: press | | listed |
-| 65 | 2012-12-02 | RCGP Patient Online | Check: Projects or CV only | | listed |
-| 834 | 2004-06-30 | Letter to the editor re JICS cover price | Publications | | listed |
+| 65 | 2012-12-02 | RCGP Patient Online | Publications (RCGP Patient Online roadmap) | | migrated |
+| 834 | 2004-06-30 | Letter to the editor re JICS cover price | Publications | | migrated |
 
 ## Category pages
 

@@ -36,11 +36,11 @@ Top-level tabs are organised by content type. Years appear in the sidebar inside
 | Presentations | `/presentations/` | Yes, 2026 only |
 | Media | `/media/` | Later: appearances (podcasts, webinars, panel debates, broadcast interviews) and press (articles that quote or cover Marcus) |
 | Blog | `/blog/` | Yes, two migrated Hugo posts; the 40 forum posts follow (R30) |
-| Projects | `/projects/` | Later |
-| Publications | `/publications/` | Later |
+| Projects | `/projects/` | Yes (R21) |
+| Publications | `/publications/` | Yes (R22) |
 | Making and music | `/making/`, `/music/` | Later: instructables and builds; guitar work and music events. One tab, two sections, last in the nav |
 
-Professional sections come first in the nav; Making and music comes last so the site still reads as a professional home on first view. The exact tab names are open in Q16 and Q17.
+Nav order: Home, CV, Presentations, Projects, Publications, Media, Blog, then Tags. Professional sections come first in the nav; Making and music comes last so the site still reads as a professional home on first view. The exact tab names are open in Q16 and Q17.
 
 Tags (`/tags/`) give the cross-cutting topic view, for example open source, clinical safety or growth charts across talks, posts, appearances and projects. They come after the first release (R17).
 

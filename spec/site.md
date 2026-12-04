@@ -19,10 +19,11 @@ It also takes over the personal content currently on the Baw Medical forum (bawm
 
 - **Generator:** Zensical, configured in `mkdocs.yml` as house-style `docs.md` specifies, with `theme.variant: modern`. Pin `zensical` in `requirements.txt` at a current version confirmed at implementation time, and no lower than the highest "native since" version of any plugin enabled.
 - **Plugins for the first release:** `blog`, `redirects`, `rss` and `tags` (search is on by default). All four were native in Zensical by 0.0.65; the current release on 4 December 2026 is 0.1.5. Zensical has no `social` plugin, so Open Graph tags and a social card come from a small `overrides/main.html`, as on the OHTF site. Everything else must be justified when added. Zensical does not run custom MkDocs plugins or `gen-files`, so any generated content comes from scripts in `s/` that run before `zensical build`.
-- **Scripts:** `s/serve` runs `zensical serve` on the first free port in 8000-8030, as `docs.md` describes. `s/build` runs `zensical build --clean`. Both replace the Hugo scripts of the same names.
-- **Deployment:** adapt the existing `.github/workflows/pages.yml`, which already uses the artifact-based GitHub Pages deploy with SHA-pinned actions. Replace the Hugo setup with Python setup, `pip install -r requirements.txt` and `s/build`, and upload `site/`. Keep the existing `live` and `main` triggers. Revalidate every action SHA before changing it.
+- **Scripts:** `s/docs` runs `zensical serve` on the first free port in 8000-8030 and opens the browser, as house-style `docs.md` and `scripts.md` describe. `s/build` runs `zensical build --clean`. `s/check-docs-nav` fails on pages missing from the nav. They replaced the Hugo `s/serve` and `s/build`.
+- **Deployment:** `.github/workflows/pages.yml` builds with Python and `s/build --strict` and deploys `site/` with the artifact-based GitHub Pages deploy, on pushes to `live` (and `main`, should one ever exist). `.github/workflows/ci.yml` runs the nav check, a strict build, REUSE and zizmor on every push and pull request. Revalidate every action SHA before changing it.
 - **Domain:** `docs/CNAME` contains `marcusbaw.com`. GitHub serves the apex and redirects `www`. Do not touch the `_atproto.marcusbaw.com` TXT record, which verifies the `@marcusbaw.com` Bluesky handle.
-- **Removed at cutover:** Hugo config, layouts, theme files, `netlify.toml`, the StaticCMS admin under `static/admin/`, and vendored Bootstrap, jQuery and Glyphicons. They stay in Git history; commit `50ad564` is the last Hugo state.
+- **Removed at cutover (4 December 2026):** Hugo config, layouts, theme files, `netlify.toml`, the StaticCMS admin under `static/admin/`, and vendored Bootstrap, jQuery and Glyphicons. They stay in Git history; commit `50ad564` is the last Hugo state.
+- **Default branch:** `live`, not house style's `main`. It predates this rebuild and the Pages deploy and links depend on it; renaming it is not worth the churn.
 
 ## Information architecture
 
@@ -87,6 +88,8 @@ One-paragraph summary of the talk.
 - PDF, recording: where they exist.
 ```
 
+R3 result (4 December 2026): a cross-origin GitHub Pages deck embeds cleanly in a Markdown talk page with no template override. GitHub Pages sends no frame-blocking headers, the deck's own controls work inside the frame, and Marp decks also need `screen-wake-lock` in the iframe's `allow` list to avoid a console error. The `redirects` plugin writes an HTML redirect page for an external URL, and `/pews` and `/pews/` both reached the deck in Chromium.
+
 Every talk page has, in this order: title; date, event and location; a one-paragraph summary; an "Open slides" button with the short URL shown as text; the embedded deck in a 16:9 `deck-embed` frame (styled in `extra.css`); then links to the PDF, recording and source where they exist. Tags come from front matter. A PDF-only deck shows a first-page image linking to the PDF instead of an iframe; a Google Slides deck embeds its publish-to-web URL.
 
 ### Where decks live
@@ -104,7 +107,8 @@ Decision (Q1, Q2 and Q3, 4 December 2026):
 - Every current talk has a short URL at the top level, such as `marcusbaw.com/pews`, created with the `redirects` plugin. Older talks get one only if they need it.
 - A short URL opens the deck directly, because it is what the AV desk and the audience type. Where the deck repo is Marcus's own, its final slide links to the talk page.
 - GitHub Pages cannot issue server-side redirects, so these are HTML pages that redirect in the browser. Test them in an ordinary browser before relying on them at an event.
-- Reserved top-level names that a short URL must never use: `cv`, `blog`, `presentations`, `projects`, `publications`, `media`, `making`, `music`, `tags`, `assets`, `search`, `stylesheets`, `feed_rss_created.xml`, `feed_rss_updated.xml`, `404.html`, `CNAME`. Add any new top-level path here when it is created.
+- Reserved top-level names that a short URL must never use: `cv`, `blog`, `presentations`, `projects`, `publications`, `media`, `making`, `music`, `tags`, `assets`, `search`, `stylesheets`, `feed_rss_created.xml`, `feed_rss_updated.xml`, `feed_json_created.json`, `feed_json_updated.json`, `rss.xsl`, `search.json`, `sitemap.xml`, `redirect.json`, `404.html`, `CNAME`, and the old Hugo paths that now redirect: `about`, `archive`, `posts`, `_posts`, `categories`, `series`, `page`. Add any new top-level path here when it is created.
+- Short URLs in use: `pews` (PCHT 2026).
 
 ### Rejected alternative: user-site custom domain
 
@@ -117,8 +121,9 @@ This is not adopted. It would move every `pacharanero` project Pages site, inclu
 - Name, the one-line description from the CV ("Clinical informatician, clinical safety officer and software developer"), and a photo stored in this repo (not loaded from Gravatar).
 - Two or three short paragraphs drawn from the CV profile.
 - A "Recent" list of the latest talks and, once there are new ones, posts.
+- The photo is the black and white headshot also used on the OHTF Advisers page (`docs/assets/marcus-baw.jpg`), pending Marcus's confirmation in Q13.
 - Links to the site's own sections (CV, Presentations, Blog), then two link groups, decided in Q7:
-  - **Profiles:** GitHub ([`pacharanero`](https://github.com/pacharanero)), LinkedIn ([`marcusbaw`](https://www.linkedin.com/in/marcusbaw/), not the old `marcus-baw-74418118b` URL in the Hugo config), Bluesky ([`@marcusbaw.com`](https://bsky.app/profile/marcusbaw.com)), Mastodon (on `mastodon.social`, no longer `hachyderm.io`; handle to confirm, Q7) and X ([`@marcus_baw`](https://x.com/marcus_baw), rejoined under the same handle in October 2026 according to the socials account inventory; Marcus to confirm).
+  - **Profiles:** GitHub ([`pacharanero`](https://github.com/pacharanero)), LinkedIn ([`marcusbaw`](https://www.linkedin.com/in/marcusbaw/), not the old `marcus-baw-74418118b` URL in the Hugo config), Bluesky ([`@marcusbaw.com`](https://bsky.app/profile/marcusbaw.com)), Mastodon ([`@marcusbaw@mastodon.social`](https://mastodon.social/@marcusbaw), no longer `hachyderm.io`) and X ([`@marcus_baw`](https://x.com/marcus_baw)), plus email (`marcus@marcusbaw.com`).
   - **Organisations Marcus founded or runs:** Open Health Technology Foundation ([openhealthtechnology.org](https://openhealthtechnology.org/)), Koloki Ltd ([koloki.co](https://koloki.co/)) and Baw Medical ([bawmedical.co.uk](https://bawmedical.co.uk/)). Each gets a one-line description of Marcus's role.
 - The same profile links appear in the footer on every page through `extra.social`, with `rel="me"` on the Mastodon link so Mastodon can verify the site.
 - A theme override template for the home page that hides the documentation sidebars, so the page reads as a personal site. Keep the override small; content stays in Markdown.
@@ -132,6 +137,7 @@ Decision (Q6, 4 December 2026): the site has its own Marcus Baw identity rather 
 - **Type:** Oswald for headings and short display text, self-hosted (OFL) so no request goes to Google Fonts, with `Arial Narrow, Arial, sans-serif` fallbacks. Body text uses the system sans-serif stack, so only one web font loads. Set `theme.font: false` and declare the faces in `docs/stylesheets/fonts.css`, as the OHTF site does.
 - **Schemes:** light and dark, following `prefers-color-scheme`, with a toggle in the header.
 - **Decks stay Solarized.** House-style `presentations.md` keeps Solarized and Oswald for decks. The shared Oswald headings are the visual link between site and decks; the palettes differ deliberately. Decks are not restyled to match the site.
+- **Mark:** an "MB" monogram on an olive square with a burnt orange rule (`docs/assets/mb-mark.svg`), used as the logo and favicon. It was drawn as paths rather than text so it renders the same everywhere, and checked at favicon size. It is a placeholder until Marcus chooses a mark; house-style `design.md` asks for candidates to be compared at favicon size and in monochrome, and the `designer` companion repository was not available when it was made.
 - **Tokens** live only in the `:root` block of `docs/stylesheets/extra.css`, mapped onto Zensical's `primary: custom` and `accent: custom` palette hooks. The values below are the R4 starting point. Contrast is WCAG 2.1 ratio against the scheme background unless stated.
 
 | Token | Light | Use | Contrast | Dark | Contrast |
@@ -170,7 +176,7 @@ Decision (4 December 2026): the `cv`, `blog` and `marcus-baw` categories move he
 
 ### Moving a topic
 
-- `s/import-forum-topic <id> <target>` (R28), a thin wrapper around a script in `tools/`, fetches `https://bawmedical.co.uk/raw/<id>` and writes a page with front matter: `title`, `date` (the topic's creation date), `forum_topic: <id>` and the section's usual fields. It folds Marcus's own follow-up posts into the page as dated "Update" sections, downloads uploads into the page's folder (resolving Discourse `upload://` short URLs), and turns onebox lines into plain links. It is written in Python, because Python is already in the toolchain for Zensical and this is a one-purpose import script rather than a CLI product. It reads only public URLs and needs no credentials.
+- `s/import-forum-topic <id> <target>` (R28), a Python script with an SPDX header (house style puts repeated-process scripts in `s/`, never `tools/`), fetches `https://bawmedical.co.uk/raw/<id>` and writes a page with front matter: `title`, `date` (the topic's creation date), `forum_topic: <id>` and the section's usual fields. It folds Marcus's own follow-up posts into the page as dated "Update" sections, downloads uploads into the page's folder (resolving Discourse `upload://` short URLs), and turns onebox lines into plain links. It is written in Python, because Python is already in the toolchain for Zensical and this is a one-purpose import script rather than a CLI product. It reads only public URLs and needs no credentials.
 - Imported text is kept as published, apart from Discourse-specific markup that does not render outside Discourse. Content edits are separate commits.
 - Each imported page shows its original date. It does not say "originally posted on bawmedical.co.uk": the forum copy is about to stop existing, and the date is what matters.
 - A topic moves in the same commit as its redirect entry, so its old forum URL can be pointed at a page that exists.

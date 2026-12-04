@@ -15,7 +15,7 @@ Inventory taken from the public forum on 4 December 2026. No topic in these thre
 
 | Topic | Date | Title | Target | Own posts | State |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 2019-10-23 | Dr Marcus Baw - CV 2026 | CV (`/cv/`) | | listed |
+| 12 | 2019-10-23 | Dr Marcus Baw - CV 2026 | CV (`/cv/`) | | migrated |
 | 69 | 2020-01-10 | Software Developer, Sysadmin and Health Technology CV | Drop; redirect to `/cv/` | | listed |
 | 703 | 2022-03-14 | Clinical Medicine CV | Drop; redirect to `/cv/` | | listed |
 
@@ -74,7 +74,7 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | --- | --- | --- | --- | --- | --- |
 | 794 | 2023-09-27 | About the marcus-baw category | Drop; category redirects to `/` | | listed |
 | 1688 | 2026-08-13 | Bristol NHS FT launches website built on new open source platform | Media: press | | listed |
-| 1439 | 2026-02-24 | The case for NHS-owned, open software - Digital Health podcast | Media: appearance | 2 | listed |
+| 1439 | 2026-02-24 | The case for NHS-owned, open software - Digital Health podcast | Media: appearance | 2 | migrated |
 | 1248 | 2025-11-18 | Archives of Disease in Childhood - RCPCH incubator: a new model for building open, sustainable digital health | Publications | 2 | listed |
 | 1210 | 2025-08-27 | Reasons Not To Use WhatsApp for Professional Purposes | Check: Blog or Publications | | listed |
 | 1094 | 2025-04-08 | Guitarist on several songs on Harrison Rimmer album "Cheaper Than Therapy" | Music | | listed |

@@ -16,8 +16,8 @@ Pushing to `live` deploys the public site, so push only when Marcus asks.
 - [ ] **R8 - Site-owned 2026 decks.** Dropped: Q3 decided decks stay in their own repos, and the repo-less 2026 decks are either private or undelivered (Q4, Q5).
 - [x] **R9 - CV page.** Migrate the forum CV (topic 12) to `docs/cv/index.md` without changing its content. Updates belong to R14.
 - [x] **R10 - Blog.** Enable `blog` and `rss`, migrate the two 2023 posts, and add the Hugo redirects listed in `site.md`.
-- [~] **R11 - Deploy workflow.** Switch `.github/workflows/pages.yml` from Hugo to Python and Zensical, with action SHAs revalidated. Confirm the deploy artifact contains `CNAME`.
-- [~] **R12 - Cutover.** With Marcus's approval: merge to `live`, then remove Hugo, Netlify and StaticCMS files, the vendored Bootstrap, jQuery and Glyphicons, `archetypes/`, `layouts/`, `resources/`, `theme.toml`, and `.hugo_build.lock`. Rewrite the README for the Zensical site. Then verify the definition of done in `site.md` against the live domain, including `www`, HTTPS and the Bluesky handle. Merged and pushed 4 December 2026; done once the live checks pass.
+- [x] **R11 - Deploy workflow.** Switch `.github/workflows/pages.yml` from Hugo to Python and Zensical, with action SHAs revalidated. Confirm the deploy artifact contains `CNAME`.
+- [x] **R12 - Cutover.** With Marcus's approval: merge to `live`, then remove Hugo, Netlify and StaticCMS files, the vendored Bootstrap, jQuery and Glyphicons, `archetypes/`, `layouts/`, `resources/`, `theme.toml`, and `.hugo_build.lock`. Rewrite the README for the Zensical site. Then verify the definition of done in `site.md` against the live domain, including `www`, HTTPS and the Bluesky handle. Merged, pushed and verified on the live domain on 4 December 2026: HTTPS, the `www` and `http` redirects, the talk page, `/pews`, the Hugo redirects, the RSS feed and the `_atproto` TXT record.
 - [x] **R13 - Licensing.** Add `LICENSE`, `REUSE.toml`, SPDX headers on scripts and templates, the `mkdocs.yml` copyright line and a README licensing section, as `site.md` (Licensing) records. Q8 is resolved.
 
 ## Phase 2 - growing the archive
@@ -59,14 +59,14 @@ Strongest compliant patterns: a spec folder with stable `R` and `Q` codes; thin 
 
 ### P1 - Safety, Supply Chain, Release, And CI
 
-- [ ] **HS-1 - Protect `live` at the Solo tier.** `live` had no branch protection or ruleset. `ci.md` requires required CI checks and blocks on force-push and deletion, with direct pushes still allowed for a solo maintainer. Done when one ruleset blocks deletion and non-fast-forward pushes on `live` with no bypass, and a second requires the `Site builds`, `REUSE compliance` and `GitHub Actions security` checks with a repository-admin bypass so Marcus can still push directly.
+- [x] **HS-1 - Protect `live` at the Solo tier.** `live` had no branch protection or ruleset. `ci.md` requires required CI checks and blocks on force-push and deletion, with direct pushes still allowed for a solo maintainer. Done when one ruleset blocks deletion and non-fast-forward pushes on `live` with no bypass, and a second requires the `Site builds`, `REUSE compliance` and `GitHub Actions security` checks with a repository-admin bypass so Marcus can still push directly.
 - [ ] **HS-2 - Turn on secret scanning and push protection.** The repository's `security_and_analysis` settings show both disabled; they are free for public repositories. `security.md` treats a committed secret as compromised. Done when both show `enabled`.
 
 ### P2 - Workflow And Standards
 
-- [ ] **HS-3 - Fix the GitHub repository metadata.** The description still reads "DEPRECATED- old website, now mostly replicated on bawmedical.co.uk", the website field points at bawmedical.co.uk, and there are no topics. `repo-presentation.md` wants the description to match the README one-liner and the docs site linked. Done when the description matches `README.md`, the website is `https://marcusbaw.com/`, and 3-8 topics are set.
-- [ ] **HS-4 - Enable private vulnerability reporting.** `SECURITY.md` tells reporters to use it, but it is off. Done when the repository's private vulnerability reporting setting is enabled.
-- [ ] **HS-5 - Delete head branches automatically.** `deleteBranchOnMerge` is `false`. `new-repos.md` step 8 requires it. Done when `gh repo view pacharanero/marcusbaw.com --json deleteBranchOnMerge` returns `true`.
+- [x] **HS-3 - Fix the GitHub repository metadata.** The description still reads "DEPRECATED- old website, now mostly replicated on bawmedical.co.uk", the website field points at bawmedical.co.uk, and there are no topics. `repo-presentation.md` wants the description to match the README one-liner and the docs site linked. Done when the description matches `README.md`, the website is `https://marcusbaw.com/`, and 3-8 topics are set.
+- [x] **HS-4 - Enable private vulnerability reporting.** `SECURITY.md` tells reporters to use it, but it is off. Done when the repository's private vulnerability reporting setting is enabled.
+- [x] **HS-5 - Delete head branches automatically.** `deleteBranchOnMerge` is `false`. `new-repos.md` step 8 requires it. Done when `gh repo view pacharanero/marcusbaw.com --json deleteBranchOnMerge` returns `true`.
 - [ ] **HS-6 - Match the local directory to the repository name.** The working copy is `marcusbaw.com-website` but the repository is `pacharanero/marcusbaw.com`. `new-repos.md` asks for them to match. Done when one is renamed to match the other (renaming the local directory is the cheaper change).
 
 ### P3 - Polish And Future Enforcement

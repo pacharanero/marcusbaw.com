@@ -1,19 +1,19 @@
 # Roadmap
 
-Legend: [x] done, [~] in progress, [ ] not started. Codes are stable: never renumber or reuse them. Refer to items by code in commits and instructions (`implements R6`).
+Legend: [x] done, [~] in progress, [ ] not started. A struck-through title marks an item that was dropped or superseded and needs no further work. Codes are stable: never renumber or reuse them. Refer to items by code in commits and instructions (`implements R6`).
 
 Pushing to `live` deploys the public site, so push only when Marcus asks.
 
 ## Phase 1 - new site live with the 2026 presentations
 
 - [x] **R1 - Agent instructions.** Add `agent-instructions.md`, with thin `AGENTS.md` and `CLAUDE.md` pointers, per house-style `agents.md`. Cover read-first order (`spec/README.md` first), the validation commands (`s/build`, rendered checks), the rule that pushing to `live` or `main` deploys, and the rule against committing media or third-party material.
-- [x] **R2 - Zensical scaffold.** On a working branch, add `mkdocs.yml`, a pinned `requirements.txt`, `docs/`, `docs/CNAME`, `docs/stylesheets/extra.css`, and new `s/serve` and `s/build`. Leave the Hugo files in place until R12. Add `site/` to `.gitignore`.
+- [x] **R2 - Zensical scaffold.** On a working branch, add `mkdocs.yml`, a pinned `requirements.txt`, `docs/`, `docs/CNAME`, `docs/stylesheets/extra.css`, and new `s/docs` (serve) and `s/build`. Leave the Hugo files in place until R12. Add `site/` to `.gitignore`.
 - [x] **R3 - Spike: embeds and short URLs.** Prove with the PCHT 2026 deck: (a) an iframe embed of a cross-origin deck (`https://ohtf.github.io/pcht2026/`) inside a Markdown talk page, including the 16:9 frame, fullscreen and keyboard focus; (b) a top-level short URL from the `redirects` plugin that points to an external URL, opened in an ordinary browser. Record the results in `site.md`. (The earlier site-owned deck, template override and `exclude` checks were dropped when Q3 decided the site does not host decks.)
 - [x] **R4 - Visual identity.** Implement the Marcus Baw identity from `site.md` (Visual identity): self-hosted Oswald in `fonts.css`, the light and dark token sets in `extra.css` mapped to Zensical's custom palette hooks, and the scheme toggle. Re-check every colour pair in the built site against WCAG 2.2 AA, in both schemes. Q6 is resolved.
 - [~] **R5 - Home page.** Theme override without documentation sidebars, intro, photo, recent talks, profile links and organisation links, as `site.md` describes. Built 4 December 2026 with the OHTF headshot; done when Marcus confirms the photo (Q13).
 - [x] **R6 - Presentations section.** `/presentations/` index, the 2026 year page, and talk pages for every 2026 talk Marcus has cleared (Q4, Q5). Each page follows the talk page rules in `site.md`. Q4 and Q5 are resolved: on current knowledge the only 2026 talk is the PCHT 2026 PEWS talk.
 - [x] **R7 - Short URLs.** One short URL per 2026 talk, checked against the reserved names list, and tested in a browser. Q1 and Q2 are resolved.
-- [ ] **R8 - Site-owned 2026 decks.** Dropped: Q3 decided decks stay in their own repos, and the repo-less 2026 decks are either private or undelivered (Q4, Q5).
+- [x] **~~R8 - Site-owned 2026 decks.~~** Dropped: Q3 decided decks stay in their own repos, and the repo-less 2026 decks are either private or undelivered (Q4, Q5).
 - [x] **R9 - CV page.** Migrate the forum CV (topic 12) to `docs/cv/index.md` without changing its content. Updates belong to R14.
 - [x] **R10 - Blog.** Enable `blog` and `rss`, migrate the two 2023 posts, and add the Hugo redirects listed in `site.md`.
 - [x] **R11 - Deploy workflow.** Switch `.github/workflows/pages.yml` from Hugo to Python and Zensical, with action SHAs revalidated. Confirm the deploy artifact contains `CNAME`.
@@ -23,11 +23,11 @@ Pushing to `live` deploys the public site, so push only when Marcus asks.
 ## Phase 2 - growing the archive
 
 - [x] **R14 - CV updates.** Bring the CV up to date with the changes listed in `site.md` (CV), and switch its contact email to `marcus@marcusbaw.com`. Q9 is resolved.
-- [ ] **R15 - Repoint forum CVs.** Superseded: the three CV topics are retired and redirected with everything else in R34, and the first R34 batch should be the CV topics.
+- [x] **~~R15 - Repoint forum CVs.~~** Superseded: the three CV topics are retired and redirected with everything else in R34, and the first R34 batch should be the CV topics.
 - [ ] **R16 - PDF CV.** Produce a downloadable PDF from the CV page with WeasyPrint or a print stylesheet.
 - [ ] **R17 - Tags.** Define a small agreed tag vocabulary (`tags_allowed`), add the `/tags/` index, and tag talks and posts.
-- [~] **R18 - Earlier presentations.** Talk pages for 53 earlier talks from 2003 to 2025, from the presentations workspace and the forum, done 4 December 2026. 28 embed their live deck (26 Reveal.js deck repos and 2 published Google Slides); the rest say "Slides: not online yet". Remaining: PDFs for decks with no web home (Q19, then a rights and patient-data check per deck), the missing events and dates (Q20), and recordings (R23).
-- [ ] **R19 - Decade grouping.** Dropped 4 December 2026: Marcus chose one folding sidebar item per year instead (`spec/site.md`, Information architecture).
+- [~] **R18 - Earlier presentations.** Talk pages for 53 earlier talks from 2003 to 2025, from the presentations workspace and the forum, committed 4 December 2026 (live once pushed). 28 embed their live deck (26 Reveal.js deck repos and 2 published Google Slides); the rest say "Slides: not online yet". Remaining: PDFs for decks with no web home (Q19, then a rights and patient-data check per deck), the missing events and dates (Q20), and recordings (R23).
+- [x] **~~R19 - Decade grouping.~~** Dropped 4 December 2026: Marcus chose one folding sidebar item per year instead (`spec/site.md`, Information architecture).
 - [ ] **R20 - New talk scaffold.** Add `s/new-talk <year> <slug>` to create a talk page with the standard layout and register its short URL.
 - [ ] **R21 - Projects section.** Includes the forum project items in `forum-migration.md` (for example the Epilepsy12 audit engine, the RCGP COVID response forum, Leigh Hackspace).
 - [ ] **R22 - Publications section.** Start with the 2025 *Archives of Disease in Childhood* paper and the 2004 JICS letter, both from the forum.
@@ -35,7 +35,7 @@ Pushing to `live` deploys the public site, so push only when Marcus asks.
 - [ ] **R24 - Older writing.** Import selected posts from forums other than bawmedical.co.uk (whose blog moves in full in R30) with their original dates and a link to the original.
 - [ ] **R25 - Static snapshots of old decks.** Export a PDF of each old Reveal.js deck with DeckTape as a fallback against CDN or embedded-content rot.
 - [ ] **R35 - Broken files in old deck repos.** Five embedded decks load with missing files, found on 4 December 2026: `nhos-redhat-leeds-2017.11.14` (theme `css/theme/nhsbuntu.css`, so its white logo is invisible on the first slide), `prsb-child-health-gp-perspective` (four screenshots), `2021-hett-dgc-rc3.0-ositowfm` (`paper.css`), `2014-nhsopensource-centiles` (one EMIS screenshot) and `hackyourproductivity` (an embedded Google document that returns 410). Fix each in its own repo; check the screenshots contain no patient data before restoring them.
-- [ ] **R26 - CI checks.** Add link checking, a nav orphan check, and a check that the built site and individual files stay within the size budget in `site.md`.
+- [~] **R26 - CI checks.** The nav orphan check (`s/check-docs-nav`) runs in CI. Remaining: link checking, and a check that the built site and individual files stay within the size budget in `site.md`.
 
 ## Phase 3 - taking over from bawmedical.co.uk
 

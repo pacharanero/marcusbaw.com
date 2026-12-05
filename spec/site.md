@@ -112,6 +112,8 @@ Decision (Q3, 4 December 2026): decks stay where Marcus made them. The site neve
 - A deck that exists only in the presentations workspace cannot be linked until it has a public home. If Marcus wants one published, it gets its own deck repo with GitHub Pages, as his other decks have, and is then indexed here.
 - Decks keep house-style `presentations.md` conventions (pinned Reveal.js CDN, Solarized, Oswald). Fixing an old deck is work in its own repo, not here.
 
+Change in progress (Q25, 5 December 2026): Marcus's own decks are moving from one repo per talk into a single repo, `pacharanero/presentations`, published at `https://slides.marcusbaw.com/<year>-<slug>/`, where `<slug>` is the talk page's slug. Its `spec/` (local: `~/code/presentations/spec/`) owns the import, the deck inventory and the redirects from the old `pacharanero.github.io` addresses. The site still never hosts a deck, so the rule above holds; only the deck addresses change, one batch at a time (R36). Decks owned by organisations (`ohtf`, `NHSbuntu`, `rcpch`) and Google Slides decks are unchanged.
+
 ### PDFs of decks
 
 Decision (Q19 and R25, 4 December 2026): PDFs live in this repository next to their talk page, `docs/presentations/<year>/<slug>.pdf`, compressed with Ghostscript (`/ebook`). This is the one exception to "the site does not host decks": a PDF is a static record, not a deck project. Two kinds:

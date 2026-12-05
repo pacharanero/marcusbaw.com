@@ -10,7 +10,7 @@ description: Talks I gave in 2016, with slides where they are online.
 <div class="talk-list" markdown>
 
 - [Introduction to clinical usability](ehilive-clinical-usability.md)
-  <span class="talk-meta">1 November 2016 · EHI Live 2016 · slides not online yet</span>
+  <span class="talk-meta">1 November 2016 · EHI Live 2016</span>
 - [Clinical Software Usability Survey results](csus-results-webinar.md)
   <span class="talk-meta">6 May 2016 · Webinar · slides not online yet</span>
 - [Hack your productivity](hackyourproductivity.md)

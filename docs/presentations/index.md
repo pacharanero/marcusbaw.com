@@ -135,7 +135,7 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 <div class="talk-list" markdown>
 
 - [Introduction to clinical usability](2016/ehilive-clinical-usability.md)
-  <span class="talk-meta">1 November 2016 · EHI Live 2016 · slides not online yet</span>
+  <span class="talk-meta">1 November 2016 · EHI Live 2016</span>
 - [Clinical Software Usability Survey results](2016/csus-results-webinar.md)
   <span class="talk-meta">6 May 2016 · Webinar · slides not online yet</span>
 - [Hack your productivity](2016/hackyourproductivity.md)

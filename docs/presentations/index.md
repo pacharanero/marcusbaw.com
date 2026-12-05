@@ -179,9 +179,9 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 <div class="talk-list" markdown>
 
 - [Update on informatics in the nMRCGP curriculum](2014/scimp-curriculum.md)
-  <span class="talk-meta">October 2014 · SCIMP 2014 · slides not online yet</span>
+  <span class="talk-meta">October 2014 · SCIMP 2014</span>
 - [Centiles: a problem too small to bother with](2014/nhsopensource-centiles.md)
-  <span class="talk-meta">2014 · slides not online yet</span>
+  <span class="talk-meta">2014</span>
 - [#whyopensource](2014/nhsopensource-opensource.md)
   <span class="talk-meta">2014</span>
 - [#nhswifi2014: survey of WiFi access for NHS staff](2014/ehilive-nhswifi.md)

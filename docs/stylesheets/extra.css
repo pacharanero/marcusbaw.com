@@ -450,10 +450,17 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
  * ------------------------------------------------------------------------ */
 
 .md-header__source.mb-header-social {
-  display: flex;
-  align-items: center;
   width: auto;
   margin-left: 0.6rem;
+}
+
+/* Only from 60em, where the theme shows this slot; below that it stays
+ * hidden and the footer carries the same links. */
+@media screen and (min-width: 60em) {
+  .md-header__source.mb-header-social {
+    display: flex;
+    align-items: center;
+  }
 }
 
 .mb-header-social .md-social {

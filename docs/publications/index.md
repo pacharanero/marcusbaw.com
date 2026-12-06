@@ -22,5 +22,11 @@ Royal College of General Practitioners. **Patient Online: The Road Map**. RCGP, 
 
 ## Letters
 
+Baw MJ. **[Hail, universal referral form](https://doi.org/10.1136/bmj.d285)**. *BMJ* 2011;342:d285. doi:10.1136/bmj.d285
+<span class="talk-meta">A letter in the *BMJ*'s "Too many referral forms?" correspondence, written as a GP registrar.</span>
+
+Baw M. **[Outrageously inaccurate reporting, BMJ](https://www.bmj.com/rapid-response/2011/10/30/outrageously-inaccurate-reporting-bmj)**. Rapid response to Kmietowicz Z, "Half of patients in intensive care receive suboptimal care", *BMJ* 2005;330:1101. 19 May 2005.
+<span class="talk-meta">Written as a senior house officer in anaesthesia, arguing that the news item misread the NCEPOD report *An Acute Problem?*, and urging readers to read the report itself.</span>
+
 Baw M. **[Letter on adding a cover price to *JICS*](https://doi.org/10.1177/175114370400500228)**. *Journal of the Intensive Care Society* 2004;5(2):86-87. doi:10.1177/175114370400500228
 <span class="talk-meta">Arguing against a cover price for the journal: "The reason that the leading medical journals are ubiquitous is because of their content, not because of any 'perceived worth' that is a function of their price."</span>

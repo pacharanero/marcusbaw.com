@@ -9,6 +9,8 @@ description: Talks I gave in 2022, with slides where they are online.
 
 <div class="talk-list" markdown>
 
+- [Operational uses of data for improvements to clinical pathways](digital-academy-summit-panel.md)
+  <span class="talk-meta">23 November 2022 · Digital Academy Leadership Summit 2022 · The Tower Hotel, London · panel</span>
 - [Grass roots NHS IT development](lets-talk-digital-debate.md)
   <span class="talk-meta">18 March 2022 · Let's Talk Digital 2022, debate on in-house development in the NHS</span>
 - [The RCPCH Audit Engine and Epilepsy12 platform](about-the-rcpch-audit-engine-epilepsy12.md)

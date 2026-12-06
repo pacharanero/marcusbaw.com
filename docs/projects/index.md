@@ -129,6 +129,20 @@ National surveys of WiFi access for NHS staff, which showed how patchy access wa
 
 Talks: [#nhswifi2014](../presentations/2014/ehilive-nhswifi.md) (EHI Live, 2014), [#nhswifi2015](../presentations/2015/nhswifi2015.md) (2015)
 
+### NHS Hack Day Manchester
+
+Organiser, 2015 and 2017 · [NHS Hack Day Manchester 2015](https://nhshackday.com/events/2015/09/manchester)
+
+The first NHS Hack Day in Manchester, at Ziferblat in September 2015, and NHS Hack Day 15 at Federation, Manchester, in 2017: weekends where clinicians, patients and developers build working prototypes for problems in the NHS.
+
+### Digital Health Summer Schools Hack Days
+
+Organiser, with Digital Health
+
+Two-day hack days held as a fringe event of the Digital Health Summer Schools, ending with the teams presenting their projects to the Summer School audience. The 2019 event was at the University of Leeds, on 17 and 18 July.
+
+Talk: [NHS Hack Day briefing and introduction](../presentations/2017/summer-schools-nhs-hack-day-briefing.md) (2017)
+
 ### Leigh Hackspace
 
 Founder · [leighhack.org](https://leighhack.org/)
@@ -149,11 +163,19 @@ Developer and administrator · [discourse.digitalhealth.net](https://discourse.d
 
 The Discourse communities for the Digital Health Networks of NHS clinical and technology leaders. Louise Wilson and I wrote about what they taught us in a [2023 book chapter](../publications/index.md).
 
+### Google Groups to Discourse importer
+
+Author · [pacharanero/google_group.to_discourse](https://github.com/pacharanero/google_group.to_discourse)
+
+A script that moves a private Google Group's history into a Discourse forum, used for migrations by several communities and non-profits.
+
 ### Clinical calculation API
 
 2015
 
-An API for growth and BMI centiles and other clinical scores, built with a team at Leigh Hackspace for Young Rewired State's Festival of Code and shown at NHS Innovation Expo 2015.
+An API for growth and BMI centiles and other clinical scores, built with a team at Leigh Hackspace for Young Rewired State's Festival of Code and shown at NHS Innovation Expo 2015, where it won first prize in the NHS England and Rewired State Obesity Data Challenge.
+
+It grew from centile.org, a simple web centile calculator I wrote after my wife, a school nurse, asked in 2013 whether there was an app for growth centiles. There was not, and the UK90 data tables behind the charts turned out to need a licence from the Medical Research Council, which took nine months to arrive. The team built on that licence.
 
 Talk: [Clinical calculation API](../presentations/2015/clinical-calculator-nhs-expo-2015.md) (2015)
 

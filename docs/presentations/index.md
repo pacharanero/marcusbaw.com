@@ -53,6 +53,8 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 
 <div class="talk-list" markdown>
 
+- [Operational uses of data for improvements to clinical pathways](2022/digital-academy-summit-panel.md)
+  <span class="talk-meta">23 November 2022 · Digital Academy Leadership Summit 2022 · The Tower Hotel, London · panel</span>
 - [Grass roots NHS IT development](2022/lets-talk-digital-debate.md)
   <span class="talk-meta">18 March 2022 · Let's Talk Digital 2022, debate on in-house development in the NHS</span>
 - [The RCPCH Audit Engine and Epilepsy12 platform](2022/about-the-rcpch-audit-engine-epilepsy12.md)
@@ -178,14 +180,14 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 
 <div class="talk-list" markdown>
 
+- [#nhswifi2014: survey of WiFi access for NHS staff](2014/ehilive-nhswifi.md)
+  <span class="talk-meta">4 November 2014 · EHI Live 2014, on the Open Source Skunkworks stand · recording</span>
 - [Update on informatics in the nMRCGP curriculum](2014/scimp-curriculum.md)
   <span class="talk-meta">October 2014 · SCIMP 2014</span>
 - [Centiles: a problem too small to bother with](2014/nhsopensource-centiles.md)
   <span class="talk-meta">2014</span>
 - [#whyopensource](2014/nhsopensource-opensource.md)
   <span class="talk-meta">2014</span>
-- [#nhswifi2014: survey of WiFi access for NHS staff](2014/ehilive-nhswifi.md)
-  <span class="talk-meta">2014 · EHI Live 2014</span>
 
 </div>
 

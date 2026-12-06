@@ -162,6 +162,7 @@ nav:
           - "Digital Growth Charts API (BCS PHCSG 2023)": presentations/2023/rcpch-dgc-bcs-phcsg-conference.md
       - "2022":
           - presentations/2022/index.md
+          - "Using data for clinical pathways (Digital Academy Summit)": presentations/2022/digital-academy-summit-panel.md
           - "Grass roots NHS IT development (Let's Talk Digital)": presentations/2022/lets-talk-digital-debate.md
           - "RCPCH Audit Engine and Epilepsy12": presentations/2022/about-the-rcpch-audit-engine-epilepsy12.md
           - "Royal Colleges 3.0 (Rewired 2022)": presentations/2022/rewired-rc3-rcpchdgc.md
@@ -214,10 +215,10 @@ nav:
           - "#nhswifi2015": presentations/2015/nhswifi2015.md
       - "2014":
           - presentations/2014/index.md
+          - "#nhswifi2014 (EHI Live 2014)": presentations/2014/ehilive-nhswifi.md
           - "Informatics in the GP curriculum (SCIMP 2014)": presentations/2014/scimp-curriculum.md
           - "Centiles: a problem too small to bother with": presentations/2014/nhsopensource-centiles.md
           - "#whyopensource (2014)": presentations/2014/nhsopensource-opensource.md
-          - "#nhswifi2014 (EHI Live 2014)": presentations/2014/ehilive-nhswifi.md
       - "2012":
           - presentations/2012/index.md
           - "openGPSoC": presentations/2012/opengpsoc.md

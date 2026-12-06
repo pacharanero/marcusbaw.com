@@ -14,7 +14,7 @@
 #
 # Front matter it reads (see spec/site.md, Talk pages): title, date (optional,
 # YYYY-MM-DD), when, event, location, nav_title, slides, pdf, recording,
-# short_url. It is written in Python rather than Bash, unlike the other s/
+# short_url, format (optional; "panel" for a panel with no slides). It is written in Python rather than Bash, unlike the other s/
 # scripts, because it parses YAML and rewrites Markdown and YAML files; it
 # needs PyYAML, which Zensical already installs into .venv.
 
@@ -84,9 +84,11 @@ def talks():
 def item(page, meta, prefix):
     parts = [str(meta["when"])]
     parts += [str(meta[k]) for k in ("event", "location") if meta.get(k)]
+    if meta.get("format") == "panel":
+        parts.append("panel")
     if meta.get("short_url"):
         parts.append(f"slides at `marcusbaw.com/{meta['short_url']}`")
-    elif not (meta.get("slides") or meta.get("pdf")):
+    elif not (meta.get("slides") or meta.get("pdf") or meta.get("format") == "panel"):
         parts.append("slides not online yet")
     if meta.get("recording"):
         parts.append("recording")

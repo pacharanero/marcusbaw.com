@@ -4,7 +4,6 @@ Open questions that need Marcus's decision. Each has a recommendation an agent m
 
 ## Open
 
-- **Q14 - Forum items marked `Check`.** Rows in `forum-migration.md` marked `Check` need Marcus's knowledge to place: whether an item was a talk with a deck or an appearance without one (for example 196 "Royal Colleges 3.0" and 844; 848 is now a talk page), whether an article was Marcus's own or someone else's (828, 849, 880, 875),  and whether to keep the EFF membership post (700). Recommendation: the importer shows each topic's text and Marcus decides row by row; until then, follow the proposed target. Blocks those rows in R30-R32.
 - **Q15 - Duplicates.** Likely pairs: 829 and blog 1077 (same title, same date); 428 and 832 (HTN clinicians-who-code interview, a day apart); 51 and 85 (2016 and 2017 versions of the Reveal.js post); 196 and 203 (Royal Colleges 3.0 talk and blog post); 820 and 871 (BCS PHCSG 2023, now merged into one talk page). Recommendation: merge true duplicates into one page and redirect both topics to it (829 into 1077; 428 and 832 if they are the same interview); keep revised or related pairs as separate pages that link to each other (51 and 85; 196 and 203). Blocks those rows.
 - **Q16 - Media tab.** One `Media` tab with Appearances and Press sections, or two tabs? Recommendation: one tab, because neither is large enough alone to justify a top-level tab, and the tab row is full (nine tabs since YouTube was added in R39). The first release follows the recommendation.
 - **Q17 - Making and music tab.** One tab holding both sections, or two tabs, and what label? The recipes may join it later (R38). Recommendation: one tab labelled "Making and music", last in the nav. Blocks R32.
@@ -20,6 +19,8 @@ Open questions that need Marcus's decision. Each has a recommendation an agent m
 
 
 - **Q26 - Pre-2010 clinical decks.** The 2003, 2004, 2007 and 2009 clinical talks have pages but no slides online. Recommendation: Marcus says whether their slide files still exist; if they do, they get the same page-by-page check as the other PDFs.
+
+- **Q27 - "My NHS Hacks".** The old Jekyll blog has a 2017 page of practical tools: a UK digital health events calendar, a BNF browser search plugin, AutoHotkey scripts and a medical "autocorrect" list (`other-writing.md`). Much of it is out of date. Recommendation: publish it as an archive blog post dated 2017, with a note that the links and tools are historical; or leave it out.
 
 ## Resolved
 
@@ -43,3 +44,4 @@ Open questions that need Marcus's decision. Each has a recommendation an agent m
 - **Q10 - Typos in the 2023 posts.** Resolved 6 December 2026: typos fixed ("irregulr", "lewith"). Marcus will finish the Palantir post himself; it currently ends after the cardboard cutout of Louis Mosley.
 - **Q11 - User-site custom domain.** Resolved 6 December 2026: no. This repo does not become the `pacharanero` user site; decks move to `slides.marcusbaw.com` instead (Q25). The GitHub profile README (`pacharanero/pacharanero`) should point to marcusbaw.com rather than repeat the site's content (R37).
 - **Q13 - Photo.** Resolved 6 December 2026: keep the black and white headshot (`docs/assets/marcus-baw.jpg`) on the home page and as the social preview image.
+- **Q14 - Forum items marked `Check`.** Resolved 6 December 2026: all 13 placed (`forum-migration.md`). 844 became a 2022 panel talk page, 196 and 845 merged into existing talk pages, 841 and 847 became Projects entries, 700 is dropped, and the rest have their sections. 875 links only to an X post that is in neither Marcus's archive nor the Wayback Machine; Marcus's three replies about it (Patient Access showing patients Circle Health Group marketing, 13 to 16 November 2023) are in `~/code/socials`. It becomes a blog post only if he supplies or recalls the text.

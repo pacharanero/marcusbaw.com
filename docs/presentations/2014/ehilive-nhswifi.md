@@ -1,18 +1,20 @@
 ---
 title: "#nhswifi2014: survey of WiFi access for NHS staff"
 description: "The results of the 2014 national survey of WiFi access for NHS staff."
-when: "2014"
-event: "EHI Live 2014"
+date: 2014-11-04
+when: "4 November 2014"
+event: "EHI Live 2014, on the Open Source Skunkworks stand"
 nav_title: "#nhswifi2014 (EHI Live 2014)"
 slides: https://pacharanero.github.io/2014-ehilive-nhswifi/
 pdf: ehilive-nhswifi.pdf
+recording: https://www.youtube.com/watch?v=BcGu7kMHz-I
 tags:
   - nhs-it
 ---
 
 # #nhswifi2014: survey of WiFi access for NHS staff
 
-**2014**, EHI Live 2014.
+**4 November 2014**, EHI Live 2014, on the Open Source Skunkworks stand.
 
 The results of the 2014 national survey of WiFi access for NHS staff. Where WiFi was present, clinicians assumed everyone had it; where it was absent, they assumed nobody did. Nobody had the national picture.
 
@@ -24,3 +26,4 @@ The results of the 2014 national survey of WiFi access for NHS staff. Where WiFi
 
 - Slides as PDF: [download](ehilive-nhswifi.pdf)
 - Slides source: [pacharanero/2014-ehilive-nhswifi](https://github.com/pacharanero/2014-ehilive-nhswifi)
+- Recording: [Watch on YouTube](https://www.youtube.com/watch?v=BcGu7kMHz-I)

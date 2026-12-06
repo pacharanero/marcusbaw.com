@@ -35,7 +35,7 @@ Possible duplicates of forum posts, to check during import: *Clinical Software U
 
 ## The old Jekyll blog (pacharanero/bawmedical.co.uk)
 
-A private repository holding Marcus's earlier personal and work blog, built with Jekyll from about 2015 and last changed in December 2021. Trawled on 6 December 2026.
+A private repository holding Marcus's earlier personal and work blog, built with Jekyll from about 2015 and last changed in December 2021. Trawled on 6 December 2026; Marcus then asked for it to be deleted. A full backup (git bundle) and the survey files it alone held are in `.private/archives/old-jekyll-blog/` (Q28).
 
 - **Posts:** all 21 posts (2011 to 2017) are already topics on the Baw Medical forum, so they arrive through the forum migration (`forum-migration.md`). Nothing extra to import.
 - **Added to the site from its pages:**
@@ -43,5 +43,5 @@ A private repository holding Marcus's earlier personal and work blog, built with
   - Publications: two letters listed on its medical CV page, the 2011 *BMJ* letter "Hail, universal referral form" and the 2005 *BMJ* rapid response on the NCEPOD report.
   - Presentations: its presentations page links a YouTube recording of the #nhswifi2014 talk (EHI Live, 4 November 2014), now on that talk page.
 - **To add with the press coverage (R31):** "Turning doctors into coders", a 2013 *BMJ* feature by Jon Hoeksma in which Marcus was interviewed (doi:10.1136/bmj.f5142), and "Open source GP project takes off", eHealth Insider, 18 October 2012, an interview about openGPSoC (copy at Open Health News).
-- **Left out:** the medical CV page (superseded by the CV, and it names referees), the skills page (superseded by the CV), and the home page (superseded by this site). "My NHS Hacks" (2017: a UK digital health events calendar, a BNF browser search plugin, AutoHotkey scripts and a medical "autocorrect" list) is a possible archive blog post if Marcus wants it (Q27).
+- **Left out:** the medical CV page (superseded by the CV, and it names referees), the skills page (superseded by the CV), and the home page (superseded by this site). "My NHS Hacks" (2017: a UK digital health events calendar, a BNF browser search plugin, AutoHotkey scripts and a medical "autocorrect" list) was published as the blog post *My NHS hacks, from the archive* (Q27).
 - **Old deck addresses** for the presentations repository's redirect table (its R4): the blog linked decks at `pacharanero.github.io/` under these earlier names: `scimp_curriculum`, `ehilive_nhswifi2014`, `nhswifi2015`, `nhs-he-2015`, `letsmakeehealthservices`, `opensourceistheonlyway`, `hackyourproductivity` and `nhsbuntu-summerschool-2017`.

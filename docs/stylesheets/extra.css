@@ -569,3 +569,24 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
 .md-typeset .yt-playlist {
   font-size: 0.8rem;
 }
+
+/* ---------------------------------------------------------------------------
+ * Code highlighting, light scheme. The theme's token colours fall below 4.5:1
+ * on the paper-coloured code background, so use darker earth tones that pass.
+ * The dark scheme's defaults already pass.
+ * ------------------------------------------------------------------------ */
+
+[data-md-color-scheme="default"] {
+  --md-code-hl-number-color: #9a1f3f;
+  --md-code-hl-special-color: #9a1f3f;
+  --md-code-hl-function-color: #5e3b52;
+  --md-code-hl-constant-color: #2f4f8f;
+  --md-code-hl-keyword-color: #2f4f8f;
+  --md-code-hl-string-color: #2f5d2f;
+  --md-code-hl-name-color: #2a261f;
+  --md-code-hl-operator-color: #5c5447;
+  --md-code-hl-punctuation-color: #5c5447;
+  --md-code-hl-comment-color: #5c5447;
+  --md-code-hl-generic-color: #5c5447;
+  --md-code-hl-variable-color: #8f3f17;
+}

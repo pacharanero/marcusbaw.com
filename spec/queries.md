@@ -20,7 +20,8 @@ Open questions that need Marcus's decision. Each has a recommendation an agent m
 
 - **Q26 - Pre-2010 clinical decks.** The 2003, 2004, 2007 and 2009 clinical talks have pages but no slides online. Recommendation: Marcus says whether their slide files still exist; if they do, they get the same page-by-page check as the other PDFs.
 
-- **Q27 - "My NHS Hacks".** The old Jekyll blog has a 2017 page of practical tools: a UK digital health events calendar, a BNF browser search plugin, AutoHotkey scripts and a medical "autocorrect" list (`other-writing.md`). Much of it is out of date. Recommendation: publish it as an archive blog post dated 2017, with a note that the links and tools are historical; or leave it out.
+
+- **Q28 - NHS staff WiFi survey files.** The 2013 and 2014 survey posts (forum topics 61 and 55) link to result summaries (PDF), the question set, a map and raw data (CSV) that lived only in the old Jekyll blog repo; the forum's links to them were already dead. They are kept locally in `.private/archives/old-jekyll-blog/uploads/`. The 2014 CSV has an IP address in every one of its 463 rows and must never be published. Recommendation: publish the 2013 and 2014 summary PDFs, the question set and the map with the survey posts when they migrate (R30), after a check of the free-text comments for identifying details; leave both raw CSVs unpublished.
 
 ## Resolved
 
@@ -45,3 +46,4 @@ Open questions that need Marcus's decision. Each has a recommendation an agent m
 - **Q11 - User-site custom domain.** Resolved 6 December 2026: no. This repo does not become the `pacharanero` user site; decks move to `slides.marcusbaw.com` instead (Q25). The GitHub profile README (`pacharanero/pacharanero`) should point to marcusbaw.com rather than repeat the site's content (R37).
 - **Q13 - Photo.** Resolved 6 December 2026: keep the black and white headshot (`docs/assets/marcus-baw.jpg`) on the home page and as the social preview image.
 - **Q14 - Forum items marked `Check`.** Resolved 6 December 2026: all 13 placed (`forum-migration.md`). 844 became a 2022 panel talk page, 196 and 845 merged into existing talk pages, 841 and 847 became Projects entries, 700 is dropped, and the rest have their sections. 875 links only to an X post that is in neither Marcus's archive nor the Wayback Machine; Marcus's three replies about it (Patient Access showing patients Circle Health Group marketing, 13 to 16 November 2023) are in `~/code/socials`. It becomes a blog post only if he supplies or recalls the text.
+- **Q27 - "My NHS Hacks".** Resolved 6 December 2026: published as the blog post *My NHS hacks, from the archive*, with a preface saying it came from an old archive, that most of it is no longer relevant but the ideas may be, and a closing pointer to the Open Health Technology Foundation for anyone who builds a modern version.

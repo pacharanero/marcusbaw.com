@@ -71,6 +71,24 @@ Maintainer · [ohtf/nhs-number-py](https://github.com/ohtf/nhs-number-py)
 
 A Python package for validating, normalising and generating NHS numbers, used in the UK and internationally. Now an Open Health Technology Foundation project.
 
+### Clinical Digital Manifesto
+
+Founder · [clinicaldigitalmanifesto.org](https://clinicaldigitalmanifesto.org)
+
+Principles for how NHS digital infrastructure should be built, with open source, clinician involvement and patient-centred design as requirements rather than options.
+
+### awesome-missing-nhs-things
+
+Author · [list](https://ohtf.github.io/awesome-missing-nhs-things/) · [ohtf/awesome-missing-nhs-things](https://github.com/ohtf/awesome-missing-nhs-things)
+
+A curated list of the software, APIs, open data and infrastructure that NHS and UK health and care work needs but does not have. Started in 2018; now an Open Health Technology Foundation project.
+
+### dsc
+
+Developer, at Koloki · [documentation](https://dsc.koloki.co/) · [koloki-co/dsc](https://github.com/koloki-co/dsc)
+
+A command-line tool for managing many Discourse forums at once, over SSH and the Discourse API.
+
 ## Earlier
 
 ### RCPCH Audit Engine and Epilepsy12 platform

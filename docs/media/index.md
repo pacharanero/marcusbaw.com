@@ -7,6 +7,10 @@ description: Podcasts, webinars, panel debates and press coverage featuring Marc
 
 Podcasts, webinars and panel debates I have taken part in, and press coverage of my work, newest first.
 
+## My channel
+
+I make videos about NHS technology and digital health reform on [Everything Digital Health](https://www.youtube.com/@EverythingDigitalHealth), on YouTube.
+
 ## Appearances
 
 <div class="talk-list" markdown>

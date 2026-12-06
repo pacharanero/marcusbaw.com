@@ -111,6 +111,9 @@ plugins:
         # Short URLs for talks. They open the deck itself (spec/site.md,
         # Short URLs). Check new names against the reserved list there.
         pews.md: https://ohtf.github.io/pcht2026/
+        # Convenience addresses for Marcus's other sites (spec/site.md,
+        # Marcus's other sites).
+        recipes.md: https://pacharanero.github.io/recipes/
         # Pages from the 2023 Hugo site (spec/site.md, Redirects).
         about/index.md: index.md
         archive/index.md: blog/index.md

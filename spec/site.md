@@ -134,7 +134,7 @@ Decision (Q1, Q2 and Q3, 4 December 2026):
 - Every current talk has a short URL at the top level, such as `marcusbaw.com/pews`, created with the `redirects` plugin. Older talks get one only if they need it.
 - A short URL opens the deck directly, because it is what the AV desk and the audience type. Where the deck repo is Marcus's own, its final slide links to the talk page.
 - GitHub Pages cannot issue server-side redirects, so these are HTML pages that redirect in the browser. Test them in an ordinary browser before relying on them at an event.
-- Reserved top-level names that a short URL must never use: `cv`, `blog`, `presentations`, `projects`, `publications`, `media`, `making`, `music`, `tags`, `assets`, `search`, `stylesheets`, `feed_rss_created.xml`, `feed_rss_updated.xml`, `feed_json_created.json`, `feed_json_updated.json`, `rss.xsl`, `search.json`, `sitemap.xml`, `redirect.json`, `404.html`, `CNAME`, and the old Hugo paths that now redirect: `about`, `archive`, `posts`, `_posts`, `categories`, `series`, `page`. Add any new top-level path here when it is created.
+- Reserved top-level names that a short URL must never use: `cv`, `blog`, `presentations`, `projects`, `publications`, `media`, `making`, `music`, `recipes`, `tags`, `assets`, `search`, `stylesheets`, `feed_rss_created.xml`, `feed_rss_updated.xml`, `feed_json_created.json`, `feed_json_updated.json`, `rss.xsl`, `search.json`, `sitemap.xml`, `redirect.json`, `404.html`, `CNAME`, and the old Hugo paths that now redirect: `about`, `archive`, `posts`, `_posts`, `categories`, `series`, `page`. Add any new top-level path here when it is created.
 - Short URLs in use: `pews` (PCHT 2026).
 
 ### Rejected alternative: user-site custom domain
@@ -227,6 +227,12 @@ Decision (4 December 2026): the `cv`, `blog` and `marcus-baw` categories move he
 | `/tags/<tag>/` for the Hugo tags | `/blog/` until the tags index exists |
 
 The old RSS feed at `/index.xml` cannot be redirected with an HTML page. Accept that it breaks; it has only template content and two posts from 2023.
+
+## Marcus's other sites
+
+Some of Marcus's content lives on other sites. The home page's Elsewhere list links to each, and a top-level redirect gives it a memorable address on this domain. The redirect stays when the content moves here, so links made today keep working.
+
+- **Recipes:** `marcusbaw.com/recipes/` redirects to `https://pacharanero.github.io/recipes/` (the `pacharanero/recipes` repo: recipes, brewing notes, guides and cocktails; 274 pages, also built with Zensical). It may later merge into this site (R38).
 
 ## Media and size budget
 

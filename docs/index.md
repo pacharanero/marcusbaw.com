@@ -50,4 +50,6 @@ More detail is in my [CV](cv/index.md).
 - Bluesky: [@marcusbaw.com](https://bsky.app/profile/marcusbaw.com)
 - Mastodon: [@marcusbaw@mastodon.social](https://mastodon.social/@marcusbaw){ rel="me" }
 - X: [@marcus_baw](https://x.com/marcus_baw)
+- YouTube: [Everything Digital Health](https://www.youtube.com/@EverythingDigitalHealth)
+- Recipes: [my recipe collection](recipes/), with brewing notes and cocktails
 - Email: [marcus@marcusbaw.com](mailto:marcus@marcusbaw.com)

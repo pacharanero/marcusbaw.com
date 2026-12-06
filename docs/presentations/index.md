@@ -14,7 +14,7 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 <div class="talk-list" markdown>
 
 - [Open source is the only way you'll get digital PEWS charts everywhere](2026/digital-pews-pcht2026.md)
-  <span class="talk-meta">3 December 2026 · RCPCH Paediatric Clinical Health Technology conference (PCHT 2026) · Sheffield · slides at `marcusbaw.com/pews`</span>
+  <span class="talk-meta">3 December 2026 · RCPCH Paediatric Clinical Health Technology conference (PCHT 2026) · Sheffield · slides at `marcusbaw.com/pews` · recording</span>
 
 </div>
 

@@ -24,7 +24,7 @@ import sys
 ROOT = pathlib.Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip())
 # Top-level names a short URL must never take (spec/site.md, Short URLs).
 RESERVED = {
-    "cv", "blog", "presentations", "projects", "publications", "media", "making", "music", "recipes", "tags",
+    "cv", "blog", "presentations", "projects", "publications", "media", "making", "music", "recipes", "tags", "youtube",
     "assets", "search", "stylesheets", "feed_rss_created.xml", "feed_rss_updated.xml",
     "feed_json_created.json", "feed_json_updated.json", "rss.xsl", "search.json", "sitemap.xml",
     "redirect.json", "404.html", "CNAME", "about", "archive", "posts", "_posts", "categories",

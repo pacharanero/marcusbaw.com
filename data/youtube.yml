@@ -1,0 +1,373 @@
+# SPDX-FileCopyrightText: 2026 Marcus Baw
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Everything Digital Health episodes and playlists, written by
+# s/sync-youtube --fetch. Do not edit by hand.
+videos:
+- id: OxCY8Hgc3GQ
+  title: How to get Digital PEWS Charts Everywhere Without The Pain - PCHT 2026
+  date: 2026-12-04
+  duration: 2370
+- id: PzOELQN9Cbk
+  title: '2026 GP Website Debacle: How and Why It Happened - with Jamie Scuffell'
+  date: 2026-11-22
+  duration: 2382
+- id: LNF1Joqn4dA
+  title: The NHS Common User Interface with Mike Bainbridge
+  date: 2026-11-18
+  duration: 3362
+- id: fLSPpWpee8g
+  title: The Fonagy Report - What It Means for Digital Health - with Joe McDonald, CAMHS Psychiatrist
+  date: 2026-11-11
+  duration: 3448
+- id: 99xiBaHq3jw
+  title: Customise Your Open GP Practice Website
+  date: 2026-10-31
+  duration: 1707
+- id: MrPhrfxWQDU
+  title: When GP Practice Websites Disappear
+  date: 2026-10-29
+  duration: 600
+- id: 1OSs5EmE59c
+  title: openMAXIMS Part 2 - with former IMS CEO, Shane Tickell!
+  date: 2026-10-28
+  duration: 3851
+- id: 8kazJK02ezk
+  title: 'Oli Evans on ods: Fast, Local-First NHS Organisation Data'
+  date: 2026-10-21
+  duration: 3916
+- id: KSCAEnXIuJk
+  title: openMAXIMS Part 1 - a story of 'openwashing' from 10 years ago, that we can learn from now
+  date: 2026-10-10
+  duration: 1632
+- id: O2eIg9C4Ijc
+  title: Open Integration Engine - the community fork of Mirth Connect
+  date: 2026-10-01
+  duration: 2418
+- id: e6SFDuVd1UE
+  title: NHS England's unacceptable interference in National Data Guardian's public statement
+  date: 2026-09-28
+  duration: 1254
+- id: EJFbYF82R9Q
+  title: sct - the SNOMED-CT local toolkit update Part 1 - install, docs, trud, lexical, info
+  date: 2026-08-21
+  duration: 1343
+- id: OI_O5zlUpD8
+  title: 'AVTs and Medical Devices: new MHRA Guidance - my analysis'
+  date: 2026-08-18
+  duration: 2608
+- id: cI0gSMBtW_Q
+  title: Making The NHS Numbers Python Package
+  date: 2026-07-29
+  duration: 1522
+- id: bgVkNkyH7E8
+  title: '''Medical Markdown'' - a 10-year-old idea finally gets built!'
+  date: 2026-07-21
+  duration: 925
+- id: ArbJNf8akUI
+  title: NHS un-Open Source Update, Terence Eden's SDLC-8 FOI, and my NHSE Engineering Board FOI
+  date: 2026-06-30
+  duration: 1068
+- id: XNLUfqtgBUk
+  title: NHS England Closes All Its Open Source Repos
+  date: 2026-05-01
+  duration: 949
+- id: 00GzIysLFL8
+  title: '"Reasonable Expectations?" - with Alan Hassey'
+  date: 2026-04-29
+  duration: 3412
+- id: dmiSf0AsgB8
+  title: 'Systems Thinking Part 2: Making Change Happen - with Mona Johnson'
+  date: 2026-04-26
+  duration: 3247
+- id: 1oQneP6skmY
+  title: Clinicians Who Code Conference - 20th June 2026 @ Patch York
+  date: 2026-04-24
+  duration: 381
+- id: W21fpdHWwM8
+  title: How Clinicians Think - with Dr Dave Pao
+  date: 2026-04-18
+  duration: 3173
+- id: yMoDU59zxBE
+  title: 'NHS FDP Season Finale: UK Parliament vs Palantir - it''s the last days of Isengard.'
+  date: 2026-04-16
+  duration: 4813
+- id: 2eXQhJKTsl4
+  title: ID Cards, Healthcare and Privacy - with NO2ID's Phil Booth
+  date: 2026-04-14
+  duration: 5153
+- id: f-gz-MKtU44
+  title: '`sct` - a local-first, free, open-source SNOMED-CT toolchain - with NO TERMINOLOGY SERVER NEEDED!'
+  date: 2026-04-04
+  duration: 1607
+- id: V1G-8VIRTSk
+  title: Exploring Digital Public Infrastructure with Dr Tony Shannon
+  date: 2026-04-03
+  duration: 3045
+- id: fAUIq9rALTc
+  title: In conversation with Nick Booth - GP and Clinical Informatician
+  date: 2026-03-22
+  duration: 4540
+- id: 3mzpmx_bzvA
+  title: A chat with the impressive Mary Hawking - GP and Clinical Informatician
+  date: 2026-03-16
+  duration: 7308
+- id: ovdBfYtcPgI
+  title: FDP and Palantir - The Fall? - with Anne-Marie Cunningham
+  date: 2026-03-12
+  duration: 2545
+- id: 8ap513r9xSY
+  title: Introducing the Clinical Digital Manifesto - with Tom Stocker
+  date: 2026-02-27
+  duration: 2986
+- id: YwXV92LpoA4
+  title: '"From punched cards to SNOMED-CT" - Clinical Terminology in the NHS with Denise Downs'
+  date: 2026-02-26
+  duration: 4382
+- id: A722vUQzPGc
+  title: Vibe Engineering for Clinicians who Code - Part 3 - Refactoring a clinical app to Flutter
+  date: 2026-02-10
+  duration: 1081
+- id: YU7bYSCwurs
+  title: NHS Open Source Policies - All Quietly Removed… Part 2
+  date: 2026-02-07
+  duration: 919
+- id: E-ukif7mN3Y
+  title: Where Are All The NHS Tech Nerds? - with Kevin Monk of SARD-JV
+  date: 2026-02-06
+  duration: 4708
+- id: ATYeFY_NNBs
+  title: Ming Tang, Interim Chief Digital and Information Officer, to Leave NHS England
+  date: 2026-02-03
+  duration: 1398
+- id: dLhVOA-jvbM
+  title: PRIMIS, PHCSG and more - with John Robinson
+  date: 2026-01-31
+  duration: 3906
+- id: _pkOM5tp4B0
+  title: Systems Thinking and Neurodiversity - with Mona Johnson
+  date: 2026-01-23
+  duration: 3508
+- id: nhNF18yHNOE
+  title: How To Fix A National Clinical Safety Issue - REDUX
+  date: 2026-01-22
+  duration: 3508
+- id: as9R-vStt8s
+  title: '"Vibe Engineering" for Clinicians Who Code - Part 2'
+  date: 2026-01-16
+  duration: 1626
+- id: z1HPMSd_u8c
+  title: Where Are The Missing Healthcare APIs?
+  date: 2026-01-12
+  duration: 1464
+- id: oY83Jbj0b3A
+  title: '"Vibe Engineering" for Clinicians Who Code - Part 1'
+  date: 2026-01-09
+  duration: 1681
+- id: ejnqOu7rTSw
+  title: Everything 2025 - The Digital Health Review of 2025
+  date: 2025-12-31
+  duration: 2931
+- id: rMIjMi2qKBg
+  title: The Quintuple Aims of Healthcare - with Dr Thomas Nichols, GP
+  date: 2025-12-19
+  duration: 5779
+- id: 7tsZVDHRRu8
+  title: Digital Health Intelligence - with Jon Hoeksma
+  date: 2025-12-15
+  duration: 4071
+- id: XLdBSxwKeTI
+  title: '"FDP does absolutely nothing to help with that" - with Sam Smith of MedConfidential'
+  date: 2025-12-14
+  duration: 111
+- id: Yy-BhYWt6dg
+  title: “Digital Health Leader 2.0” - with Nadia Kuftinoff
+  date: 2025-12-12
+  duration: 3420
+- id: DjiOk5G004I
+  title: 'Introducing RCPCH Incubator and ‘Royal Colleges 3.0’ #ositowfm'
+  date: 2025-12-09
+  duration: 1544
+- id: XXRx6KyadHM
+  title: 'Why You Won''t Live To See a Generic Digital Therapeutic: OSITOWFM Copyright Edition #ositowfm'
+  date: 2025-11-28
+  duration: 1160
+- id: dQqFNP39sKM
+  title: NHS Open Source Policies - All Quietly Removed…
+  date: 2025-11-25
+  duration: 1075
+- id: fCm2wdjU-Cs
+  title: Digital Preservation and Archival in Healthcare - Part 2 - WE HAVE A PROBLEM
+  date: 2025-11-20
+  duration: 1224
+- id: dbjKKBF1gM0
+  title: The Rise and Fall of the Faculty of Clinical Informatics - with John Williams
+  date: 2025-11-17
+  duration: 5697
+- id: 5f7cDSblgLo
+  title: Digital Preservation and Archival in Healthcare - Part 1 - Endangered?
+  date: 2025-11-11
+  duration: 712
+- id: 3GvxGyk3EmM
+  title: RCGP Health Informatics Group, JGPITC, and more - with HIG Chair Imran Khan
+  date: 2025-11-07
+  duration: 3599
+- id: 33Qy9PQKf30
+  title: Open Source Clinical Safety - SURELY we can do Clinical Safety better?
+  date: 2025-10-29
+  duration: 2490
+- id: sWzORLTtVck
+  title: FHIR and Loathing in Las Vegas - with Joe McDonald
+  date: 2025-10-06
+  duration: 1707
+- id: 9Udh1kqODn4
+  title: The Fall Of The Faculty Of Clinical Informatics - an overview with Mark Bailey
+  date: 2025-10-02
+  duration: 3567
+- id: xqILSLRkNx0
+  title: GP2GP, SNOMED, the FCI and more with John Williams, GP and Clinical Informatician
+  date: 2025-09-23
+  duration: 6323
+- id: wu0A8v_OqC4
+  title: NHSbuntu - with Rob Dyke
+  date: 2025-09-18
+  duration: 4129
+- id: NgWhyss_Ako
+  title: Getting Started with openEHR - with Ian McNicoll
+  date: 2025-09-07
+  duration: 4790
+- id: Knp8bQJ47xg
+  title: The NHS Single Patient Record - with Sam Smith of MedConfidential
+  date: 2025-07-30
+  duration: 3394
+- id: 12OxPOXcvKA
+  title: Mark Bailey - Clinician Who Codes and Let's Talk Digital
+  date: 2025-07-18
+  duration: 2699
+- id: Rs4B53anJFw
+  title: 'The NHS Federated Data Platform Part 1: What Is It? with Sam Smith of MedConfidential'
+  date: 2025-07-11
+  duration: 3406
+- id: kpr8ZS_ipQk
+  title: openEHR Part 3 - with FreshEHR’s Ian McNicoll
+  date: 2025-06-19
+  duration: 3297
+- id: -d9ENWjbVaY
+  title: openEHR Part 2 - The openEHR Origin Story with Thomas Beale
+  date: 2025-06-02
+  duration: 4116
+- id: jjjq6xZPc_I
+  title: openEHR Part 1 - openEHR International with CEO Rachel Dunscombe
+  date: 2025-05-22
+  duration: 2819
+- id: IqjFObBZA_Q
+  title: RCPCH Digital Growth Charts with Simon Chapman
+  date: 2025-05-15
+  duration: 2666
+- id: 4xNz1vQJ0fk
+  title: '"Success in NHS IT? - go where the money is!" - Digital Diagnostics with Jane Hayward'
+  date: 2025-04-23
+  duration: 3242
+- id: bnw_j0-ZgzE
+  title: 'NHS England: 2011 - 2025: The People Affected By The Abolition - with Nadia Kuftinoff'
+  date: 2025-04-19
+  duration: 996
+- id: 23utuLekyio
+  title: What Is Digital Transformation, And Is Anybody Really Doing It In The NHS? - with Nadia Kuftinoff
+  date: 2025-04-02
+  duration: 2830
+- id: DyDOWg34JDY
+  title: Digital Health Rewired 2025 - Roundup with Joe McDonald and Ade Byrne
+  date: 2025-03-26
+  duration: 2869
+- id: HtnHqM1JR70
+  title: 'Open Source Is The Only Way For Medicine: Procurement Edition'
+  date: 2025-03-18
+  duration: 2337
+- id: IbsXX3Sutok
+  title: 'NHS England: 2011 - 2025, ''Lava Lamps'' Part 1 with Ade Byrne'
+  date: 2025-03-14
+  duration: 2669
+- id: 2gB8FAn_FK8
+  title: '''Make Medicine Fun Again'' with Joe McDonald - HIMSS 2025 and Ambient AI Assistants'
+  date: 2025-03-14
+  duration: 2728
+playlists:
+- id: PLULqBsZItc3g
+  title: Clinical Terminologies
+  videos:
+  - EJFbYF82R9Q
+  - f-gz-MKtU44
+  - YwXV92LpoA4
+  - xqILSLRkNx0
+- id: PLAoA4N1oiWFAAXus6p2B8fItVvSXEKtGz
+  title: Federated Data Platform (FDP)
+  videos:
+  - e6SFDuVd1UE
+  - yMoDU59zxBE
+  - 2eXQhJKTsl4
+  - ovdBfYtcPgI
+  - ATYeFY_NNBs
+  - XLdBSxwKeTI
+  - Rs4B53anJFw
+- id: PLAoA4N1oiWFDCVMzXgUYOXNzpYd-0Y0_K
+  title: Clinical Informatics History
+  videos:
+  - LNF1Joqn4dA
+  - 1OSs5EmE59c
+  - KSCAEnXIuJk
+  - 00GzIysLFL8
+  - fAUIq9rALTc
+  - 3mzpmx_bzvA
+  - YwXV92LpoA4
+  - dLhVOA-jvbM
+  - xqILSLRkNx0
+- id: PLAoA4N1oiWFBHqt7Ip1EUiPadgdYHfKlA
+  title: Clinical Safety
+  videos:
+  - OxCY8Hgc3GQ
+  - LNF1Joqn4dA
+  - W21fpdHWwM8
+  - nhNF18yHNOE
+- id: PLAoA4N1oiWFAcEMAEPn-mw67fA_xKL22W
+  title: Clinicians Who Code
+  videos:
+  - 99xiBaHq3jw
+  - MrPhrfxWQDU
+  - EJFbYF82R9Q
+  - cI0gSMBtW_Q
+  - bgVkNkyH7E8
+  - 1oQneP6skmY
+  - W21fpdHWwM8
+  - f-gz-MKtU44
+  - A722vUQzPGc
+  - as9R-vStt8s
+  - oY83Jbj0b3A
+- id: PLAoA4N1oiWFCgbqjWuzAyCGx_a81pYsOL
+  title: openEHR playlist - with Everything Digital Health
+  videos:
+  - NgWhyss_Ako
+  - kpr8ZS_ipQk
+  - -d9ENWjbVaY
+  - jjjq6xZPc_I
+- id: PLAoA4N1oiWFB2GeAWfnsAXLE0YXEXpcO5
+  title: 'Open Source Is The Only Way For Medicine #ositowfm'
+  videos:
+  - XXRx6KyadHM
+  - DjiOk5G004I
+  - dQqFNP39sKM
+  - YU7bYSCwurs
+  - V1G-8VIRTSk
+  - f-gz-MKtU44
+  - XNLUfqtgBUk
+  - ArbJNf8akUI
+  - bgVkNkyH7E8
+  - cI0gSMBtW_Q
+  - EJFbYF82R9Q
+  - O2eIg9C4Ijc
+  - KSCAEnXIuJk
+  - 8kazJK02ezk
+  - 1OSs5EmE59c
+  - MrPhrfxWQDU
+  - 99xiBaHq3jw
+  - OxCY8Hgc3GQ

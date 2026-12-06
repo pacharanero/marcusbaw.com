@@ -37,6 +37,7 @@ jobs:
           python-version: "3.x"
       - run: pip install -r requirements.txt
       - run: s/sync-talks --check
+      - run: s/sync-youtube --check
       - run: s/build --strict
       - run: s/linkcheck
       - run: s/check-size

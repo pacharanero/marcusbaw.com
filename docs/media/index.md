@@ -9,7 +9,7 @@ Podcasts, webinars and panel debates I have taken part in, and press coverage of
 
 ## My channel
 
-I make videos about NHS technology and digital health reform on [Everything Digital Health](https://www.youtube.com/@EverythingDigitalHealth), on YouTube.
+I make videos about NHS technology and digital health reform on [Everything Digital Health](https://www.youtube.com/@EverythingDigitalHealth), on YouTube. Every episode is on my [YouTube page](../youtube/index.md).
 
 ## Appearances
 

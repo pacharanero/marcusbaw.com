@@ -38,9 +38,10 @@ Top-level tabs are organised by content type. Years appear in the sidebar inside
 | Blog | `/blog/` | Yes, two migrated Hugo posts; the 40 forum posts follow (R30) |
 | Projects | `/projects/` | Yes (R21) |
 | Publications | `/publications/` | Yes (R22) |
+| YouTube | `/youtube/`, `/youtube/topics/` | Yes (R39): every Everything Digital Health episode |
 | Making and music | `/making/`, `/music/` | Later: instructables and builds; guitar work and music events. One tab, two sections, last in the nav |
 
-Nav order: Home, CV, Presentations, Projects, Publications, Media, Blog, then Tags. Professional sections come first in the nav; Making and music comes last so the site still reads as a professional home on first view. The exact tab names are open in Q16 and Q17.
+Nav order: Home, CV, Presentations, Projects, Publications, Media, YouTube, Blog, then Tags. Nine tabs fit on one row at desktop widths; below 76.25em the theme moves them into the drawer menu. Professional sections come first in the nav; Making and music comes last so the site still reads as a professional home on first view. The exact tab names are open in Q16 and Q17.
 
 Tags (`/tags/`) give the cross-cutting topic view, for example open source, clinical safety or growth charts across talks, posts, appearances and projects. They come after the first release (R17).
 
@@ -134,7 +135,7 @@ Decision (Q1, Q2 and Q3, 4 December 2026):
 - Every current talk has a short URL at the top level, such as `marcusbaw.com/pews`, created with the `redirects` plugin. Older talks get one only if they need it.
 - A short URL opens the deck directly, because it is what the AV desk and the audience type. Where the deck repo is Marcus's own, its final slide links to the talk page.
 - GitHub Pages cannot issue server-side redirects, so these are HTML pages that redirect in the browser. Test them in an ordinary browser before relying on them at an event.
-- Reserved top-level names that a short URL must never use: `cv`, `blog`, `presentations`, `projects`, `publications`, `media`, `making`, `music`, `recipes`, `tags`, `assets`, `search`, `stylesheets`, `feed_rss_created.xml`, `feed_rss_updated.xml`, `feed_json_created.json`, `feed_json_updated.json`, `rss.xsl`, `search.json`, `sitemap.xml`, `redirect.json`, `404.html`, `CNAME`, and the old Hugo paths that now redirect: `about`, `archive`, `posts`, `_posts`, `categories`, `series`, `page`. Add any new top-level path here when it is created.
+- Reserved top-level names that a short URL must never use: `cv`, `blog`, `presentations`, `projects`, `publications`, `media`, `making`, `music`, `recipes`, `tags`, `youtube`, `assets`, `search`, `stylesheets`, `feed_rss_created.xml`, `feed_rss_updated.xml`, `feed_json_created.json`, `feed_json_updated.json`, `rss.xsl`, `search.json`, `sitemap.xml`, `redirect.json`, `404.html`, `CNAME`, and the old Hugo paths that now redirect: `about`, `archive`, `posts`, `_posts`, `categories`, `series`, `page`. Add any new top-level path here when it is created.
 - Short URLs in use: `pews` (PCHT 2026).
 
 ### Rejected alternative: user-site custom domain
@@ -227,6 +228,16 @@ Decision (4 December 2026): the `cv`, `blog` and `marcus-baw` categories move he
 | `/tags/<tag>/` for the Hugo tags | `/blog/` until the tags index exists |
 
 The old RSS feed at `/index.xml` cannot be redirected with an HTML page. Accept that it breaks; it has only template content and two posts from 2023.
+
+## YouTube
+
+Decision (R39, 6 December 2026): a top-level YouTube tab lists every episode of Marcus's channel, Everything Digital Health, in two views: `/youtube/`, newest first by year with the latest episode featured, and `/youtube/topics/`, grouped by the channel's own playlists (an episode can appear under several; episodes in none are listed under "Other episodes").
+
+- `s/sync-youtube --fetch` reads the channel with a pinned yt-dlp, records episodes and playlists in `data/youtube.yml`, and downloads each thumbnail into `docs/youtube/thumbs/` as a 640x360 WebP. Run it after publishing an episode or changing playlists. `s/sync-youtube --check` runs in CI and the pre-commit hook without network access.
+- Topic headings and their order are set in the script (`TOPICS`). The "binge watch" playlist, the audio-only copies and the playlist of other channels' videos are left out (`IGNORED`); `--fetch` reports any new playlist until it is placed in one or the other.
+- Privacy: the pages load nothing from YouTube until a visitor plays an episode. Each card is a link to the episode on YouTube; `javascripts/youtube.js` swaps it for a `youtube-nocookie.com` player in place on click. Ctrl- or Cmd-click still opens YouTube.
+- A talk's own recording, where it is on the channel, is also linked from the talk page with `recording:`.
+- Thumbnails carry `LicenseRef-Slides`, because they can show guests and third-party logos.
 
 ## Marcus's other sites
 

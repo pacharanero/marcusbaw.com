@@ -30,6 +30,7 @@ This file is the entry point for AI coding agents. Read it before changing anyth
 - `s/build` - build into `site/`, exactly as CI does (`s/build --strict` turns warnings into errors).
 - `s/check-docs-nav` - fail on pages missing from the nav or nav entries with no page.
 - `s/sync-talks` - regenerate the year pages, the Presentations list and the nav from talk front matter (`--check` in CI).
+- `s/sync-youtube` - `--fetch` updates the YouTube pages from the channel; plain regenerates them from `data/youtube.yml` (`--check` in CI).
 - `s/new-talk` - create a talk page, register its short URL and sync.
 - `s/cv-pdf` - rebuild the PDF CV after editing `docs/cv/index.md` (`--check` in CI; needs `requirements-pdf.txt`).
 - `s/linkcheck` - after a build, check internal links and anchors resolve.
@@ -45,6 +46,7 @@ First-time setup: `python3 -m venv .venv && ./.venv/bin/pip install -r requireme
 ```sh
 s/check-docs-nav
 s/sync-talks --check
+s/sync-youtube --check
 s/cv-pdf --check
 s/build --strict
 s/linkcheck

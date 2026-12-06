@@ -8,6 +8,7 @@ location: "Sheffield"
 nav_title: "Digital PEWS everywhere (PCHT 2026)"
 slides: https://ohtf.github.io/pcht2026/
 short_url: pews
+recording: https://www.youtube.com/watch?v=OxCY8Hgc3GQ
 tags:
   - child-health
   - open-source
@@ -28,5 +29,6 @@ On 2 November 2026 NHS England [announced a national paediatric early warning sy
 
 The Digital PEWS chart shown is pre-alpha and not for clinical use. Patient data in the screenshots is synthetic, and procurement durations and invoice figures are illustrative.
 
+- Recording: [How to get Digital PEWS charts everywhere without the pain](https://www.youtube.com/watch?v=OxCY8Hgc3GQ), on Everything Digital Health
 - Slides source: [ohtf/pcht2026](https://github.com/ohtf/pcht2026)
 - Project: [ohtf/digital-pews](https://github.com/ohtf/digital-pews)

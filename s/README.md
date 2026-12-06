@@ -1,6 +1,6 @@
 # `s/`
 
-The `s/` directory holds the scripts for the repeated jobs on this site. Each starts with a comment explaining it. Most are Bash; the three that parse YAML or Markdown (`sync-talks`, `new-talk`, `cv-pdf`) are Python and use the `.venv` that `requirements.txt` sets up.
+The `s/` directory holds the scripts for the repeated jobs on this site. Each starts with a comment explaining it. Most are Bash; the ones that parse YAML, JSON, HTML or Markdown (`sync-talks`, `sync-youtube`, `new-talk`, `cv-pdf`, `linkcheck`) are Python and use the `.venv` that `requirements.txt` sets up.
 
 ## `s/docs`
 
@@ -25,6 +25,14 @@ Regenerate the year pages, the Presentations list and the Presentations nav from
 
 - `s/sync-talks` - rewrite them
 - `s/sync-talks --check` - fail if they are out of date (CI and the pre-commit hook)
+
+## `s/sync-youtube`
+
+Keep the YouTube pages (`docs/youtube/`) in step with the Everything Digital Health channel.
+
+- `s/sync-youtube --fetch` - read the channel with yt-dlp (needs `uv`), update `data/youtube.yml`, download new thumbnails and regenerate the pages; run after publishing episodes or changing playlists
+- `s/sync-youtube` - regenerate the pages from `data/youtube.yml`
+- `s/sync-youtube --check` - fail if the pages are out of date (CI and the pre-commit hook)
 
 ## `s/new-talk`
 

@@ -50,6 +50,9 @@ extra_css:
   - stylesheets/fonts.css
   - stylesheets/extra.css
 
+extra_javascript:
+  - javascripts/youtube.js
+
 extra:
   generator: false
   social:
@@ -235,6 +238,9 @@ nav:
   - Projects: projects/index.md
   - Publications: publications/index.md
   - Media: media/index.md
+  - YouTube:
+      - youtube/index.md
+      - By topic: youtube/topics.md
   - Blog:
       - blog/index.md
   - Tags: tags.md

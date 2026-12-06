@@ -4,6 +4,7 @@ description: "A pictorial tour of why building health apps is so hard."
 when: "2017"
 event: "NHS Digital"
 nav_title: "Why are health apps so hard?"
+pdf: why-are-health-apps-so-hard.pdf
 tags:
   - interoperability
   - nhs-it
@@ -15,4 +16,6 @@ tags:
 
 A pictorial tour of why building health apps is so hard.
 
-- Slides: not online yet
+[Open slides (PDF)](why-are-health-apps-so-hard.pdf){ .md-button .md-button--primary }
+
+[![First slide of the deck: Why are health apps so hard?](why-are-health-apps-so-hard.webp){ .deck-cover }](why-are-health-apps-so-hard.pdf)

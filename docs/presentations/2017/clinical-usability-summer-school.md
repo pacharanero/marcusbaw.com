@@ -5,6 +5,7 @@ when: "2017"
 event: "Summer School 2017"
 with: "Joe McDonald and Andy Kinnear"
 nav_title: "Usability workshop (Summer School)"
+pdf: clinical-usability-summer-school.pdf
 tags:
   - usability
 ---
@@ -15,4 +16,6 @@ tags:
 
 A workshop on the usability of clinical software.
 
-- Slides: not online yet
+[Open slides (PDF)](clinical-usability-summer-school.pdf){ .md-button .md-button--primary }
+
+[![First slide of the deck: Clinical usability workshop](clinical-usability-summer-school.webp){ .deck-cover }](clinical-usability-summer-school.pdf)

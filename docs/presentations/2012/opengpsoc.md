@@ -5,6 +5,7 @@ when: "2012"
 event: "The GPSoC team"
 with: "Ewan Davis and Rob Dyke"
 nav_title: "openGPSoC"
+pdf: opengpsoc.pdf
 tags:
   - open-source
   - general-practice
@@ -16,4 +17,6 @@ tags:
 
 Given to the GPSoC team when they were showing interest in an open source alternative to the GP IT market, then an oligopoly of about four suppliers: openGPSoC, a community interest company proposing an open source, foundation-governed GP system.
 
-- Slides: not online yet
+[Open slides (PDF)](opengpsoc.pdf){ .md-button .md-button--primary }
+
+[![First slide of the deck: openGPSoC: fixing a broken market](opengpsoc.webp){ .deck-cover }](opengpsoc.pdf)

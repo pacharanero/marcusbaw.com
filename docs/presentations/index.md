@@ -27,7 +27,7 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 - [RCPCH Incubator](2025/rcpch-incubator-cht2025.md)
   <span class="talk-meta">June 2025 · NIHR HRC Child Health Tech Conference 2025</span>
 - [Royal Colleges 3.0: best practice as code](2025/digital-paediatrics-conf-rc3.md)
-  <span class="talk-meta">2025 · Digital Paediatrics conference 2025 · slides not online yet</span>
+  <span class="talk-meta">2025 · Digital Paediatrics conference 2025</span>
 
 </div>
 
@@ -116,15 +116,15 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 - [NHS Hack Day briefing and introduction](2017/summer-schools-nhs-hack-day-briefing.md)
   <span class="talk-meta">12 April 2017 · Summer Schools · slides not online yet</span>
 - [Why are health apps so hard?](2017/why-are-health-apps-so-hard.md)
-  <span class="talk-meta">2017 · NHS Digital · slides not online yet</span>
+  <span class="talk-meta">2017 · NHS Digital</span>
 - [Open source is the only way for medicine](2017/ositowfm-nhs-digital-hackweek.md)
   <span class="talk-meta">2017 · NHS Digital hack week · slides not online yet</span>
 - [NHSbuntu: an operating system for the NHS](2017/nhsbuntu-summer-school.md)
   <span class="talk-meta">2017 · Summer School 2017</span>
 - [In-house development: the good, the bad and the ugly](2017/nhs-developer-network-at-summer-school.md)
-  <span class="talk-meta">2017 · NHS Developer Network, Summer School 2017 · slides not online yet</span>
+  <span class="talk-meta">2017 · NHS Developer Network, Summer School 2017</span>
 - [Clinical usability workshop](2017/clinical-usability-summer-school.md)
-  <span class="talk-meta">2017 · Summer School 2017 · slides not online yet</span>
+  <span class="talk-meta">2017 · Summer School 2017</span>
 - [A GP perspective on child health events](2017/prsb-child-health-gp-perspective.md)
   <span class="talk-meta">2017 · Professional Record Standards Body, child health project</span>
 
@@ -152,7 +152,7 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 <div class="talk-list" markdown>
 
 - [Clinical Software Usability Survey project](2015/csus-ehi-live-2015.md)
-  <span class="talk-meta">3 November 2015 · EHI Live 2015 · slides not online yet</span>
+  <span class="talk-meta">3 November 2015 · EHI Live 2015</span>
 - [NHS-HE Forum 2015](2015/nhs-he-2015.md)
   <span class="talk-meta">November 2015 · NHS-HE Forum</span>
 - [A micro-industrial future for Leigh](2015/leigh-hackspace-leigh-rotary.md)
@@ -160,13 +160,13 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 - [NHS.UK alpha](2015/nhs-uk-alpha-jgpitc.md)
   <span class="talk-meta">September 2015 · Joint GP IT Committee · slides not online yet</span>
 - [Clinical calculation API](2015/clinical-calculator-nhs-expo-2015.md)
-  <span class="talk-meta">September 2015 · NHS Innovation Expo 2015 · slides not online yet</span>
+  <span class="talk-meta">September 2015 · NHS Innovation Expo 2015</span>
 - [Small services and progress](2015/handi-service-based-architecture.md)
   <span class="talk-meta">2015 · EHI Live 2015, HANDI stand</span>
 - [Open source is the only way for medicine](2015/opensourceistheonlyway.md)
   <span class="talk-meta">2015</span>
 - [Clinical Software Usability Survey](2015/ccio-summer-school.md)
-  <span class="talk-meta">2015 · CCIO Summer School 2015 · slides not online yet</span>
+  <span class="talk-meta">2015 · CCIO Summer School 2015</span>
 - [#whyopensource (updated)](2015/nhsopensource-opensource-updated.md)
   <span class="talk-meta">2015</span>
 - [#nhswifi2015: survey of WiFi access for NHS staff](2015/nhswifi2015.md)
@@ -194,7 +194,7 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 <div class="talk-list" markdown>
 
 - [openGPSoC: fixing a broken market](2012/opengpsoc.md)
-  <span class="talk-meta">2012 · The GPSoC team · slides not online yet</span>
+  <span class="talk-meta">2012 · The GPSoC team</span>
 
 </div>
 

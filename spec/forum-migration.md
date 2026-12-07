@@ -44,14 +44,14 @@ All move to the Blog with their original date. Posts with more than one of Marcu
 | 81 | 2018-11-14 | The TRUD Must Die | Blog: `/blog/2018/11/14/the-trud-must-die/` | | migrated |
 | 80 | 2018-06-18 | Open Source Is The Only Way For Medicine | Blog: `/blog/2018/06/18/open-source-is-the-only-way-for-medicine/` | 3 | migrated |
 | 82 | 2017-11-14 | There's no such thing as a free Launch (or maybe there is)... Launchers on Linux in 2017 | Blog: `/blog/2017/11/14/there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/` | | migrated |
-| 85 | 2017-08-03 | Using Reveal.js for presentations, with a (mostly) offline git-based workflow, and free GitHub Pages hosting | Blog: `/blog/2017/08/03/using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting/` | 2 | migrated |
+| 85 | 2017-08-03 | Using Reveal.js for presentations, with a (mostly) offline git-based workflow, and free GitHub Pages hosting | Blog (links to 51; Q15): `/blog/2017/08/03/using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting/` | 2 | migrated |
 | 47 | 2017-01-27 | Govroam, the NHS, and WiFi | Blog: `/blog/2017/01/27/govroam-the-nhs-and-wifi/` | | migrated |
 | 83 | 2016-11-04 | Everything Is Awesome! in Health IT | Blog: `/blog/2016/11/04/everything-is-awesome-in-health-it/` | | migrated |
 | 84 | 2016-10-13 | #dissentingdigital | Blog: `/blog/2016/10/13/dissentingdigital/` | 2 | migrated |
 | 49 | 2016-09-29 | NHS Staff WiFi - an overview | Blog: `/blog/2016/09/29/nhs-staff-wifi-an-overview/` | | migrated |
 | 48 | 2016-09-29 | Scraping Google Groups to Discourse | Blog: `/blog/2016/09/29/scraping-google-groups-to-discourse/` | | migrated |
 | 50 | 2016-04-15 | Presentations via Chromecast | Blog: `/blog/2016/04/15/presentations-via-chromecast/` | | migrated |
-| 51 | 2016-03-30 | Using Reveal.js for presentations, with a (mostly) offline git-based workflow, and free hosting | Blog: `/blog/2016/03/30/using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-hosting/` | | migrated |
+| 51 | 2016-03-30 | Using Reveal.js for presentations, with a (mostly) offline git-based workflow, and free hosting | Blog (links to 85; Q15): `/blog/2016/03/30/using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-hosting/` | | migrated |
 | 52 | 2015-07-20 | Discoursehacking - adding Badges to Users, in bulk, in Discourse | Blog: `/blog/2015/07/20/discoursehacking-adding-badges-to-users-in-bulk-in-discourse/` | 2 | migrated |
 | 53 | 2015-03-11 | A Discourse Toolkit for the Rails Console #discoursehacking | Blog: `/blog/2015/03/11/a-discourse-toolkit-for-the-rails-console-discoursehacking/` | | migrated |
 | 54 | 2015-03-10 | How to work around EMIS Web's locked Task modal window | Blog: `/blog/2015/03/10/how-to-work-around-emis-web-s-locked-task-modal-window/` | | migrated |
@@ -117,14 +117,14 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 843 | 2021-07-07 | #OpenDataSavesLives - GP Data Special | Media: appearance | | listed |
 | 831 | 2021-06-20 | #060 Open Source is the Future of Medicine - Dr Marcus Baw (Big Picture Medicine podcast) | Media: appearance | | listed |
 | 858 | 2021-06-15 | GP Data for Planning and Research (GPDPR) and your practice | Media: appearance | | listed |
-| 428 | 2021-06-07 | Interview for HTN on Clinicians Who Code | Media: press; see Q15 with 832 | | listed |
-| 832 | 2021-06-06 | Interview Series: clinicians that code, Dr Marcus Baw and Dr Simon Chapman - htn | Media: press; see Q15 with 428 | | listed |
+| 428 | 2021-06-07 | Interview for HTN on Clinicians Who Code | Merge into 832 (the same HTN interview; Q15) | | listed |
+| 832 | 2021-06-06 | Interview Series: clinicians that code, Dr Marcus Baw and Dr Simon Chapman - htn | Media: press (also covers 428; Q15) | | listed |
 | 196 | 2020-11-10 | Royal Colleges 3.0 | Presentations 2020: merged into `2020/htn-now-digital-child-growth`; slides not yet found | 3 | migrated |
 | 830 | 2020-10-11 | SARDisms 06 - Marcus Baw | Media: appearance | 3 | listed |
 | 857 | 2020-09-19 | FCI Webinar - "How to fix a national clinical safety issue...." - starting the conversation | Presentations 2020 (chaired, with slides) | | migrated |
 | 848 | 2020-09-17 | International Federation for Integrated Care (ICIC) Virtual Conference 2020 | Presentations 2020 | | migrated |
 | 852 | 2020-08-26 | Microsoft mono-culture 'putting NHS at risk of cyber attack' | Media: press | | listed |
-| 829 | 2020-07-08 | The NHS as a Public-Private Wealth Transfer Mechanism | Merge into blog 1077 (Q15) | | listed |
+| 829 | 2020-07-08 | The NHS as a Public-Private Wealth Transfer Mechanism | Merged into 1077: `/blog/2020/07/08/the-nhs-as-an-unassailable-public-private-wealth-transfer-mechanism/` (Q15) | | migrated |
 | 853 | 2019-07-09 | Amazon in NHS deal to give patients medical tips | Media: press | | listed |
 | 856 | 2019-07-03 | GNCR Webinar: Getting the most out of Discourse (short version) | Media: appearance | | listed |
 | 902 | 2019-01-04 | Instructable: Hack a LOMO Drybag With Side-strap Patches | Making | 2 | listed |

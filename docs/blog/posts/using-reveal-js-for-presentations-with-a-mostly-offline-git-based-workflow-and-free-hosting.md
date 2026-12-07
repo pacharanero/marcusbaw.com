@@ -9,6 +9,8 @@ forum_topic: 51
 
 # Using Reveal.js for presentations, with a (mostly) offline git-based workflow, and free hosting
 
+*I revised this post in 2017: see [the updated version](using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting.md).*
+
 ## Reveal.js
 
 For a few years now I’ve been using the JavaScript-based, interoperable presentation platform called [Reveal.js - the HTML presentation framework](http://lab.hakim.se/reveal-js/#/)

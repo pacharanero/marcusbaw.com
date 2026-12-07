@@ -20,3 +20,4 @@ Moving child growth assessment from paper charts to digital, for better child he
 - Slides: not online yet
 - [HTN write-up: Royal Colleges 3.0, delivering best practice as code](https://www.thehtn.co.uk/2020/11/09/video-royal-colleges-3-0-delivering-best-practice-as-code/)
 - Recording: [Watch on Vimeo](https://vimeo.com/477051619)
+- Blog post: [Royal Colleges 3.0: 'Best Practice As Code'](../../blog/posts/royal-colleges-3-0-best-practice-as-code.md)

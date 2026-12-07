@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+  <!--
+    SPDX-FileCopyrightText: 2026 Marcus Baw
+    SPDX-License-Identifier: CC-BY-SA-4.0
+
+    Social preview for the GitHub repository (house style repo-presentation.md),
+    in the site's identity (spec/site.md, Visual identity). Render with
+    design/render-social-preview.py; upload the PNG under the repository's
+    Settings > Social preview.
+  -->
+  <defs>
+    <style>
+      @font-face { font-family: "Oswald"; src: url("../docs/assets/fonts/oswald/oswald-latin.woff2") format("woff2"); font-weight: 200 700; }
+      .name { font-family: "Oswald", sans-serif; font-weight: 500; font-size: 104px; fill: #f3eee2; }
+      .role { font-family: "Noto Sans", "DejaVu Sans", sans-serif; font-weight: 400; font-size: 31px; fill: #e3e5cf; }
+      .url { font-family: "Oswald", sans-serif; font-weight: 400; font-size: 38px; fill: #f3eee2; letter-spacing: 1px; }
+    </style>
+    <clipPath id="photo"><circle cx="930" cy="315" r="190"/></clipPath>
+  </defs>
+  <rect width="1200" height="630" fill="#5c6435"/>
+  <rect x="0" y="600" width="1200" height="30" fill="#a4552a"/>
+  <image href="../docs/assets/marcus-baw.jpg" x="740" y="125" width="380" height="380" preserveAspectRatio="xMidYMid slice" clip-path="url(#photo)"/>
+  <circle cx="930" cy="315" r="190" fill="none" stroke="#f3eee2" stroke-width="6"/>
+  <text class="name" x="80" y="250">Marcus Baw</text>
+  <text class="role" x="84" y="318">Clinical informatician, clinical</text>
+  <text class="role" x="84" y="360">safety officer and software developer</text>
+  <text class="url" x="84" y="470">marcusbaw.com</text>
+</svg>

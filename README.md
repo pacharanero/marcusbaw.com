@@ -34,7 +34,7 @@ The design and the plan are in [spec/](spec/README.md).
 - `overrides/` - theme overrides: the home page template and social preview tags.
 - `mkdocs.yml` - Zensical configuration, navigation, and redirects for short URLs and old Hugo URLs.
 - `s/` - scripts for serving, building, checking and generating the site; see [s/README.md](s/README.md).
-- `design/` - sources for generated designs, such as the PDF CV's print stylesheet.
+- `design/` - sources for generated designs: the PDF CV's print stylesheet and the repository's social preview image.
 - `spec/` - specification, roadmap, open questions and the forum migration inventory.
 
 ## Checks and deployment

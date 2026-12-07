@@ -5,10 +5,11 @@
 # Import a topic from the Baw Medical forum (bawmedical.co.uk) as a page on
 # this site, as spec/site.md describes under "Moving a topic".
 #
-#   s/import-forum-topic <topic-id> blog --tag <tag> [--tag <tag>] [--slug <slug>] [--force]
+#   s/import-forum-topic <topic-id> blog|making --tag <tag> [--tag <tag>] [--slug <slug>] [--force]
 #
 # It reads the topic's public JSON (no credentials), keeps Marcus's posts and
-# skips the forum's automatic notices, and writes docs/blog/posts/<slug>.md:
+# skips the forum's automatic notices, and writes docs/blog/posts/<slug>.md
+# (blog) or docs/making/<slug>.md (making; no excerpt marker):
 #
 #   - front matter: date (the topic's creation date), slug, description (from
 #     the opening paragraph), tags (checked against tags_allowed), forum_topic
@@ -39,6 +40,7 @@ ROOT = pathlib.Path(subprocess.check_output(["git", "rev-parse", "--show-topleve
 FORUM = "https://bawmedical.co.uk"
 OWNER = "marcusbaw"
 UA = {"User-Agent": "marcusbaw.com import-forum-topic"}
+TARGETS = {"blog": "docs/blog/posts", "making": "docs/making"}
 EMOJI = {"left_speech_bubble": "🗨️", "smile": "🙂", "slight_smile": "🙂", "grinning": "😀", "wink": "😉",
          "+1": "👍", "thumbsup": "👍", "tada": "🎉", "rofl": "🤣", "joy": "😂", "thinking": "🤔",
          "heart": "❤️", "rocket": "🚀", "warning": "⚠️", "white_check_mark": "✅", "x": "❌"}
@@ -211,7 +213,7 @@ def with_excerpt_marker(body):
 def main():
     ap = argparse.ArgumentParser(description="Import a Baw Medical forum topic.")
     ap.add_argument("topic", type=int)
-    ap.add_argument("target", choices=["blog"])
+    ap.add_argument("target", choices=sorted(TARGETS))
     ap.add_argument("--tag", action="append", default=[], help="a tag from tags_allowed in mkdocs.yml")
     ap.add_argument("--slug", help="defaults to the forum topic's slug")
     ap.add_argument("--force", action="store_true", help="overwrite an existing page")
@@ -228,7 +230,7 @@ def main():
         sys.exit(f"topic {args.topic} has posts by {others}; spec/site.md says it is closed with a pointer, not imported")
 
     slug = args.slug or topic["slug"]
-    page = ROOT / "docs/blog/posts" / f"{slug}.md"
+    page = ROOT / TARGETS[args.target] / f"{slug}.md"
     if page.exists() and not args.force:
         sys.exit(f"{page.relative_to(ROOT)} exists; use --force to overwrite")
 
@@ -242,13 +244,15 @@ def main():
         d = datetime.datetime.fromisoformat(p["created_at"].replace("Z", "+00:00")).date()
         body += (f"\n\n## Update, {d.day} {d:%B %Y}\n\n"
                  + demote_headings(conv.convert(p["raw"].strip()), 3))
-    body = with_excerpt_marker(body)
+    if args.target == "blog":
+        body = with_excerpt_marker(body)
 
     created = datetime.datetime.fromisoformat(topic["created_at"].replace("Z", "+00:00")).date()
     fm = ["---", f"date: {created.isoformat()}", f"slug: {slug}",
           f"description: {json.dumps(description(body), ensure_ascii=False)}", "tags:"]
     fm += [f"  - {t}" for t in args.tag]
     fm += [f"forum_topic: {args.topic}", "---", ""]
+    page.parent.mkdir(parents=True, exist_ok=True)
     page.write_text("\n".join(fm) + f"\n# {topic['title'].strip()}\n\n{body.strip()}\n")
 
     bare_alt = len(re.findall(r"!\[\]\(", body))

@@ -596,3 +596,18 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
 .md-typeset small {
   opacity: 1;
 }
+
+/* Making: photo cards linking to Instructables guides. */
+.md-typeset .make-grid {
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+}
+
+.md-typeset .make-grid .yt-card img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.md-typeset .make-grid .yt-meta {
+  font-size: 0.7rem;
+  line-height: 1.45;
+}

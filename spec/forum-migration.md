@@ -77,13 +77,13 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 1439 | 2026-02-24 | The case for NHS-owned, open software - Digital Health podcast | Media: appearance | 2 | migrated |
 | 1248 | 2025-11-18 | Archives of Disease in Childhood - RCPCH incubator: a new model for building open, sustainable digital health | Publications | 2 | migrated |
 | 1210 | 2025-08-27 | Reasons Not To Use WhatsApp for Professional Purposes | Blog: `/blog/2025/08/27/reasons-not-to-use-whatsapp-for-professional-purposes/` | | migrated |
-| 1094 | 2025-04-08 | Guitarist on several songs on Harrison Rimmer album "Cheaper Than Therapy" | Music | | listed |
+| 1094 | 2025-04-08 | Guitarist on several songs on Harrison Rimmer album "Cheaper Than Therapy" | Music (`/music/`) | | migrated |
 | 1044 | 2024-12-19 | Let's Do Digital 'In-House Development' Debate 2022 | Presentations 2022 | | migrated |
 | 1043 | 2024-12-18 | Let's Do Digital Christmas Webinar 2024 | Presentations 2024 | | migrated |
 | 953 | 2024-06-15 | 2012 OpenGPSoC Presentation | Presentations 2012 | | migrated |
 | 917 | 2024-02-23 | Forth Valley goes live with RCPCH GrowthAPI, Morse EPR integration | Media: press (`/media/`) | | migrated |
 | 906 | 2024-01-31 | Quoted in article on GP remote working (iQ magazine) | Media: press (`/media/`) | | migrated |
-| 904 | 2024-01-29 | Instructable: Hack a Swiss Army Knife to Have a Carbon Steel Blade | Making | | listed |
+| 904 | 2024-01-29 | Instructable: Hack a Swiss Army Knife to Have a Carbon Steel Blade | Making (`/making/`) | | migrated |
 | 892 | 2024-01-18 | Concerns over new laws that could end use of WhatsApp in the NHS | Media: press (`/media/`) | 2 | migrated |
 | 880 | 2023-12-12 | Debunk of Observer Article on Federated Data Platform | Blog: `/blog/2023/12/12/debunk-of-observer-article-on-federated-data-platform/` | | migrated |
 | 875 | 2023-11-15 | On what planet is this sale of identifiable patient data acceptable? | Blog, if the text of the linked X post is found (Q14); otherwise Drop | | listed |
@@ -100,7 +100,7 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 826 | 2023-09-18 | Digital Health Networks webinar debates Federated Data Platform | Media: appearances (`/media/`) | | migrated |
 | 827 | 2023-07-13 | Digital Health Networks Debate: "The NHS is ready for clinical use of AI - Ep 2" | Media: appearances (`/media/`) | | migrated |
 | 840 | 2023-05-17 | Yorkshire Bylines: "A very dangerous precedent": doctors share concerns over Palantir bid for NHS England data contract | Media: press (`/media/`) | | migrated |
-| 772 | 2023-04-18 | "Wood Wash" - DIY wax and oil based wood preservative which is better than anything you can buy | Making | | listed |
+| 772 | 2023-04-18 | "Wood Wash" - DIY wax and oil based wood preservative which is better than anything you can buy | Making: `/making/wood-wash/` | | migrated |
 | 825 | 2023-03-20 | Speakers raise doubts about FDP Palantir bid in Rewired Big Debate | Media: press (`/media/`) | | migrated |
 | 849 | 2023-03-17 | Why Palantir's latest NHS land-grab is such bad news | Media: press (`/media/`) | | migrated |
 | 837 | 2023-01-01 | OpenUK's 2023 New Year's Honours List - OpenUK | Media: press (`/media/`) and a CV line | | migrated |
@@ -108,7 +108,7 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 836 | 2022-12-02 | Our Right To Know: What's the government doing with NHS health data? | Media: appearances (`/media/`) | | migrated |
 | 839 | 2022-11-25 | NHS breaks up £400mn data contract in response to privacy concerns | Media: press (`/media/`) | 2 | migrated |
 | 844 | 2022-11-23 | The 2022 Digital Academy Summit - Operational Uses of Data for Improvements to Clinical Pathways | Presentations 2022: `2022/digital-academy-summit-panel` (panel, no slides) | | migrated |
-| 850 | 2022-04-21 | Guitarist on 'The South' on Harrison Rimmer's debut album 'Larkholme' | Music | | listed |
+| 850 | 2022-04-21 | Guitarist on 'The South' on Harrison Rimmer's debut album 'Larkholme' | Music (`/music/`) | | migrated |
 | 861 | 2022-03-27 | About the RCPCH Epilepsy12 Audit Engine | Projects (and Presentations 2022) | | migrated |
 | 700 | 2022-03-03 | I'm an Electronic Frontier Foundation Member! | Drop | | listed |
 | 833 | 2022-02-01 | NHS-R Podcast Episode 6 - Marcus Baw | Media: appearances (`/media/`) | | migrated |
@@ -127,8 +127,8 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 829 | 2020-07-08 | The NHS as a Public-Private Wealth Transfer Mechanism | Merged into 1077: `/blog/2020/07/08/the-nhs-as-an-unassailable-public-private-wealth-transfer-mechanism/` (Q15) | | migrated |
 | 853 | 2019-07-09 | Amazon in NHS deal to give patients medical tips | Media: press (`/media/`) | | migrated |
 | 856 | 2019-07-03 | GNCR Webinar: Getting the most out of Discourse (short version) | Media: appearances (`/media/`) | | migrated |
-| 902 | 2019-01-04 | Instructable: Hack a LOMO Drybag With Side-strap Patches | Making | 2 | listed |
-| 846 | 2018-08-23 | Cawoodstock - a free grassroots music festival in Cawood, Yorkshire | Music | | listed |
+| 902 | 2019-01-04 | Instructable: Hack a LOMO Drybag With Side-strap Patches | Making (`/making/`) | 2 | migrated |
+| 846 | 2018-08-23 | Cawoodstock - a free grassroots music festival in Cawood, Yorkshire | Music (`/music/`) | | migrated |
 | 847 | 2018-07-16 | Digital Health Summer Schools - Hack Days 2019 | Projects (Digital Health Summer Schools Hack Days) | | migrated |
 | 854 | 2018-01-18 | NHS: Thanks for the free work, Linux nerds, now face our trademark cops | Media: press (`/media/`) | | migrated |
 | 1150 | 2017-11-14 | 2017 NHoS Presentation RedHat Leeds | Presentations 2017 | | migrated |
@@ -138,8 +138,8 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 855 | 2016-08-16 | Leigh Hackspace fuels a small town's creativity and digital ambitions | Media: press (`/media/`) | | migrated |
 | 841 | 2015-09-23 | NHS Hack Day Manchester 2015 | Projects (NHS Hack Day Manchester) | | migrated |
 | 838 | 2014-10-20 | SCIMP 2014 Update on Informatics in the nMRCGP Curriculum | Presentations 2014 | | migrated |
-| 903 | 2014-06-28 | Instructable: Hack a Weber Rapidfire into an Awesome Woodstove | Making | 2 | listed |
-| 901 | 2014-06-07 | Instructable: Simple Self-filter Mash Tun for All-grain Beer | Making | | listed |
+| 903 | 2014-06-28 | Instructable: Hack a Weber Rapidfire into an Awesome Woodstove | Making (`/making/`) | 2 | migrated |
+| 901 | 2014-06-07 | Instructable: Simple Self-filter Mash Tun for All-grain Beer | Making (`/making/`) | | migrated |
 | 62 | 2013-08-01 | Jan-Aug 2013 - SNOMED-CT Expert Group of the Joint GP IT Committee (JGPITC) | Projects (SNOMED CT in general practice) | | migrated |
 | 63 | 2013-07-01 | July-Aug 2013 CTV3 to SNOMED-CT mapping tables clinical assurance | Projects (SNOMED CT in general practice) | | migrated |
 | 842 | 2013-04-28 | NHS Hack Day presses for free wi-fi \| Digital Health | Media: press (`/media/`) | | migrated |

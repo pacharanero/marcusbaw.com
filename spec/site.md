@@ -39,9 +39,10 @@ Top-level tabs are organised by content type. Years appear in the sidebar inside
 | Projects | `/projects/` | Yes (R21) |
 | Publications | `/publications/` | Yes (R22) |
 | YouTube | `/youtube/`, `/youtube/topics/` | Yes (R39): every Everything Digital Health episode |
-| Making and music | `/making/`, `/music/` | Later: instructables and builds; guitar work and music events. One tab, two sections, last in the nav |
+| Making | `/making/`, `/making/wood-wash/` | Yes (R32): Instructables builds as photo cards, and Wood Wash as its own page |
+| Music | `/music/` | Yes (R32): recordings Marcus plays guitar on, and Cawoodstock |
 
-Nav order: Home, CV, Presentations, Projects, Publications, Media, YouTube, Blog, then Tags. Nine tabs fit on one row at desktop widths; below 76.25em the theme moves them into the drawer menu. Professional sections come first in the nav; Making and music comes last so the site still reads as a professional home on first view. The exact tab names are open in Q16 and Q17.
+Nav order: Home, CV, Presentations, Projects, Publications, Media, YouTube, Blog, Making, Music, then Tags. The eleven tabs fit on one row at desktop widths (checked from 1220 px, where tabs appear); below 76.25em the theme moves them into the drawer menu. Professional sections come first in the nav; Making and Music come last, before the Tags utility page, so the site still reads as a professional home on first view (Q16, Q17).
 
 Tags (`/tags/`) give the cross-cutting topic view, for example open source, clinical safety or growth charts across talks, posts, appearances and projects. They come after the first release (R17).
 
@@ -126,7 +127,7 @@ Every PDF is checked page by page before it is committed: a text scan for NHS nu
 
 ### Tags
 
-Decision (R17, 4 December 2026, proposed for Marcus's review): a fixed vocabulary of 13 tags, enforced by `tags_allowed` in `mkdocs.yml`: `best-practice-as-code`, `child-health`, `clinical-medicine`, `clinical-safety`, `community`, `general-practice`, `growth-charts`, `health-data`, `interoperability`, `nhs-it`, `open-source`, `productivity`, `usability`. Every talk and post has at least one. `/tags/` lists them; the old Hugo tag URLs redirect there.
+Decision (R17, 4 December 2026, proposed for Marcus's review): a fixed vocabulary of 14 tags, enforced by `tags_allowed` in `mkdocs.yml`: `best-practice-as-code`, `child-health`, `clinical-medicine`, `clinical-safety`, `community`, `general-practice`, `growth-charts`, `health-data`, `interoperability`, `making` (added 7 December 2026 for Making pages), `nhs-it`, `open-source`, `productivity`, `usability`. Every talk and post has at least one. `/tags/` lists them; the old Hugo tag URLs redirect there.
 
 ### Short URLs
 

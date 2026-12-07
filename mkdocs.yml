@@ -103,6 +103,7 @@ plugins:
         - growth-charts
         - health-data
         - interoperability
+        - making
         - nhs-it
         - open-source
         - productivity
@@ -293,4 +294,8 @@ nav:
       - "An internet museum of GP computing?": /blog/2012/11/19/an-internet-museum-of-general-practice-computing/
       - "Local Referral Maps – Wigan & Leigh": /blog/2011/08/01/local-referral-maps-wigan-leigh/
       # END blog nav
+  - Making:
+      - making/index.md
+      - Wood Wash: making/wood-wash.md
+  - Music: music/index.md
   - Tags: tags.md

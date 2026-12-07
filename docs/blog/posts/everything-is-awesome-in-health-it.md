@@ -9,7 +9,7 @@ forum_topic: 83
 
 # Everything Is Awesome! in Health IT
 
-> *(Image missing from the forum archive: 'Everything Is Awesome' (from The Lego Movie).)*
+> ![Emmet and Wyldstyle, Lego minifigures from The Lego Movie, dancing on a green baseplate](everything-is-awesome-in-health-it/everything-is-awesome.jpg)
 > <small>[**TL;DR:**](https://en.wikipedia.org/wiki/Wikipedia:Too_long;_didn%27t_read) Everything is not Awesome.</small>
 
 If you were at the recent [EHI Live digital health conference/trade-show](http://ehilive.co.uk/), you’d be forgiven for thinking that we are poised at an **unique point in medical history** — within a few years every single disease and affliction will be eradicated by the simple application of the proprietary technology they’re selling, and we as a human race will ascend to the stars on a pillar of unicorn-flavoured glitter.

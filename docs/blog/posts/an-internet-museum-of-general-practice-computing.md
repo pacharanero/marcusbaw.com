@@ -5,6 +5,7 @@ description: "In recent months I’ve spent a lot of time talking to people who 
 tags:
   - general-practice
 forum_topic: 66
+nav_title: "An internet museum of GP computing?"
 ---
 
 # An Internet Museum of General Practice Computing?

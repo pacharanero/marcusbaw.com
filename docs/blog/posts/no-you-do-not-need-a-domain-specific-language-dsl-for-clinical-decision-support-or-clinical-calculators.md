@@ -5,6 +5,7 @@ description: "Otherwise known as Computable Biomedical Knowledge artefacts, or p
 tags:
   - best-practice-as-code
 forum_topic: 864
+nav_title: "No DSL needed for clinical decision support"
 ---
 
 # No, you do not need a Domain Specific Language (DSL) for Clinical Decision Support or Clinical Calculators.

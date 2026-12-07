@@ -5,6 +5,7 @@ description: "After some experimentation I have a GitHub Action which works for 
 tags:
   - productivity
 forum_topic: 763
+nav_title: "MkDocs on Azure with PR previews"
 ---
 
 # Publishing a Material for MkDocs site to Azure, with automatic branch/PR preview deployments

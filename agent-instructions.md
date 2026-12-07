@@ -31,6 +31,7 @@ This file is the entry point for AI coding agents. Read it before changing anyth
 - `s/check-docs-nav` - fail on pages missing from the nav or nav entries with no page.
 - `s/sync-talks` - regenerate the year pages, the Presentations list and the nav from talk front matter (`--check` in CI).
 - `s/sync-youtube` - `--fetch` updates the YouTube pages from the channel; plain regenerates them from `data/youtube.yml` (`--check` in CI).
+- `s/sync-blog` - regenerate the blog's sidebar list of posts after adding or retitling a post (`--check` in CI).
 - `s/import-forum-topic` - import a forum topic as a blog post; then update its row in `spec/forum-migration.md`.
 - `s/new-talk` - create a talk page, register its short URL and sync.
 - `s/cv-pdf` - rebuild the PDF CV after editing `docs/cv/index.md` (`--check` in CI; needs `requirements-pdf.txt`).
@@ -48,6 +49,7 @@ First-time setup: `python3 -m venv .venv && ./.venv/bin/pip install -r requireme
 s/check-docs-nav
 s/sync-talks --check
 s/sync-youtube --check
+s/sync-blog --check
 s/cv-pdf --check
 s/build --strict
 s/linkcheck

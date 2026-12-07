@@ -6,6 +6,7 @@ tags:
   - growth-charts
   - open-source
 forum_topic: 1075
+nav_title: "Why Python for Digital Growth Charts"
 ---
 
 # Why we chose Python for the RCPCH Digital Growth Charts project

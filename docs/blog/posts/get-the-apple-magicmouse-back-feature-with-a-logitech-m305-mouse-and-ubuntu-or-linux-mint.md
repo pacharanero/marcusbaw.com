@@ -5,6 +5,7 @@ description: "I hated my MacBook when I tried one earlier this year. I gave it 6
 tags:
   - productivity
 forum_topic: 56
+nav_title: "MagicMouse 'back' on a Logitech M305 in Linux"
 ---
 
 # Get the Apple MagicMouse ‘back’ feature with a Logitech M305 mouse and Ubuntu or Linux Mint

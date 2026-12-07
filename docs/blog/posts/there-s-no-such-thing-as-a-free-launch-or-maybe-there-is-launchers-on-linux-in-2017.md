@@ -5,6 +5,7 @@ description: "There was once a time when I just had to try a Mac and see what al
 tags:
   - productivity
 forum_topic: 82
+nav_title: "Launchers on Linux in 2017"
 ---
 
 # There’s no such thing as a free Launch (or maybe there is)… Launchers on Linux in 2017

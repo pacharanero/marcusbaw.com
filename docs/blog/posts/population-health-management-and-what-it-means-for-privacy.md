@@ -5,6 +5,7 @@ description: "Health data is big business. The data within the NHS is highly val
 tags:
   - health-data
 forum_topic: 1074
+nav_title: "Population health management and privacy"
 ---
 
 # "Population Health Management" and what it means for Privacy

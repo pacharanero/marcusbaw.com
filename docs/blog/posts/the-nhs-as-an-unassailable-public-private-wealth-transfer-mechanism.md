@@ -5,6 +5,7 @@ description: "An unusually political blog article from me this time. It’s stil
 tags:
   - nhs-it
 forum_topic: 1077
+nav_title: "The NHS as a wealth transfer mechanism"
 ---
 
 # The NHS as an unassailable Public-Private Wealth Transfer Mechanism

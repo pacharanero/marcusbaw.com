@@ -5,6 +5,7 @@ description: "I’ve been working for Digital Health Networks (e-Health Media) f
 tags:
   - community
 forum_topic: 53
+nav_title: "Discourse toolkit for the Rails console"
 ---
 
 # A Discourse Toolkit for the Rails Console #discoursehacking

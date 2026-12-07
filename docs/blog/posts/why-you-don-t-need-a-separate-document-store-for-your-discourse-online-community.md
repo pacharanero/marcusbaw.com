@@ -5,6 +5,7 @@ description: "Pretty much every time I create a new ‘social collaboration’ D
 tags:
   - community
 forum_topic: 680
+nav_title: "Discourse needs no separate document store"
 ---
 
 # Why you don’t need a separate ‘document store’ for your Discourse online community

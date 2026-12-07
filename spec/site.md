@@ -194,6 +194,7 @@ Burnt orange passes AA for text on paper only narrowly, so in the light scheme i
 ## Blog
 
 - Uses the Zensical `blog` plugin with posts in `docs/blog/posts/` and the default `{date}/{slug}` URLs. The `rss` plugin publishes the feed.
+- Decision (7 December 2026): the sidebar lists every post by title, newest first, because readers look for a post by its title or topic, not its year. `s/sync-blog` generates that part of the nav from the posts (`nav_title` if set, for long titles, else the heading), and CI checks it. The plugin's year archive is off (`archive: false`). Topics are covered by the Tags page and search.
 - Migrate the two real posts from `content/_posts/blog/`: "Palantir FDP Debate @ Rewired" (21 September 2023) and "FDP Palantir Debate Part 2" (20 September 2023). Keep their text as published; Q10 covers typo fixes.
 - Do not migrate `sample-post.md` or `content/posts/test-post/`, which are template leftovers.
 - The forum's blog posts joined these on 7 December 2026 with their original dates (R30). Each carries `forum_topic: <id>` in its front matter, keeps the forum topic's slug, and has a `<!-- more -->` marker after its first paragraph of prose so the blog index shows an excerpt. Images and attachments sit in a folder named after the post's slug, beside it.

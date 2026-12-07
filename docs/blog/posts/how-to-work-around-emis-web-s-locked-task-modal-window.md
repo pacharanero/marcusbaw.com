@@ -6,6 +6,7 @@ tags:
   - general-practice
   - productivity
 forum_topic: 54
+nav_title: "EMIS Web's locked Task window"
 ---
 
 # How to work around EMIS Web’s locked Task modal window

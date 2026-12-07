@@ -1,6 +1,6 @@
 # `s/`
 
-The `s/` directory holds the scripts for the repeated jobs on this site. Each starts with a comment explaining it. Most are Bash; the ones that parse YAML, JSON, HTML or Markdown (`sync-talks`, `sync-youtube`, `new-talk`, `cv-pdf`, `linkcheck`) are Python and use the `.venv` that `requirements.txt` sets up.
+The `s/` directory holds the scripts for the repeated jobs on this site. Each starts with a comment explaining it. Most are Bash; the ones that parse YAML, JSON, HTML or Markdown (`sync-talks`, `sync-youtube`, `sync-blog`, `import-forum-topic`, `new-talk`, `cv-pdf`, `linkcheck`) are Python and use the `.venv` that `requirements.txt` sets up.
 
 ## `s/docs`
 
@@ -33,6 +33,12 @@ Keep the YouTube pages (`docs/youtube/`) in step with the Everything Digital Hea
 - `s/sync-youtube --fetch` - read the channel with yt-dlp (needs `uv`), update `data/youtube.yml`, download new thumbnails and regenerate the pages; run after publishing episodes or changing playlists
 - `s/sync-youtube` - regenerate the pages from `data/youtube.yml`
 - `s/sync-youtube --check` - fail if the pages are out of date (CI and the pre-commit hook)
+
+## `s/sync-blog`
+
+Regenerate the Blog section of the nav, which lists every post by title, newest first. A post's sidebar title is its `nav_title`, else its heading.
+
+- `s/sync-blog --check` - fail if the nav is out of date (CI and the pre-commit hook)
 
 ## `s/import-forum-topic`
 

@@ -6,6 +6,7 @@ tags:
   - health-data
   - nhs-it
 forum_topic: 880
+nav_title: "Debunking the Observer on the FDP"
 ---
 
 # Debunk of Observer Article on Federated Data Platform

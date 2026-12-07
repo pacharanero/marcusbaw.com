@@ -6,6 +6,7 @@ tags:
   - general-practice
   - productivity
 forum_topic: 1073
+nav_title: "Desktop Word for GP locums (2022)"
 ---
 
 # How to get Office 365 (desktop version of Word) as a GP Locum in 2022

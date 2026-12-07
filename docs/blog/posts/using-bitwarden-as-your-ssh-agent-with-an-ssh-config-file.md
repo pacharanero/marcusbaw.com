@@ -5,6 +5,7 @@ description: "If you SSH into servers and authenticate to Git remotes with SSH, 
 tags:
   - productivity
 forum_topic: 1767
+nav_title: "Bitwarden as your SSH agent"
 ---
 
 # Using Bitwarden as your SSH Agent with an SSH config file

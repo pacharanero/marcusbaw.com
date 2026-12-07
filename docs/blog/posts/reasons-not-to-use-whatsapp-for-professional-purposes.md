@@ -5,6 +5,7 @@ description: "In a WhatsApp group, all the discussion is a single long stream. T
 tags:
   - community
 forum_topic: 1210
+nav_title: "Why not to use WhatsApp professionally"
 ---
 
 # Reasons Not To Use WhatsApp for Professional Purposes

@@ -43,6 +43,7 @@ The design and the plan are in [spec/](spec/README.md).
 s/check-docs-nav
 s/sync-talks --check
 s/sync-youtube --check
+s/sync-blog --check
 s/cv-pdf --check
 s/build --strict
 s/linkcheck

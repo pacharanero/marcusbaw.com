@@ -5,6 +5,7 @@ description: "For a few years now I’ve been using the JavaScript-based, intero
 tags:
   - productivity
 forum_topic: 85
+nav_title: "Reveal.js with GitHub Pages (2017)"
 ---
 
 # Using Reveal.js for presentations, with a (mostly) offline git-based workflow, and free GitHub Pages hosting

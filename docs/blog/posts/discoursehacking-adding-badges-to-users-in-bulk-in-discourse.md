@@ -5,6 +5,7 @@ description: "At the time of writing, there’s no Admin UI for granting badges 
 tags:
   - community
 forum_topic: 52
+nav_title: "Adding badges in bulk in Discourse"
 ---
 
 # Discoursehacking – adding Badges to Users, in bulk, in Discourse

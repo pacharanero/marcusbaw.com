@@ -5,6 +5,7 @@ description: "(excerpt from a recent genuine NHS document)"
 tags:
   - nhs-it
 forum_topic: 59
+nav_title: "A paragraph for any NHS policy document"
 ---
 
 # Here’s a handy cut’n’paste-able block to add when that NHS policy document needs to be just one meaningless paragraph longer…

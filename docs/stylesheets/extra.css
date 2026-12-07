@@ -590,3 +590,9 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
   --md-code-hl-generic-color: #5c5447;
   --md-code-hl-variable-color: #8f3f17;
 }
+
+/* The theme fades <small> to 75% opacity, which takes muted text (quotes,
+ * captions in imported posts) below 4.5:1. Small text keeps full colour. */
+.md-typeset small {
+  opacity: 1;
+}

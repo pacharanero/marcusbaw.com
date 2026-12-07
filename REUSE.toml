@@ -19,6 +19,15 @@ precedence = "override"
 SPDX-FileCopyrightText = "Marcus Baw and the co-presenters named on each talk page; third-party images belong to their owners"
 SPDX-License-Identifier = "LicenseRef-Slides"
 
+# Images and attachments in blog posts imported from the Baw Medical forum
+# by s/import-forum-topic. Some are third-party (screenshots, adverts,
+# photographs) and some are slide files, so they take the slides' terms.
+[[annotations]]
+path = ["docs/blog/posts/*/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Marcus Baw; third-party images belong to their owners"
+SPDX-License-Identifier = "LicenseRef-Slides"
+
 # Thumbnails of Everything Digital Health episodes, downloaded by
 # s/sync-youtube --fetch. Same terms as the slides: they can show guests and
 # third-party logos.

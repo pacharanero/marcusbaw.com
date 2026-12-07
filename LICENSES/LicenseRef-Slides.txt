@@ -3,14 +3,15 @@ Slide decks and video thumbnails on marcusbaw.com
 These PDF slide decks and first-slide images record talks given by Marcus Baw,
 sometimes with co-presenters named on the talk page. The same terms apply to
 the thumbnails of episodes of his YouTube channel, Everything Digital Health,
-some of which show his guests.
+some of which show his guests, and to the images and attachments in his blog
+posts.
 
 - Marcus Baw's own words and diagrams in them may be reused under the Creative
   Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0),
   with attribution to Marcus Baw.
 - Logos, screenshots, photographs and other material owned by third parties
   remain the property of their owners. They are reproduced to illustrate and
-  comment on the talk or episode, and no licence to reuse them is granted.
+  comment on the talk, episode or post, and no licence to reuse them is granted.
 - Co-presenters' and guests' contributions remain theirs.
 
 To ask about other uses, contact marcus@marcusbaw.com.

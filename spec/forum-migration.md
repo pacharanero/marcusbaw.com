@@ -25,46 +25,46 @@ All move to the Blog with their original date. Posts with more than one of Marcu
 
 | Topic | Date | Title | Target | Own posts | State |
 | --- | --- | --- | --- | --- | --- |
-| 1767 | 2026-10-13 | Using Bitwarden as your SSH Agent with an SSH config file | Blog | 2 | listed |
-| 1640 | 2026-07-07 | SAFETY.md - Open Source Clinical Safety | Blog | | listed |
-| 1261 | 2025-11-30 | Discourse as a Personal Journal | Blog | | listed |
-| 1260 | 2025-11-29 | Discourse as a Personal Notebook | Blog | | listed |
-| 1085 | 2025-03-18 | Being Outspoken Works! | Blog | | listed |
-| 763 | 2023-03-09 | Publishing a Material for MkDocs site to Azure, with automatic branch/PR preview deployments | Blog | 2 | listed |
-| 1073 | 2022-07-17 | How to get Office 365 (desktop version of Word) as a GP Locum in 2022 | Blog | | listed |
-| 1074 | 2022-06-29 | "Population Health Management" and what it means for Privacy | Blog | | listed |
-| 680 | 2021-11-13 | Why you don't need a separate 'document store' for your Discourse online community | Blog | | listed |
-| 864 | 2021-05-18 | No, you do not need a Domain Specific Language (DSL) for Clinical Decision Support or Clinical Calculators. | Blog | | listed |
-| 297 | 2021-03-07 | What I Use (2021) | Blog | | listed |
-| 1075 | 2021-01-31 | Why we chose Python for the RCPCH Digital Growth Charts project | Blog | | listed |
-| 203 | 2020-12-07 | Royal Colleges 3.0: 'Best Practice As Code' | Blog; see Q15 with 196 | 4 | listed |
-| 1077 | 2020-07-08 | The NHS as an unassailable Public-Private Wealth Transfer Mechanism | Blog; absorbs 829 (Q15) | | listed |
-| 163 | 2020-06-09 | Set up Bluetooth toggling via keyboard shortcut | Blog | | listed |
-| 116 | 2020-02-06 | Clinical Software Usability Questions | Blog | 2 | listed |
-| 81 | 2018-11-14 | The TRUD Must Die | Blog | | listed |
-| 80 | 2018-06-18 | Open Source Is The Only Way For Medicine | Blog | 3 | listed |
-| 82 | 2017-11-14 | There's no such thing as a free Launch (or maybe there is)... Launchers on Linux in 2017 | Blog | | listed |
-| 85 | 2017-08-03 | Using Reveal.js for presentations, with a (mostly) offline git-based workflow, and free GitHub Pages hosting | Blog; see Q15 with 51 | 2 | listed |
-| 47 | 2017-01-27 | Govroam, the NHS, and WiFi | Blog | | listed |
-| 83 | 2016-11-04 | Everything Is Awesome! in Health IT | Blog | | listed |
-| 84 | 2016-10-13 | #dissentingdigital | Blog | 2 | listed |
-| 49 | 2016-09-29 | NHS Staff WiFi - an overview | Blog | | listed |
-| 48 | 2016-09-29 | Scraping Google Groups to Discourse | Blog | | listed |
-| 50 | 2016-04-15 | Presentations via Chromecast | Blog | | listed |
-| 51 | 2016-03-30 | Using Reveal.js for presentations, with a (mostly) offline git-based workflow, and free hosting | Blog; see Q15 with 85 | | listed |
-| 52 | 2015-07-20 | Discoursehacking - adding Badges to Users, in bulk, in Discourse | Blog | 2 | listed |
-| 53 | 2015-03-11 | A Discourse Toolkit for the Rails Console #discoursehacking | Blog | | listed |
-| 54 | 2015-03-10 | How to work around EMIS Web's locked Task modal window | Blog | | listed |
-| 55 | 2014-09-29 | September 2014 - 2nd National NHS WiFi Survey | Blog | 2 | listed |
-| 56 | 2014-09-08 | Get the Apple MagicMouse 'back' feature with a Logitech M305 mouse and Ubuntu or Linux Mint | Blog | 2 | listed |
-| 57 | 2014-05-09 | Child health centiles... doing them in code part 1 | Blog | | listed |
-| 58 | 2014-03-06 | When is Open Source not Open Source? | Blog | | listed |
-| 59 | 2013-12-08 | Here's a handy cut'n'paste-able block to add when that NHS policy document needs to be just one meaningless paragraph longer... | Blog | | listed |
-| 60 | 2013-12-02 | StrangeWiki - a clinical wiki | Blog | | listed |
-| 61 | 2013-09-29 | May 2013 - National NHS WiFi survey | Blog | | listed |
-| 64 | 2013-05-28 | Please Sir, can we have a Library? | Blog | | listed |
-| 66 | 2012-11-19 | An Internet Museum of General Practice Computing? | Blog | | listed |
-| 67 | 2011-08-01 | Local Referral Maps - Wigan & Leigh | Blog | | listed |
+| 1767 | 2026-10-13 | Using Bitwarden as your SSH Agent with an SSH config file | Blog: `/blog/2026/10/13/using-bitwarden-as-your-ssh-agent-with-an-ssh-config-file/` | 2 | migrated |
+| 1640 | 2026-07-07 | SAFETY.md - Open Source Clinical Safety | Blog: `/blog/2026/07/07/safety-md-open-source-clinical-safety/` | | migrated |
+| 1261 | 2025-11-30 | Discourse as a Personal Journal | Blog: `/blog/2025/11/30/discourse-as-a-personal-journal/` | | migrated |
+| 1260 | 2025-11-29 | Discourse as a Personal Notebook | Blog: `/blog/2025/11/29/discourse-as-a-personal-notebook/` | | migrated |
+| 1085 | 2025-03-18 | Being Outspoken Works! | Blog: `/blog/2025/03/18/being-outspoken-works/` | | migrated |
+| 763 | 2023-03-09 | Publishing a Material for MkDocs site to Azure, with automatic branch/PR preview deployments | Blog: `/blog/2023/03/09/publishing-a-material-for-mkdocs-site-to-azure-with-automatic-branch-pr-preview-deployments/` | 2 | migrated |
+| 1073 | 2022-07-17 | How to get Office 365 (desktop version of Word) as a GP Locum in 2022 | Blog: `/blog/2022/07/17/how-to-get-office-365-desktop-version-of-word-as-a-gp-locum-in-2022/` | | migrated |
+| 1074 | 2022-06-29 | "Population Health Management" and what it means for Privacy | Blog: `/blog/2022/06/29/population-health-management-and-what-it-means-for-privacy/` | | migrated |
+| 680 | 2021-11-13 | Why you don't need a separate 'document store' for your Discourse online community | Blog: `/blog/2021/11/13/why-you-don-t-need-a-separate-document-store-for-your-discourse-online-community/` | | migrated |
+| 864 | 2021-05-18 | No, you do not need a Domain Specific Language (DSL) for Clinical Decision Support or Clinical Calculators. | Blog: `/blog/2021/05/18/no-you-do-not-need-a-domain-specific-language-dsl-for-clinical-decision-support-or-clinical-calculators/` | | migrated |
+| 297 | 2021-03-07 | What I Use (2021) | Blog: `/blog/2021/03/07/what-i-use-2021/` | | migrated |
+| 1075 | 2021-01-31 | Why we chose Python for the RCPCH Digital Growth Charts project | Blog: `/blog/2021/01/31/why-we-chose-python-for-the-rcpch-digital-growth-charts-project/` | | migrated |
+| 203 | 2020-12-07 | Royal Colleges 3.0: 'Best Practice As Code' | Blog: `/blog/2020/12/07/royal-colleges-3-0-best-practice-as-code/` | 4 | migrated |
+| 1077 | 2020-07-08 | The NHS as an unassailable Public-Private Wealth Transfer Mechanism | Blog: `/blog/2020/07/08/the-nhs-as-an-unassailable-public-private-wealth-transfer-mechanism/` | | migrated |
+| 163 | 2020-06-09 | Set up Bluetooth toggling via keyboard shortcut | Blog: `/blog/2020/06/09/set-up-bluetooth-toggling-via-keyboard-shortcut/` | | migrated |
+| 116 | 2020-02-06 | Clinical Software Usability Questions | Blog: `/blog/2020/02/06/clinical-software-usability-questions/` | 2 | migrated |
+| 81 | 2018-11-14 | The TRUD Must Die | Blog: `/blog/2018/11/14/the-trud-must-die/` | | migrated |
+| 80 | 2018-06-18 | Open Source Is The Only Way For Medicine | Blog: `/blog/2018/06/18/open-source-is-the-only-way-for-medicine/` | 3 | migrated |
+| 82 | 2017-11-14 | There's no such thing as a free Launch (or maybe there is)... Launchers on Linux in 2017 | Blog: `/blog/2017/11/14/there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/` | | migrated |
+| 85 | 2017-08-03 | Using Reveal.js for presentations, with a (mostly) offline git-based workflow, and free GitHub Pages hosting | Blog: `/blog/2017/08/03/using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting/` | 2 | migrated |
+| 47 | 2017-01-27 | Govroam, the NHS, and WiFi | Blog: `/blog/2017/01/27/govroam-the-nhs-and-wifi/` | | migrated |
+| 83 | 2016-11-04 | Everything Is Awesome! in Health IT | Blog: `/blog/2016/11/04/everything-is-awesome-in-health-it/` | | migrated |
+| 84 | 2016-10-13 | #dissentingdigital | Blog: `/blog/2016/10/13/dissentingdigital/` | 2 | migrated |
+| 49 | 2016-09-29 | NHS Staff WiFi - an overview | Blog: `/blog/2016/09/29/nhs-staff-wifi-an-overview/` | | migrated |
+| 48 | 2016-09-29 | Scraping Google Groups to Discourse | Blog: `/blog/2016/09/29/scraping-google-groups-to-discourse/` | | migrated |
+| 50 | 2016-04-15 | Presentations via Chromecast | Blog: `/blog/2016/04/15/presentations-via-chromecast/` | | migrated |
+| 51 | 2016-03-30 | Using Reveal.js for presentations, with a (mostly) offline git-based workflow, and free hosting | Blog: `/blog/2016/03/30/using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-hosting/` | | migrated |
+| 52 | 2015-07-20 | Discoursehacking - adding Badges to Users, in bulk, in Discourse | Blog: `/blog/2015/07/20/discoursehacking-adding-badges-to-users-in-bulk-in-discourse/` | 2 | migrated |
+| 53 | 2015-03-11 | A Discourse Toolkit for the Rails Console #discoursehacking | Blog: `/blog/2015/03/11/a-discourse-toolkit-for-the-rails-console-discoursehacking/` | | migrated |
+| 54 | 2015-03-10 | How to work around EMIS Web's locked Task modal window | Blog: `/blog/2015/03/10/how-to-work-around-emis-web-s-locked-task-modal-window/` | | migrated |
+| 55 | 2014-09-29 | September 2014 - 2nd National NHS WiFi Survey | Blog: `/blog/2014/09/29/september-2014-2nd-national-nhs-wifi-survey/` | 2 | migrated |
+| 56 | 2014-09-08 | Get the Apple MagicMouse 'back' feature with a Logitech M305 mouse and Ubuntu or Linux Mint | Blog: `/blog/2014/09/08/get-the-apple-magicmouse-back-feature-with-a-logitech-m305-mouse-and-ubuntu-or-linux-mint/` | 2 | migrated |
+| 57 | 2014-05-09 | Child health centiles... doing them in code part 1 | Blog: `/blog/2014/05/09/child-health-centiles-doing-them-in-code-part-1/` | | migrated |
+| 58 | 2014-03-06 | When is Open Source not Open Source? | Blog: `/blog/2014/03/06/when-is-open-source-not-open-source/` | | migrated |
+| 59 | 2013-12-08 | Here's a handy cut'n'paste-able block to add when that NHS policy document needs to be just one meaningless paragraph longer... | Blog: `/blog/2013/12/08/here-s-a-handy-cut-n-paste-able-block-to-add-when-that-nhs-policy-document-needs-to-be-just-one-meaningless-paragraph-longer/` | | migrated |
+| 60 | 2013-12-02 | StrangeWiki - a clinical wiki | Blog: `/blog/2013/12/02/strangewiki-a-clinical-wiki/` | | migrated |
+| 61 | 2013-09-29 | May 2013 - National NHS WiFi survey | Blog: `/blog/2013/09/29/may-2013-national-nhs-wifi-survey/` | | migrated |
+| 64 | 2013-05-28 | Please Sir, can we have a Library? | Blog: `/blog/2013/05/28/please-sir-can-we-have-a-library/` | | migrated |
+| 66 | 2012-11-19 | An Internet Museum of General Practice Computing? | Blog: `/blog/2012/11/19/an-internet-museum-of-general-practice-computing/` | | migrated |
+| 67 | 2011-08-01 | Local Referral Maps - Wigan & Leigh | Blog: `/blog/2011/08/01/local-referral-maps-wigan-leigh/` | | migrated |
 
 ## marcus-baw (73)
 
@@ -76,7 +76,7 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 1688 | 2026-08-13 | Bristol NHS FT launches website built on new open source platform | Media: press | | listed |
 | 1439 | 2026-02-24 | The case for NHS-owned, open software - Digital Health podcast | Media: appearance | 2 | migrated |
 | 1248 | 2025-11-18 | Archives of Disease in Childhood - RCPCH incubator: a new model for building open, sustainable digital health | Publications | 2 | migrated |
-| 1210 | 2025-08-27 | Reasons Not To Use WhatsApp for Professional Purposes | Blog | | listed |
+| 1210 | 2025-08-27 | Reasons Not To Use WhatsApp for Professional Purposes | Blog: `/blog/2025/08/27/reasons-not-to-use-whatsapp-for-professional-purposes/` | | migrated |
 | 1094 | 2025-04-08 | Guitarist on several songs on Harrison Rimmer album "Cheaper Than Therapy" | Music | | listed |
 | 1044 | 2024-12-19 | Let's Do Digital 'In-House Development' Debate 2022 | Presentations 2022 | | migrated |
 | 1043 | 2024-12-18 | Let's Do Digital Christmas Webinar 2024 | Presentations 2024 | | migrated |
@@ -85,7 +85,7 @@ A mixed archive. Proposed targets are from titles only; `Check` rows and every p
 | 906 | 2024-01-31 | Quoted in article on GP remote working (iQ magazine) | Media: press | | listed |
 | 904 | 2024-01-29 | Instructable: Hack a Swiss Army Knife to Have a Carbon Steel Blade | Making | | listed |
 | 892 | 2024-01-18 | Concerns over new laws that could end use of WhatsApp in the NHS | Media: press | 2 | listed |
-| 880 | 2023-12-12 | Debunk of Observer Article on Federated Data Platform | Blog | | listed |
+| 880 | 2023-12-12 | Debunk of Observer Article on Federated Data Platform | Blog: `/blog/2023/12/12/debunk-of-observer-article-on-federated-data-platform/` | | migrated |
 | 875 | 2023-11-15 | On what planet is this sale of identifiable patient data acceptable? | Blog, if the text of the linked X post is found (Q14); otherwise Drop | | listed |
 | 871 | 2023-11-08 | RCPCH Digital Growth Charts presentation at BCS PHCSG Conference 2023 | Presentations 2023; absorbs 820 | | migrated |
 | 872 | 2023-11-08 | "Digital Child Growth Assessment - from print to digital for better child health" - HTN NOW November 2020 | Presentations 2020 | | migrated |

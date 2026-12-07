@@ -196,7 +196,7 @@ Burnt orange passes AA for text on paper only narrowly, so in the light scheme i
 - Uses the Zensical `blog` plugin with posts in `docs/blog/posts/` and the default `{date}/{slug}` URLs. The `rss` plugin publishes the feed.
 - Migrate the two real posts from `content/_posts/blog/`: "Palantir FDP Debate @ Rewired" (21 September 2023) and "FDP Palantir Debate Part 2" (20 September 2023). Keep their text as published; Q10 covers typo fixes.
 - Do not migrate `sample-post.md` or `content/posts/test-post/`, which are template leftovers.
-- The 40 posts in the forum's `blog` category join these with their original dates (R30).
+- The forum's blog posts joined these on 7 December 2026 with their original dates (R30). Each carries `forum_topic: <id>` in its front matter, keeps the forum topic's slug, and has a `<!-- more -->` marker after its first paragraph of prose so the blog index shows an excerpt. Images and attachments sit in a folder named after the post's slug, beside it.
 
 ## Migration from bawmedical.co.uk
 
@@ -204,7 +204,7 @@ Decision (4 December 2026): the `cv`, `blog` and `marcus-baw` categories move he
 
 ### Moving a topic
 
-- `s/import-forum-topic <id> <target>` (R28), a Python script with an SPDX header (house style puts repeated-process scripts in `s/`, never `tools/`), fetches `https://bawmedical.co.uk/raw/<id>` and writes a page with front matter: `title`, `date` (the topic's creation date), `forum_topic: <id>` and the section's usual fields. It folds Marcus's own follow-up posts into the page as dated "Update" sections, downloads uploads into the page's folder (resolving Discourse `upload://` short URLs), and turns onebox lines into plain links. It is written in Python, because Python is already in the toolchain for Zensical and this is a one-purpose import script rather than a CLI product. It reads only public URLs and needs no credentials.
+- `s/import-forum-topic <id> <target>` (R28), a Python script with an SPDX header (house style puts repeated-process scripts in `s/`, never `tools/`), fetches `https://bawmedical.co.uk/raw/<id>` and writes a page with front matter: `title`, `date` (the topic's creation date), `forum_topic: <id>` and the section's usual fields. It folds Marcus's own follow-up posts into the page as dated "Update" sections, downloads uploads into the page's folder (through the forum's public `/uploads/short-url/` addresses), and turns onebox lines and other bare URLs into links. It refuses a topic with posts by anyone other than Marcus, notes uploads already missing from the forum in the text, and reports images that need alt text and links that still point at the forum. It is written in Python, because Python is already in the toolchain for Zensical and this is a one-purpose import script rather than a CLI product. It reads only public URLs and needs no credentials.
 - Imported text is kept as published, apart from Discourse-specific markup that does not render outside Discourse. Content edits are separate commits.
 - Each imported page shows its original date. It does not say "originally posted on bawmedical.co.uk": the forum copy is about to stop existing, and the date is what matters.
 - A topic moves in the same commit as its redirect entry, so its old forum URL can be pointed at a page that exists.

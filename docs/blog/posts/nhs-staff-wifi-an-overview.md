@@ -39,7 +39,7 @@ The [TL;DR](https://en.wikipedia.org/wiki/Wikipedia:Too_long;_didn%27t_read) is:
 
 ## 2014
 
-* Detailed information on the [2014 NHS WiFi Survey](http://www.bawmedical.co.uk/t/september-2014-2nd-national-nhs-wifi-survey/32)
+* Detailed information on the [2014 NHS WiFi Survey](september-2014-2nd-national-nhs-wifi-survey.md)
 * My presentation about the survey in the Skunkworks at EHI Live 2014 <https://www.youtube.com/watch?v=BcGu7kMHz-I>
 * [Slides from this presentation](https://pacharanero.github.io/ehilive_nhswifi2014/#/)
 

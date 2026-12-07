@@ -11,7 +11,7 @@ forum_topic: 1261
 
 ![](discourse-as-a-personal-journal/yabtTrX4wCWca67hpWnyUyy6v7T.png)
 
-I have a personal Discourse instance which I use for multiple purposes, I recently talked about some tips and tricks for using [Discourse as a Personal Notebook](https://bawmedical.co.uk/t/discourse-as-a-personal-notebook/1260). This blog is another instalment in my series of articles describing some more niche uses for Discourse forums.
+I have a personal Discourse instance which I use for multiple purposes, I recently talked about some tips and tricks for using [Discourse as a Personal Notebook](discourse-as-a-personal-notebook.md). This blog is another instalment in my series of articles describing some more niche uses for Discourse forums.
 
 <!-- more -->
 

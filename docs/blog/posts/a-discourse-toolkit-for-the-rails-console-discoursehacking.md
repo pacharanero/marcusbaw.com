@@ -90,7 +90,7 @@ UPDATE: Do this in the Discourse UI – it’s easier. I didn’t realise there 
 
 image goes here
 
-<del>If you want to reassign posts from User A to User B this is not currently possible via the Discourse Admin UI (or if it is, I haven’t found it yet! ![:-)](http://www.bawmedical.co.uk/wp-includes/images/smilies/simple-smile.png) ). So we do it in Rails – follow the instructions in #1 to start the rails console if you haven’t already – then:</del>
+<del>If you want to reassign posts from User A to User B this is not currently possible via the Discourse Admin UI (or if it is, I haven’t found it yet! 🙂 ). So we do it in Rails – follow the instructions in #1 to start the rails console if you haven’t already – then:</del>
 
 <del># find out a User's ID number from their name pry(main)>  User.where(username: "pacharanero").first.id => 23</del>
 

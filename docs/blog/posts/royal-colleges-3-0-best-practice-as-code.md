@@ -120,5 +120,5 @@ This blog is also on the RCPCH website
 
 Here's a PDF and ODP version of the 2022 'Rewired' Royal Colleges 3.0 presentation
 
-[Royal Colleges 3.0.odp](royal-colleges-3-0-best-practice-as-code/5aWvaOFLvQ7kY445vjiq4j8HMdq.odp) (2.1 MB)
-[Royal Colleges 3.0.pdf](royal-colleges-3-0-best-practice-as-code/uvwVYcLufDnZgkgcQY86d9J2Qxu.pdf) (1.1 MB)
+- PDF: on the [Royal Colleges 3.0 talk page](../../presentations/2022/rewired-rc3-rcpchdgc.md)
+- [Royal Colleges 3.0.odp](royal-colleges-3-0-best-practice-as-code/5aWvaOFLvQ7kY445vjiq4j8HMdq.odp) (2.1 MB)

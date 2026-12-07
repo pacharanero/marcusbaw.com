@@ -99,7 +99,7 @@ Out in the ‘normal’ world of tech, if you have an API and you want people to
 
 So that’s why the TRUD must die.
 
-If you enjoyed this diatribe, you may enjoy other diatribes I have written on in my [Discourse-platformed blog](https://bawmedical.co.uk/c/blog) and [previously on Medium](https://medium.com/@marcus_baw) (I've transferred most of the Medium content here).
+If you enjoyed this diatribe, you may enjoy other diatribes I have written on in my [blog](../index.md) and [previously on Medium](https://medium.com/@marcus_baw) (I've transferred most of the Medium content here).
 
 Thanks for reading.
 

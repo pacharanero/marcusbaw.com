@@ -64,7 +64,7 @@ paste()
 
 * Crucially, I've discovered a way to use Reveal.js as a Git submodule so it's easy to upgrade the Reveal version when needed, without over-writing any of your presentation files. It also means that the only files you commit to version control are the ones you created, not the whole Reveal.js repo. [This blog](https://medium.com/@martinomensio/how-to-host-reveal-js-slides-on-github-pages-and-have-a-tidy-repository-1a363944c38d) tells you how.
 
-  I love that you can have slides in a completely open source, simple form, you can use any HTML, CSS, or [JS tricks you want to in your slides](https://pacharanero.github.io/opensourceistheonlyway/#/17), and you can [push to GitHub Pages and get the slides hosted free](https://bawmedical.co.uk/t/using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting/85), easy to share via URL, and eve each slide being addressable by specific link.
+  I love that you can have slides in a completely open source, simple form, you can use any HTML, CSS, or [JS tricks you want to in your slides](https://pacharanero.github.io/opensourceistheonlyway/#/17), and you can [push to GitHub Pages and get the slides hosted free](using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting.md), easy to share via URL, and eve each slide being addressable by specific link.
 
 <!-- more -->
 

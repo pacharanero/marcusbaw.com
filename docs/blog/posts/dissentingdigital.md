@@ -9,7 +9,7 @@ forum_topic: 84
 
 # #dissentingdigital
 
-![](dissentingdigital/EUdS1haicqRSf7js0LqTyD6GPk.png)
+![Wigan Council website showing an error 404: the page cannot be found](dissentingdigital/EUdS1haicqRSf7js0LqTyD6GPk.png)
 
 ## Wigan Council ran an event today, for their self-appointed **#digileaders** to tell a whole load of other **#digital** people what **#digital** means, and how to win awards for being **#digital**.
 

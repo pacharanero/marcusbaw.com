@@ -10,7 +10,7 @@ forum_topic: 1085
 
 # Being Outspoken Works!
 
-![](being-outspoken-works/8MTHw2RlqB2Z3hPr1jUjUJilBSA.jpeg)
+![A bearded prophet in ragged red robes, preaching with one hand raised](being-outspoken-works/8MTHw2RlqB2Z3hPr1jUjUJilBSA.jpeg)
 
 Hi. My name is Marcus Baw and I'm a GP and software developer mainly working in the UK health technology and NHS clinical informatics area. I'm known for a few things, one of them is being a bit outspoken in meetings and blogs. As I stepped down from the Chair of RCGP's Health Informatics Group last week, the team I've been working with described me as "Always Willing To Offer An Opinion" (which I'm getting made into a T-shirt, by the way!), and which I'm taking as a compliment!
 

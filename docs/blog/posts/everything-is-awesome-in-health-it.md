@@ -33,7 +33,7 @@ As an aside, every one of those stands costs tens of thousands of pounds, by the
 -----
 ## Smart Cards
 
-> ![](everything-is-awesome-in-health-it/phFTiTPZB8ywvDTEBK9KV1Ohxa.jpeg)
+> ![An NHS Care Records Service smartcard in an Omnikey card reader](everything-is-awesome-in-health-it/phFTiTPZB8ywvDTEBK9KV1Ohxa.jpeg)
 
 ### The ‘Everything Is Awesome’ version
 All NHS staff have an NHS Smart Card and the problem of staff identity and roles is solved.
@@ -50,7 +50,7 @@ As a locum doctor, although I have my **own** NHS Smart Card, I am often asked t
 -----
 ## A Paperless NHS
 
->![](everything-is-awesome-in-health-it/wbBARaVqXn1IwZNZ7mHQ9MprfL0.png)
+>![A row of tiny, unreadable thumbnails of scanned documents in a GP clinical system](everything-is-awesome-in-health-it/wbBARaVqXn1IwZNZ7mHQ9MprfL0.png)
 > <small>Some **reality** - crappy thumbnails of scanned documents in a GP clinical system</small>
 
 ### The ‘Everything Is Awesome’ version

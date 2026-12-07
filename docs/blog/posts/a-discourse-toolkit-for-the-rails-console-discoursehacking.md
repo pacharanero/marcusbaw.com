@@ -29,7 +29,7 @@ Here is the menu where an individual user can set their Notification status. Unf
 
 Update February 2016: There is now a comprehensive Admin UI covering all these ‘global defaults for users’. I’d advise to do it in the Admin UI.
 
-![](a-discourse-toolkit-for-the-rails-console-discoursehacking/x49pgSHqAQyJVH6wDcvnFXDeJYn.png)
+![Discourse category notification menu with the options Watching, Tracking, Regular and Muted](a-discourse-toolkit-for-the-rails-console-discoursehacking/x49pgSHqAQyJVH6wDcvnFXDeJYn.png)
 
 You can get to the Rails console in Discourse by using the following commands:
 

@@ -10,7 +10,7 @@ forum_topic: 1073
 
 # How to get Office 365 (desktop version of Word) as a GP Locum in 2022
 
-![](how-to-get-office-365-desktop-version-of-word-as-a-gp-locum-in-2022/ow8o4Siit2OT9IEwncZGK0RItFB.png)
+![Microsoft message: Ask your admin or helpdesk for Office. Your admin needs to assign a licence to your nhs.net account](how-to-get-office-365-desktop-version-of-word-as-a-gp-locum-in-2022/ow8o4Siit2OT9IEwncZGK0RItFB.png)
 
 Recently I had to get an Office 365 license enabled on my NHSmail/NHS.net account so that I could use it for GP locum work. EMIS is heavily dependent on a *desktop* version of Word to be present on the computer you are using. Without this you cannot fill in even a simple Xray form or complete any other referral. It massively limits your ability to practice effectively.
 
@@ -35,7 +35,7 @@ Because we move about, we GP Locums needed our 'own' Office 365 licenses, which 
 * Once there, click on Subscriptions in the left sidebar.
 
 * The subscription you are looking for is 'Microsoft 365 Apps for enterprise'. This is different to 'Office 365 E3' which does **not** include the *desktop* version of Word.
-![image.png](https://cdn.hashnode.com/res/hashnode/image/upload/v1658161502236/_s_6CwUTD.png align="left")
+![Microsoft account Subscriptions page listing the Microsoft 365 Apps for enterprise licence, which includes the latest desktop version of Office](how-to-get-office-365-desktop-version-of-word-as-a-gp-locum-in-2022/hashnode-_s_6CwUTD.png)
 
 ## Email to locumadmin@nhs.net
 
@@ -53,17 +53,17 @@ Ideally, the next email you get after that should be to tell you the license sub
 
 ### First ticket
 In my case, the first ticket that was created resulted in a request for further information - my GMC number. I replied with my GMC number but the ticket was still simply closed by Accenture without any action having been taken.
-![image.png](https://cdn.hashnode.com/res/hashnode/image/upload/v1658161244634/si0FnlrAz.png align="left")
+![Support ticket asking for a GMC number, warning that the ticket will be closed if it is not provided in time](how-to-get-office-365-desktop-version-of-word-as-a-gp-locum-in-2022/hashnode-si0FnlrAz.png)
 **If this happens, send another similar email to the same email address locumadmin@nhs.net. **
 
 ### Second ticket
 The second ticket I created resulted in a reply which simply said 'Sorry but there are no licenses left'. This of course was unsatisfactory since EMIS *requires* a desktop version of Word and not an online one. You literally can't work with EMIS without desktop Word.
-![image.png](https://cdn.hashnode.com/res/hashnode/image/upload/v1658161052959/QuyhSqKHB.png align="left")
+![Support ticket resolution: due to funding constraints no new licences can be provided, so continue to use Microsoft online](how-to-get-office-365-desktop-version-of-word-as-a-gp-locum-in-2022/hashnode-QuyhSqKHB.png)
 I replied to this ticket requesting immediate escalation to senior NHSmail / X33 Admin leadership and asking for a rapid and permanent resolution, since this was preventing me working effectively.
 
 ### Third ticket
 **I had a license added to my NHSmail account.** The whole process took around 10 days, which isn't all that bad. I just worry that some users who hadn't been aware of the requirement to provide the licenses would have given up at ticket 1 or 2.
-![image.png](https://cdn.hashnode.com/res/hashnode/image/upload/v1658160629414/MK0gaKOcH.png align="left")
+![Support ticket resolution: a free licence has become available because other users have left the organisation](how-to-get-office-365-desktop-version-of-word-as-a-gp-locum-in-2022/hashnode-MK0gaKOcH.png)
 This was the 'Resolution Information' section in the email which solved my query. I passed this information on to the NHS Digital team managing the contract because it's not good enough that a locum/sessional GP would have to rely on 'others leaving the organisation' in order to be able get an Office desktop license to do their work.
 
 At the time I was enabled, I was told there were around 18 further licenses available, which does not feel like a lot of headroom for a national container which potentially contains all the locums in England. I have been reassured that the NHS England team who fund this container are working on obtaining additional licenses.

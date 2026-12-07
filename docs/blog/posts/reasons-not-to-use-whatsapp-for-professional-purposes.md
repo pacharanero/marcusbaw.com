@@ -82,7 +82,7 @@ I'd be the first to admit that it's not quite as feature-rich, fast, or easy to 
 
   Here is a graphic showing a comparison of what data is linked to you, across several popular messaging platforms:
 
-  ![](reasons-not-to-use-whatsapp-for-professional-purposes/efxmOY87sbEX6ozHy5wpgHg4Sj3.jpeg)
+  ![App Store 'Data linked to you' labels side by side: Signal's is almost empty, iMessage's short, and WhatsApp's and Facebook Messenger's long](reasons-not-to-use-whatsapp-for-professional-purposes/efxmOY87sbEX6ozHy5wpgHg4Sj3.jpeg)
 
 
 * **Give Discourse a *serious* try**: Discourse seems initially like it's complex and different to platforms you've used before, but with a bit of familiarisation you can do *everything* you need here. If you can post on Facebook or operate Microsoft Word then you can *easily* manage Discourse. Explore the interface, your preferences, and make some posts... you'll start to see how it works.

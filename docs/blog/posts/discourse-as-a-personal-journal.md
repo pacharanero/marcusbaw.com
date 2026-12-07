@@ -9,7 +9,7 @@ forum_topic: 1261
 
 # Discourse as a Personal Journal
 
-![](discourse-as-a-personal-journal/yabtTrX4wCWca67hpWnyUyy6v7T.png)
+![Discourse header showing a private journal category and a topic called Marcus Journal](discourse-as-a-personal-journal/yabtTrX4wCWca67hpWnyUyy6v7T.png)
 
 I have a personal Discourse instance which I use for multiple purposes, I recently talked about some tips and tricks for using [Discourse as a Personal Notebook](discourse-as-a-personal-notebook.md). This blog is another instalment in my series of articles describing some more niche uses for Discourse forums.
 

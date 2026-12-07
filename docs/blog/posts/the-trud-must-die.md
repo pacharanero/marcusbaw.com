@@ -10,7 +10,7 @@ forum_topic: 81
 
 # The TRUD Must Die
 
-![](the-trud-must-die/im3Xu1Bh1SVuORlSES86WH5nXSP.jpeg)
+![An endless warehouse of identical stacked crates](the-trud-must-die/im3Xu1Bh1SVuORlSES86WH5nXSP.jpeg)
 
 I’m sorry to be the bearer of bad news, but the way that NHS Digital communicates standards and interacts with its developer community doesn’t belong in the 21st Century. It has to change.
 
@@ -30,7 +30,7 @@ They are *hidden* — and when you find them, they’re impenetrable — and it�
 
 Say you’re a greying yet dashing clinician/developer intent on building a **new, transformative, disruptive open source GP clinical system** (no, I’m not building one. Or am I? No definitely not.). The specifications for implementing something you’ll definitely need to support, a transfer mechanism called [GP2GP](https://digital.nhs.uk/services/gp2gp), are buried in something called [TRUD](https://isd.digital.nhs.uk/trud3/) (Terminology Reference Update Distribution).
 
-![](the-trud-must-die/hxnWLQDPyBNE7ud0LkGJdvNJTMI.png)
+![Title page of the NPfIT Message Implementation Manual, with the National Programme for IT and HL7 logos](the-trud-must-die/hxnWLQDPyBNE7ud0LkGJdvNJTMI.png)
 **All sorts of modernity on display in the latest MIM version**
 
 It’s not a Terminology, but it’s in there anyway, at the bottom of the well. It’s in a thing called the [Messaging Implementation Manual](https://isd.digital.nhs.uk/trud3/user/guest/group/41/pack/1/subpack/28/releases). So you download the latest version (if you can call anything with an NPfIT logo on it ‘latest’). But what you need is not the latest version — no, that would be logical, but no — it’s in MIM Release 3.1.10 (Released 30 March **2005** ). More recent MIM documents *don’t* have GP2GP in there. [Wat?](https://www.destroyallsoftware.com/talks/wat)
@@ -73,12 +73,12 @@ This is tantamount to a **complete digital transformation** of the NHS’ develo
 
 ## Some examples of how to do it well
 
-![](the-trud-must-die/8JtmULW1CT4UCbQiabPqadFhhsU.png)
+![Home page of the NHS Health Developer Network](the-trud-must-die/8JtmULW1CT4UCbQiabPqadFhhsU.png)
 [developer.nhs.uk](http://developer.nhs.uk)
 
 [developer.nhs.uk](http://developer.nhs.uk) is an excellent example of the way forward. Taking this as a beacon, more technical resources need to be applied to translate, revise, and update old documentation like the MIM into clear, intuitive, developer-friendly pages like the above.
 
-![](the-trud-must-die/h4S64JGlxDxG9HaU1KQ3QzrvT7R.png)
+![Home page of the NHS digital service manual: Design and build digital services for the NHS](the-trud-must-die/h4S64JGlxDxG9HaU1KQ3QzrvT7R.png)
 [NHS.UK Service Manual](https://beta.nhs.uk/service-manual/)
 
 The new [NHS.UK design principles](https://beta.nhs.uk/service-manual/design-principles/) and [Service Manual](https://beta.nhs.uk/service-manual/), and the [NHS.UK Frontend](https://github.com/nhsuk/nhsuk-frontend) are also welcome and impressive pioneers of great documentation and a developer experience that parallels other government design agencies and follows tech-industry expectations.

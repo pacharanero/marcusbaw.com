@@ -9,7 +9,7 @@ forum_topic: 85
 
 # Using Reveal.js for presentations, with a (mostly) offline git-based workflow, and free GitHub Pages hosting
 
-![](using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting/znineEUmqXkeYbMSc1Hsu6rwOgg.jpeg) 
+![Reveal.js title slide: HTML presentations made easy](using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting/znineEUmqXkeYbMSc1Hsu6rwOgg.jpeg) 
 
 ## Reveal.js
 
@@ -26,7 +26,7 @@ Open standards and open source is important to me. I also run Linux so I don’t
 I guess I *could* use [Libreoffice Impress](https://www.libreoffice.org/discover/impress/) or something like it, but I’ve found that the editing tools are not that great, and especially maddening when trying to work out what is going on with a template affecting all your slides.
 
 >In Reveal.js you can style everything easily* and consistently* using CSS/SASS
-![](using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting/fLRcYMxEzICp0GrSEmdB7Z1bjbI.jpeg)
+![Morpheus from The Matrix, captioned: What if I told you CSS could do that](using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting/fLRcYMxEzICp0GrSEmdB7Z1bjbI.jpeg)
 
 LibreOffice is also just a PowerPoint clone, meaning it apes a lot of PowerPoint behaviours that I don’t like and don’t need — including the automatic hierarchy of bullet points that has been [criticised for implying semantics that aren’t there](http://www.edwardtufte.com/tufte/powerpoint).
 

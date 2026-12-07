@@ -9,7 +9,7 @@ forum_topic: 80
 
 # Open Source Is The Only Way For Medicine
 
-![](open-source-is-the-only-way-for-medicine/dv5aziplk75qv8anrNI3B8C0ZCE.jpeg)
+![Engraving of four pairs of obstetric forceps](open-source-is-the-only-way-for-medicine/dv5aziplk75qv8anrNI3B8C0ZCE.jpeg)
 **The Chamberlen forceps** (image credit: [public domain via Wikipedia](https://en.m.wikipedia.org/wiki/Forceps_in_childbirth#))
 
 I believe that closed-source, proprietary clinical software is fundamentally unethical, going beyond even the pharmaceutical industry in how closed source clinical software subverts the duty to share medical knowledge, and protects intellectual property to the detriment of patients.

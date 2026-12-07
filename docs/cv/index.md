@@ -103,6 +103,7 @@ This background includes practical prescribing experience with **SystmOne and EM
 - **FFCI, 2018:** Fellowship awarded by peer-reviewed admission. The Faculty of Clinical Informatics has since ceased to exist.
 - **Clinical Safety Officer training:** NHS Digital.
 - **Clinical modelling training:** Standards-neutral modelling and openEHR.
+- **OpenUK New Year's Honours, 2023:** named among the UK's 100 social influencers of open source.
 
 Baw MJ, Dimitri P, Chapman S, et al. **[RCPCH incubator: a new model for building open, sustainable digital health](https://doi.org/10.1136/archdischild-2025-329017)**. *Archives of Disease in Childhood*, published online 28 October 2025.
 

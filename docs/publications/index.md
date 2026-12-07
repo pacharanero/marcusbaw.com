@@ -20,6 +20,11 @@ Wilson L, Baw M. **[Knowing how, knowing who: the role of a UK online health inf
 Royal College of General Practitioners. **Patient Online: The Road Map**. RCGP, 2013.
 <span class="talk-meta">The RCGP's approach to giving all patients online access to their records by 2015 while respecting information governance and the concerns of patients and doctors. I was a significant author, credited in the introduction, and wrote much of the "Defining the offering" section, as a member of the RCGP Health Informatics Group.</span>
 
+## Articles
+
+Baw M. **[Let's stop pointless reorganisations in NHS IT](https://www.digitalhealth.net/2022/12/lets-stop-pointless-reorganisations-on-nhs-it/)**. *Digital Health News*, December 2022.
+<span class="talk-meta">An opinion piece arguing that NHS technology does not need another cycle of reorganisation, strategy and report, but a way to bring in new ideas.</span>
+
 ## Letters
 
 Baw MJ. **[Hail, universal referral form](https://doi.org/10.1136/bmj.d285)**. *BMJ* 2011;342:d285. doi:10.1136/bmj.d285

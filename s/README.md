@@ -1,6 +1,6 @@
 # `s/`
 
-The `s/` directory holds the scripts for the repeated jobs on this site. Each starts with a comment explaining it. Most are Bash; the ones that parse YAML, JSON, HTML or Markdown (`sync-talks`, `sync-youtube`, `sync-blog`, `import-forum-topic`, `new-talk`, `cv-pdf`, `linkcheck`) are Python and use the `.venv` that `requirements.txt` sets up.
+The `s/` directory holds the scripts for the repeated jobs on this site. Each starts with a comment explaining it. Most are Bash; the ones that parse YAML, JSON, HTML or Markdown (`sync-talks`, `sync-youtube`, `sync-blog`, `import-forum-topic`, `retire-forum-topic`, `new-talk`, `cv-pdf`, `linkcheck`) are Python and use the `.venv` that `requirements.txt` sets up.
 
 ## `s/docs`
 
@@ -46,6 +46,14 @@ Import a Baw Medical forum topic as a page (spec/site.md, Moving a topic). Only 
 
 - `s/import-forum-topic 1767 blog --tag productivity` - writes `docs/blog/posts/<slug>.md` and its images
 - `--force` overwrites an existing page; `--slug` overrides the forum's slug
+
+## `s/retire-forum-topic`
+
+Retire forum topics that now live here (spec/site.md, Retiring the forum copy). A dry run by default: it checks each topic still exists, has no posts by anyone else, and that its Redirect page in `spec/forum-migration.md` is live, then lists the permalinks it would create.
+
+- `s/retire-forum-topic --section cv` - dry run for a section of the migration table
+- `s/retire-forum-topic 69 --state listed` - dry run for a dropped topic
+- `--apply` - create the permalinks, delete the topic (or close it with a pointer if others posted), and mark the row `retired`; needs `DISCOURSE_API_KEY` and `DISCOURSE_API_USERNAME` in the environment
 
 ## `s/new-talk`
 

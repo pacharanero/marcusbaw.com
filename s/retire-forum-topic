@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Marcus Baw
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Retire Baw Medical forum topics that have moved to marcusbaw.com, as
+# spec/site.md describes under "Retiring the forum copy" (R33).
+#
+#   s/retire-forum-topic 1767 1640          dry run for these topics
+#   s/retire-forum-topic --section cv       dry run for a section of
+#                                           spec/forum-migration.md
+#   s/retire-forum-topic --state listed --section cv
+#                                           include topics not yet migrated
+#                                           (for the Drop rows)
+#   s/retire-forum-topic ... --apply        do it
+#
+# A dry run needs no credentials and changes nothing. For each topic it reads
+# the row in spec/forum-migration.md, checks the topic still exists on the
+# forum, re-checks for posts by anyone other than Marcus, checks the
+# Redirect page is live on marcusbaw.com (and its #anchor exists), and lists
+# the permalinks it would create.
+#
+# --apply needs DISCOURSE_API_KEY (an admin key) and DISCOURSE_API_USERNAME
+# in the environment; they are never written anywhere. For each topic that
+# passed its checks it creates the permalinks first, then deletes the topic,
+# or, if anyone else has posted in it, closes it and puts a one-line pointer
+# at the top instead. It then marks the row `retired`. Python rather than
+# Bash because it talks JSON to two APIs and edits a Markdown table;
+# standard library only.
+
+import argparse
+import json
+import os
+import pathlib
+import re
+import subprocess
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+
+ROOT = pathlib.Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip())
+TABLE = ROOT / "spec/forum-migration.md"
+FORUM = "https://bawmedical.co.uk"
+SITE = "https://marcusbaw.com"
+OWNER = "marcusbaw"
+UA = "marcusbaw.com retire-forum-topic"
+CELL = re.compile(r"(?<!\\)\|")
+
+
+def request(url, method="GET", data=None, key=None):
+    headers = {"User-Agent": UA}
+    body = None
+    if key:
+        headers.update({"Api-Key": key[0], "Api-Username": key[1]})
+    if data is not None:
+        body = json.dumps(data).encode()
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=body, method=method, headers=headers)
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        text = resp.read().decode("utf-8", "replace")
+        return resp.status, (json.loads(text) if text.strip().startswith(("{", "[")) else text)
+
+
+def rows():
+    out, section = [], None
+    for n, line in enumerate(TABLE.read_text().split("\n")):
+        m = re.match(r"^## (\S+)", line)
+        if m:
+            section = m.group(1)
+        cells = CELL.split(line)
+        if line.startswith("| ") and len(cells) == 9 and cells[1].strip().isdigit():
+            out.append({"line": n, "id": int(cells[1].strip()), "title": cells[3].strip(),
+                        "target": cells[4].strip(), "redirect": cells[5].strip().strip("`"),
+                        "state": cells[7].strip(), "section": section})
+    return out
+
+
+def mark_retired(line_no):
+    lines = TABLE.read_text().split("\n")
+    cells = CELL.split(lines[line_no])
+    cells[7] = " retired "
+    lines[line_no] = "|".join(cells)
+    TABLE.write_text("\n".join(lines))
+
+
+def check(row):
+    """Return (ok, notes, topic) for one row."""
+    notes = []
+    if not row["redirect"]:
+        return False, ["no Redirect in the table"], None
+    target = SITE + row["redirect"]
+    page, _, anchor = target.partition("#")
+    try:
+        status, html = request(page)
+    except urllib.error.HTTPError as e:
+        return False, [f"{page} returns {e.code}"], None
+    if anchor and f'id="{anchor}"' not in html:
+        return False, [f"{page} has no #{anchor}"], None
+    try:
+        _, topic = request(f"{FORUM}/t/{row['id']}.json")
+    except urllib.error.HTTPError as e:
+        return False, [f"forum topic returns {e.code} (already deleted?)"], None
+    others = sorted({p["username"] for p in topic["post_stream"]["posts"]
+                     if p["post_type"] == 1 and p["username"] not in (OWNER, "system")})
+    if others:
+        notes.append(f"posts by {', '.join(others)}: will be closed with a pointer, not deleted")
+    return True, notes, topic
+
+
+def permalinks(topic):
+    return [f"t/{topic['slug']}/{topic['id']}", f"t/{topic['id']}"]
+
+
+def apply(row, topic, key):
+    target = SITE + row["redirect"]
+    for url in permalinks(topic):
+        try:
+            request(f"{FORUM}/admin/permalinks.json", "POST",
+                    {"permalink": {"url": url, "permalink_type": "external_url",
+                                   "permalink_type_value": target}}, key)
+        except urllib.error.HTTPError as e:
+            detail = e.read().decode("utf-8", "replace")[:200]
+            if "taken" not in detail:
+                raise SystemExit(f"permalink {url} failed: {e.code} {detail}")
+    others = {p["username"] for p in topic["post_stream"]["posts"]
+              if p["post_type"] == 1 and p["username"] not in (OWNER, "system")}
+    if others:
+        first = topic["post_stream"]["posts"][0]
+        _, post = request(f"{FORUM}/posts/{first['id']}.json", key=key)
+        note = f"**This has moved to [marcusbaw.com]({target}).**\n\n"
+        if not post["raw"].startswith(note):
+            request(f"{FORUM}/posts/{first['id']}.json", "PUT", {"post": {"raw": note + post["raw"]}}, key)
+        request(f"{FORUM}/t/{topic['id']}/status.json", "PUT", {"status": "closed", "enabled": "true"}, key)
+        return "closed with a pointer"
+    request(f"{FORUM}/t/{topic['id']}.json", "DELETE", key=key)
+    return "deleted"
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Retire migrated forum topics (dry run unless --apply).")
+    ap.add_argument("topics", nargs="*", type=int)
+    ap.add_argument("--section", help="a ## section of forum-migration.md, eg cv, blog, marcus-baw")
+    ap.add_argument("--state", default="migrated", help="rows in this state (default migrated)")
+    ap.add_argument("--apply", action="store_true")
+    args = ap.parse_args()
+
+    chosen = [r for r in rows() if r["state"] == args.state
+              and (not args.topics or r["id"] in args.topics)
+              and (not args.section or r["section"] == args.section)]
+    if not args.topics and not args.section:
+        sys.exit("name topics or a --section")
+    if not chosen:
+        sys.exit("no matching rows")
+
+    key = None
+    if args.apply:
+        key = (os.environ.get("DISCOURSE_API_KEY"), os.environ.get("DISCOURSE_API_USERNAME"))
+        if not all(key):
+            sys.exit("--apply needs DISCOURSE_API_KEY and DISCOURSE_API_USERNAME in the environment")
+
+    failed = 0
+    for row in chosen:
+        ok, notes, topic = check(row)
+        print(f"{row['id']:>5}  {row['title'][:60]}")
+        print(f"       -> {SITE}{row['redirect']}")
+        for n in notes:
+            print(f"       ! {n}")
+        if not ok:
+            failed += 1
+            continue
+        for url in permalinks(topic):
+            print(f"       permalink /{url}")
+        if args.apply:
+            result = apply(row, topic, key)
+            mark_retired(row["line"])
+            print(f"       {result}; marked retired")
+    print(f"\n{len(chosen) - failed} ready, {failed} blocked" + ("" if args.apply else " (dry run; nothing changed)"))
+    sys.exit(1 if failed else 0)
+
+
+if __name__ == "__main__":
+    main()

@@ -33,6 +33,7 @@ This file is the entry point for AI coding agents. Read it before changing anyth
 - `s/sync-youtube` - `--fetch` updates the YouTube pages from the channel; plain regenerates them from `data/youtube.yml` (`--check` in CI).
 - `s/sync-blog` - regenerate the blog's sidebar list of posts after adding or retitling a post (`--check` in CI).
 - `s/import-forum-topic` - import a forum topic as a blog post; then update its row in `spec/forum-migration.md`.
+- `s/retire-forum-topic` - dry-run (default) or `--apply` the retirement of migrated forum topics. Never run `--apply` without Marcus's approval of that batch; it changes another site.
 - `s/new-talk` - create a talk page, register its short URL and sync.
 - `s/cv-pdf` - rebuild the PDF CV after editing `docs/cv/index.md` (`--check` in CI; needs `requirements-pdf.txt`).
 - `s/linkcheck` - after a build, check internal links and anchors resolve.

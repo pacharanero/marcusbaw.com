@@ -34,6 +34,13 @@ Keep the YouTube pages (`docs/youtube/`) in step with the Everything Digital Hea
 - `s/sync-youtube` - regenerate the pages from `data/youtube.yml`
 - `s/sync-youtube --check` - fail if the pages are out of date (CI and the pre-commit hook)
 
+## `s/import-forum-topic`
+
+Import a Baw Medical forum topic as a page (spec/site.md, Moving a topic). Only the `blog` target exists so far.
+
+- `s/import-forum-topic 1767 blog --tag productivity` - writes `docs/blog/posts/<slug>.md` and its images
+- `--force` overwrites an existing page; `--slug` overrides the forum's slug
+
 ## `s/new-talk`
 
 Create a talk page, register its short URL, and run `s/sync-talks`.

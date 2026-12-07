@@ -1,0 +1,252 @@
+#!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Marcus Baw
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Import a topic from the Baw Medical forum (bawmedical.co.uk) as a page on
+# this site, as spec/site.md describes under "Moving a topic".
+#
+#   s/import-forum-topic <topic-id> blog --tag <tag> [--tag <tag>] [--slug <slug>] [--force]
+#
+# It reads the topic's public JSON (no credentials), keeps Marcus's posts and
+# skips the forum's automatic notices, and writes docs/blog/posts/<slug>.md:
+#
+#   - front matter: date (the topic's creation date), slug, description (from
+#     the opening paragraph), tags (checked against tags_allowed), forum_topic
+#   - follow-up posts become dated "Update" sections
+#   - uploads and attachments are downloaded into docs/blog/posts/<slug>/
+#   - Discourse-only markup is converted: image sizes in alt text, the
+#     table-of-contents div, [grid], [date], [wrap=placeholder], a few emoji;
+#     bare URLs become links; headings are demoted (never promoted) so the
+#     page keeps a single title and each update's headings sit below it
+#
+# The text is otherwise kept as published. It reports what needs a human:
+# images without descriptive alt text and links back to the forum. Python
+# rather than Bash because it parses JSON and rewrites Markdown; standard
+# library only.
+
+import argparse
+import datetime
+import json
+import pathlib
+import re
+import subprocess
+import sys
+import urllib.error
+import urllib.request
+
+ROOT = pathlib.Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip())
+FORUM = "https://bawmedical.co.uk"
+OWNER = "marcusbaw"
+UA = {"User-Agent": "marcusbaw.com import-forum-topic"}
+EMOJI = {"left_speech_bubble": "🗨️", "smile": "🙂", "slight_smile": "🙂", "grinning": "😀", "wink": "😉",
+         "+1": "👍", "thumbsup": "👍", "tada": "🎉", "rofl": "🤣", "joy": "😂", "thinking": "🤔",
+         "heart": "❤️", "rocket": "🚀", "warning": "⚠️", "white_check_mark": "✅", "x": "❌"}
+FENCE = re.compile(r"^(\s*)(```|~~~)")
+BARE_URL = re.compile(r"(?<![(<\[\"'=])\bhttps?://[^\s<>()\]\[\"']+[^\s<>()\]\[\"'.,;:!?]")
+
+
+def get(url):
+    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60).read()
+
+
+def allowed_tags():
+    m = re.search(r"tags_allowed:\n((?:        - .*\n)+)", (ROOT / "mkdocs.yml").read_text())
+    return {t.strip()[2:] for t in m.group(1).splitlines()} if m else set()
+
+
+def segments(text):
+    """Split into (is_code, chunk) pieces so code blocks are left alone."""
+    out, buf, in_code, fence = [], [], False, ""
+    for line in text.split("\n"):
+        m = FENCE.match(line)
+        if m and (not in_code or m.group(2) == fence):
+            if not in_code:
+                out.append((False, "\n".join(buf)))
+                buf, in_code, fence = [line], True, m.group(2)
+            else:
+                buf.append(line)
+                out.append((True, "\n".join(buf)))
+                buf, in_code = [], False
+            continue
+        buf.append(line)
+    out.append((in_code, "\n".join(buf)))
+    return out
+
+
+def outside_inline_code(chunk, fn):
+    parts = re.split(r"(`+[^`]*`+)", chunk)
+    return "".join(p if p.startswith("`") else fn(p) for p in parts)
+
+
+class Converter:
+    def __init__(self, asset_dir, asset_prefix):
+        self.asset_dir = asset_dir
+        self.asset_prefix = asset_prefix
+        self.downloads = []
+        self.missing = []
+        self.placeholders = {}
+
+    def fetch_upload(self, short):
+        name = short
+        dest = self.asset_dir / name
+        if not dest.exists():
+            try:
+                data = get(f"{FORUM}/uploads/short-url/{short}")
+            except urllib.error.HTTPError as e:
+                self.missing.append(f"{short} ({e.code})")
+                return None
+            self.asset_dir.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(data)
+        self.downloads.append(name)
+        return f"{self.asset_prefix}/{name}"
+
+    def prose(self, text):
+        text = re.sub(r"<div data-theme-toc=\"true\">\s*</div>\s*", "", text)
+        text = re.sub(r"^\[/?grid\]\s*$\n?", "", text, flags=re.M)
+
+        def date(m):
+            d = datetime.date.fromisoformat(m.group(1))
+            return f"{d.day} {d:%B %Y}"
+        text = re.sub(r"\[date=(\d{4}-\d{2}-\d{2})[^\]]*\]", date, text)
+
+        def placeholder(m):
+            self.placeholders[m.group(1)] = m.group(2)
+            return f"Placeholder used below: `{m.group(1)}` (default `{m.group(2)}`)."
+        text = re.sub(r"\[wrap=placeholder key=\"([^\"]+)\" default=\"([^\"]*)\"\]\[/wrap\]", placeholder, text)
+
+        def image(m):
+            alt = m.group(1).split("|")[0].strip()
+            if alt.lower() in ("image", "img", "screenshot") or re.fullmatch(r"[\w-]+\.\w{3,4}", alt):
+                alt = ""
+            path = self.fetch_upload(m.group(2))
+            if path is None:
+                return f"*(Image missing from the forum archive{': ' + alt if alt else ''}.)*"
+            return f"![{alt}]({path})"
+        text = re.sub(r"!\[([^\]]*)\]\s*\(upload://([^)\s]+)\)", image, text)
+
+        def attachment(m):
+            path = self.fetch_upload(m.group(2))
+            return f"[{m.group(1)}]({path})" if path else f"{m.group(1)} (missing from the forum archive)"
+        text = re.sub(r"\[([^\]|]+)\|attachment\]\(upload://([^)\s]+)\)", attachment, text)
+        text = re.sub(r"\(upload://([^)\s]+)\)", lambda m: f"({self.fetch_upload(m.group(1)) or '#'})", text)
+
+        def inline(chunk):
+            chunk = re.sub(r"(?<![\w/]):([a-z_+0-9]+):(?![\w/])",
+                           lambda m: EMOJI.get(m.group(1), m.group(0)), chunk)
+            return BARE_URL.sub(lambda m: f"<{m.group(0)}>", chunk)
+        return outside_inline_code(text, inline)
+
+    def convert(self, raw):
+        out = []
+        for is_code, chunk in segments(raw):
+            if is_code:
+                for key, default in self.placeholders.items():
+                    chunk = chunk.replace(f"={key}=", default)
+                out.append(chunk)
+            else:
+                out.append(self.prose(chunk))
+        return "\n".join(out)
+
+
+def demote_headings(text, top):
+    """Shift headings down so the highest is at level `top`; never promote."""
+    levels = [len(m.group(1)) for c, seg in segments(text) if not c
+              for m in re.finditer(r"^(#{1,6}) ", seg, re.M)]
+    shift = max(0, top - min(levels)) if levels else 0
+    if not shift:
+        return text
+    return "\n".join(seg if c else re.sub(r"^(#{1,6}) ", lambda m: "#" * min(6, len(m.group(1)) + shift) + " ", seg, flags=re.M)
+                     for c, seg in segments(text))
+
+
+def description(body):
+    for para in re.split(r"\n\s*\n", body):
+        p = para.strip()
+        if not p or p.startswith(("#", "!", "<", "```", ">", "|", "* ", "- ")):
+            continue
+        p = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", p)
+        p = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", p)
+        p = re.sub(r"<(https?://[^>]+)>", r"\1", p)
+        p = re.sub(r"[*_`]", "", re.sub(r"\s+", " ", p)).strip()
+        if len(p) < 40:
+            continue
+        if len(p) > 160:
+            p = p[:157].rsplit(" ", 1)[0].rstrip(",;:") + "..."
+        return p
+    return ""
+
+
+def with_excerpt_marker(body):
+    """Put <!-- more --> after the first paragraph of prose, so the blog index
+    shows an opening paragraph rather than an image, heading or code."""
+    chunks, pos = [], 0
+    for is_code, seg in segments(body):
+        chunks.append((is_code, seg))
+    text = "\n".join(seg for _, seg in chunks)
+    offset = 0
+    for is_code, seg in chunks:
+        if not is_code:
+            for m in re.finditer(r"(?:^|\n\n)([^\n].*?)(?=\n\s*\n|\Z)", seg, re.S):
+                para = m.group(1).strip()
+                if para and re.match(r"[\w\"'(*_]", para) and not para.startswith(("* ", "- ")):
+                    at = offset + m.end()
+                    return text[:at] + "\n\n<!-- more -->" + text[at:]
+        offset += len(seg) + 1
+    return body
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Import a Baw Medical forum topic.")
+    ap.add_argument("topic", type=int)
+    ap.add_argument("target", choices=["blog"])
+    ap.add_argument("--tag", action="append", default=[], help="a tag from tags_allowed in mkdocs.yml")
+    ap.add_argument("--slug", help="defaults to the forum topic's slug")
+    ap.add_argument("--force", action="store_true", help="overwrite an existing page")
+    args = ap.parse_args()
+
+    unknown = [t for t in args.tag if t not in allowed_tags()]
+    if not args.tag or unknown:
+        sys.exit(f"give at least one --tag from tags_allowed; unknown: {unknown}")
+
+    topic = json.loads(get(f"{FORUM}/t/{args.topic}.json?include_raw=true"))
+    posts = [p for p in topic["post_stream"]["posts"] if p["post_type"] == 1 and not p.get("action_code")]
+    others = sorted({p["username"] for p in posts if p["username"] != OWNER})
+    if others:
+        sys.exit(f"topic {args.topic} has posts by {others}; spec/site.md says it is closed with a pointer, not imported")
+
+    slug = args.slug or topic["slug"]
+    page = ROOT / "docs/blog/posts" / f"{slug}.md"
+    if page.exists() and not args.force:
+        sys.exit(f"{page.relative_to(ROOT)} exists; use --force to overwrite")
+
+    conv = Converter(page.parent / slug, slug)
+    first = conv.convert(posts[0]["raw"].strip())
+    # Drop an opening heading that only repeats the title.
+    first = re.sub(r"\A((?:!\[[^\]]*\]\([^)]*\)\s*)?)#{1,6} +" + re.escape(topic["title"].strip()) + r" *\n+",
+                   r"\1", first, flags=re.I)
+    body = demote_headings(first, 2)
+    for p in posts[1:]:
+        d = datetime.datetime.fromisoformat(p["created_at"].replace("Z", "+00:00")).date()
+        body += (f"\n\n## Update, {d.day} {d:%B %Y}\n\n"
+                 + demote_headings(conv.convert(p["raw"].strip()), 3))
+    body = with_excerpt_marker(body)
+
+    created = datetime.datetime.fromisoformat(topic["created_at"].replace("Z", "+00:00")).date()
+    fm = ["---", f"date: {created.isoformat()}", f"slug: {slug}",
+          f"description: {json.dumps(description(body), ensure_ascii=False)}", "tags:"]
+    fm += [f"  - {t}" for t in args.tag]
+    fm += [f"forum_topic: {args.topic}", "---", ""]
+    page.write_text("\n".join(fm) + f"\n# {topic['title'].strip()}\n\n{body.strip()}\n")
+
+    bare_alt = len(re.findall(r"!\[\]\(", body))
+    forum_links = sorted(set(re.findall(r"https?://(?:www\.)?bawmedical\.co\.uk/[^\s)>\]]*", body)))
+    print(f"wrote {page.relative_to(ROOT)}: {len(posts)} post(s), {len(set(conv.downloads))} upload(s)"
+          + (f", {bare_alt} image(s) need alt text" if bare_alt else ""))
+    for item in conv.missing:
+        print(f"  missing upload: {item}")
+    for link in forum_links:
+        print(f"  links to the forum: {link}")
+
+
+if __name__ == "__main__":
+    main()

@@ -13,7 +13,8 @@
 #   - front matter: date (the topic's creation date), slug, description (from
 #     the opening paragraph), tags (checked against tags_allowed), forum_topic
 #   - follow-up posts become dated "Update" sections
-#   - uploads and attachments are downloaded into docs/blog/posts/<slug>/
+#   - uploads and attachments, and images from the defunct Hashnode CDN, are
+#     downloaded into docs/blog/posts/<slug>/
 #   - Discourse-only markup is converted: image sizes in alt text, the
 #     table-of-contents div, [grid], [date], [wrap=placeholder], a few emoji;
 #     bare URLs become links; headings are demoted (never promoted) so the
@@ -123,6 +124,18 @@ class Converter:
                 return f"*(Image missing from the forum archive{': ' + alt if alt else ''}.)*"
             return f"![{alt}]({path})"
         text = re.sub(r"!\[([^\]]*)\]\s*\(upload://([^)\s]+)\)", image, text)
+
+        def hashnode(m):
+            # Hashnode, where some posts were first published, is gone; keep a copy.
+            name = "hashnode-" + m.group(2).rsplit("/", 1)[1]
+            dest = self.asset_dir / name
+            if not dest.exists():
+                self.asset_dir.mkdir(parents=True, exist_ok=True)
+                dest.write_bytes(get(m.group(2)))
+            self.downloads.append(name)
+            alt = "" if m.group(1).lower() in ("image.png", "image") else m.group(1)
+            return f"![{alt}]({self.asset_prefix}/{name})"
+        text = re.sub(r"!\[([^\]]*)\]\((https://cdn\.hashnode\.com/[^)\s]+)(?:\s+align=\"[^\"]*\")?\)", hashnode, text)
 
         def attachment(m):
             path = self.fetch_upload(m.group(2))

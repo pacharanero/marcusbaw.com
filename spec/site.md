@@ -212,7 +212,7 @@ Decision (4 December 2026): the `cv`, `blog` and `marcus-baw` categories move he
 - Once the page is live on marcusbaw.com and checked, the forum topic is deleted and a Discourse permalink redirects its URL to the new page.
 - Exception: if a topic has a reply from anyone other than Marcus, it is not deleted. It is closed and gets a one-line note at the top linking to the new page. None had such replies on 4 December 2026; the retire script re-checks.
 - Each topic gets two permalinks, `t/<slug>/<id>` and `t/<id>`. Proved on topic 69 on 8 December 2026 (R29): `/t/<slug>/<id>`, `/t/<id>`, post-number variants such as `/t/<slug>/<id>/2`, and the `.json` forms all return 301 to the new page, with no `permalink_normalizations` rule. `/raw/<id>` and `/t/<id>/print` do not redirect (403 and 404); they are rarely linked, so that is accepted.
-- Empty categories are kept, with a one-line description pointing to the new section, and permalinks as listed in `forum-migration.md`.
+- Empty categories are kept, with a one-line description pointing to the new section (`forum-migration.md`, Category pages). A category's definition topic cannot be deleted, so where one held migrated content (topic 12, the CV) it becomes the pointer instead.
 - An agent runs the retire script (Q18), through the `dsc` Discourse CLI and its configured credentials; no API key is passed into an agent session.
 - Retiring is a public change on another site. It runs in batches (R34), each approved by Marcus, with a dry run that lists the topics, their reply check, and the target URLs first.
 

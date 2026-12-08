@@ -97,6 +97,10 @@ def check(row):
         _, topic = request(f"{FORUM}/t/{row['id']}.json")
     except urllib.error.HTTPError as e:
         return False, [f"forum topic returns {e.code} (already deleted?)"], None
+    _, category = request(f"{FORUM}/c/{topic['category_id']}/show.json")
+    if category["category"].get("topic_url", "").rstrip("/").endswith(f"/{row['id']}"):
+        return False, ["the category's definition topic: Discourse cannot delete it; "
+                       "replace its text with a pointer instead (see Category pages in forum-migration.md)"], None
     others = sorted({p["username"] for p in topic["post_stream"]["posts"]
                      if p["post_type"] == 1 and p["username"] not in (OWNER, "system")})
     if others:

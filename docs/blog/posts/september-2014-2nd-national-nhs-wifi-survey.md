@@ -19,8 +19,7 @@ In short, there had been a significant **increase** in availability of WiFi to N
 
 * [Slides from presentation about the survey at EHI Live 2014](http://pacharanero.github.io/ehilive_nhswifi2014/#/)
 * [The presentation on YouTube](https://www.youtube.com/watch?v=BcGu7kMHz-I)
-* [PDF export of the survey data](https://pacharanero.github.io/uploads/Survey_696915_2014_E-Health_Insider__openGPSoC_NHS_WiFi_Survey.pdf)
-* [CSV export of the survey data](https://pacharanero.github.io/uploads/results-survey696915.csv)
+* *The exports of the survey data are no longer published: some responses included contact details and workplace postcodes.*
 * I also have the [LimeSurvey](https://www.limesurvey.org/) templates for the survey, please contact me if you need them, for example if you want to run your own WiFi survey and want to save time setting up LimeSurvey.
 
 ## Update, 22 January 2025

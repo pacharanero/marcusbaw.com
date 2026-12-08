@@ -6,6 +6,7 @@ when: "21 September 2015"
 event: "Leigh Rotary Club"
 location: "Leigh"
 nav_title: "Leigh Hackspace (Leigh Rotary)"
+pdf: leigh-hackspace-leigh-rotary.pdf
 tags:
   - community
 ---
@@ -16,4 +17,6 @@ tags:
 
 What a hackspace is, and what Leigh Hackspace, which I founded, could do for the town.
 
-- Slides: not online yet
+[Open slides (PDF)](leigh-hackspace-leigh-rotary.pdf){ .md-button .md-button--primary }
+
+[![First slide of the deck: A micro-industrial future for Leigh](leigh-hackspace-leigh-rotary.webp){ .deck-cover }](leigh-hackspace-leigh-rotary.pdf)

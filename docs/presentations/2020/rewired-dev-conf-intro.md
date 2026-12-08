@@ -4,7 +4,7 @@ description: "Opening slides for the first UK health developer conference: why i
 when: "2020"
 event: "Rewired Health Developer Conference 2020"
 nav_title: "Conference introduction (Rewired Dev Conf)"
-slides: https://pacharanero.github.io/2020-rewired-dev-conf-intro/
+slides: https://slides.marcusbaw.com/2020-rewired-dev-conf-intro/
 pdf: rewired-dev-conf-intro.pdf
 tags:
   - community
@@ -16,11 +16,11 @@ tags:
 
 Opening slides for the first UK health developer conference: why it exists, the schedule and housekeeping.
 
-[Open slides](https://pacharanero.github.io/2020-rewired-dev-conf-intro/){ .md-button .md-button--primary }
+[Open slides](https://slides.marcusbaw.com/2020-rewired-dev-conf-intro/){ .md-button .md-button--primary }
 
 <div class="deck-embed" markdown>
-<iframe src="https://pacharanero.github.io/2020-rewired-dev-conf-intro/" title="Slides: Rewired Health Developer Conference: introduction" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
+<iframe src="https://slides.marcusbaw.com/2020-rewired-dev-conf-intro/" title="Slides: Rewired Health Developer Conference: introduction" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
 </div>
 
 - Slides as PDF: [download](rewired-dev-conf-intro.pdf)
-- Slides source: [pacharanero/2020-rewired-dev-conf-intro](https://github.com/pacharanero/2020-rewired-dev-conf-intro)
+- Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2020-rewired-dev-conf-intro)

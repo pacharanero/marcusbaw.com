@@ -4,7 +4,7 @@ description: "NHSbuntu, the open source desktop operating system for the NHS, pr
 when: "2017"
 event: "Summer School 2017"
 nav_title: "NHSbuntu (Summer School)"
-slides: https://pacharanero.github.io/2017-nhsbuntu-summerschool/
+slides: https://slides.marcusbaw.com/2017-nhsbuntu-summer-school/
 pdf: nhsbuntu-summer-school.pdf
 tags:
   - open-source
@@ -17,11 +17,11 @@ tags:
 
 NHSbuntu, the open source desktop operating system for the NHS, presented at the 2017 Summer School.
 
-[Open slides](https://pacharanero.github.io/2017-nhsbuntu-summerschool/){ .md-button .md-button--primary }
+[Open slides](https://slides.marcusbaw.com/2017-nhsbuntu-summer-school/){ .md-button .md-button--primary }
 
 <div class="deck-embed" markdown>
-<iframe src="https://pacharanero.github.io/2017-nhsbuntu-summerschool/" title="Slides: NHSbuntu: an operating system for the NHS" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
+<iframe src="https://slides.marcusbaw.com/2017-nhsbuntu-summer-school/" title="Slides: NHSbuntu: an operating system for the NHS" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
 </div>
 
 - Slides as PDF: [download](nhsbuntu-summer-school.pdf)
-- Slides source: [pacharanero/2017-nhsbuntu-summerschool](https://github.com/pacharanero/2017-nhsbuntu-summerschool)
+- Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2017-nhsbuntu-summer-school)

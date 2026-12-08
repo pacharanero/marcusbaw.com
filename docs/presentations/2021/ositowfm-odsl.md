@@ -4,7 +4,7 @@ description: "My talk on why open source is the only sustainable way to build so
 when: "2021"
 event: "Open Data Saves Lives"
 nav_title: "Open source for medicine (Open Data Saves Lives)"
-slides: https://pacharanero.github.io/2021-ositowfm-odsl/
+slides: https://slides.marcusbaw.com/2021-ositowfm-odsl/
 pdf: ositowfm-odsl.pdf
 tags:
   - open-source
@@ -16,11 +16,11 @@ tags:
 
 My talk on why open source is the only sustainable way to build software for medicine, given to the Open Data Saves Lives community.
 
-[Open slides](https://pacharanero.github.io/2021-ositowfm-odsl/){ .md-button .md-button--primary }
+[Open slides](https://slides.marcusbaw.com/2021-ositowfm-odsl/){ .md-button .md-button--primary }
 
 <div class="deck-embed" markdown>
-<iframe src="https://pacharanero.github.io/2021-ositowfm-odsl/" title="Slides: Open source is the only way for medicine" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
+<iframe src="https://slides.marcusbaw.com/2021-ositowfm-odsl/" title="Slides: Open source is the only way for medicine" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
 </div>
 
 - Slides as PDF: [download](ositowfm-odsl.pdf)
-- Slides source: [pacharanero/2021-ositowfm-odsl](https://github.com/pacharanero/2021-ositowfm-odsl)
+- Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2021-ositowfm-odsl)

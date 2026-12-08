@@ -4,7 +4,7 @@ description: "An updated version of my talk on why open source is the only susta
 when: "2020"
 event: "Rewired Health Developer Conference 2020"
 nav_title: "Open source for medicine (Rewired Dev Conf)"
-slides: https://pacharanero.github.io/2020-ositowfm-rewired-dev-conf/
+slides: https://slides.marcusbaw.com/2020-ositowfm-rewired-dev-conf/
 pdf: ositowfm-rewired-dev-conf.pdf
 tags:
   - open-source
@@ -16,11 +16,11 @@ tags:
 
 An updated version of my talk on why open source is the only sustainable way to build software for medicine.
 
-[Open slides](https://pacharanero.github.io/2020-ositowfm-rewired-dev-conf/){ .md-button .md-button--primary }
+[Open slides](https://slides.marcusbaw.com/2020-ositowfm-rewired-dev-conf/){ .md-button .md-button--primary }
 
 <div class="deck-embed" markdown>
-<iframe src="https://pacharanero.github.io/2020-ositowfm-rewired-dev-conf/" title="Slides: Open source is the only way for medicine" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
+<iframe src="https://slides.marcusbaw.com/2020-ositowfm-rewired-dev-conf/" title="Slides: Open source is the only way for medicine" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
 </div>
 
 - Slides as PDF: [download](ositowfm-rewired-dev-conf.pdf)
-- Slides source: [pacharanero/2020-ositowfm-rewired-dev-conf](https://github.com/pacharanero/2020-ositowfm-rewired-dev-conf)
+- Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2020-ositowfm-rewired-dev-conf)

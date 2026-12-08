@@ -4,7 +4,7 @@ description: "The RCGP Health Informatics Group's work with the RCGP curriculum 
 when: "October 2014"
 event: "SCIMP 2014"
 nav_title: "Informatics in the GP curriculum (SCIMP 2014)"
-slides: https://pacharanero.github.io/2014-scimp-curriculum/
+slides: https://slides.marcusbaw.com/2014-scimp-curriculum/
 pdf: scimp-curriculum.pdf
 tags:
   - general-practice
@@ -16,12 +16,12 @@ tags:
 
 The RCGP Health Informatics Group's work with the RCGP curriculum team to improve the informatics content of GP training. The slides below are the version I updated in November 2015 for a later talk, after the GMC approved the new curriculum; the October 2014 original, as given at SCIMP, is linked underneath.
 
-[Open slides](https://pacharanero.github.io/2014-scimp-curriculum/){ .md-button .md-button--primary }
+[Open slides](https://slides.marcusbaw.com/2014-scimp-curriculum/){ .md-button .md-button--primary }
 
 <div class="deck-embed" markdown>
-<iframe src="https://pacharanero.github.io/2014-scimp-curriculum/" title="Slides: Update on informatics in the nMRCGP curriculum" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
+<iframe src="https://slides.marcusbaw.com/2014-scimp-curriculum/" title="Slides: Update on informatics in the nMRCGP curriculum" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
 </div>
 
 - Slides as PDF: [download](scimp-curriculum.pdf)
-- Slides source: [pacharanero/2014-scimp-curriculum](https://github.com/pacharanero/2014-scimp-curriculum)
+- Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2014-scimp-curriculum)
 - [October 2014 version, as given at SCIMP (PDF)](https://web.archive.org/web/20231021110052/https://www.scimp.scot.nhs.uk/wp-content/uploads/SCIMP-2014-Update-on-Informatics-in-the-nMRCGP-Curriculum.pdf)

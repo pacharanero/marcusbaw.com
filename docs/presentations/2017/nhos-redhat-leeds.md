@@ -6,7 +6,7 @@ when: "14 November 2017"
 event: "Red Hat"
 location: "Leeds"
 nav_title: "NHoS (Red Hat Leeds)"
-slides: https://pacharanero.github.io/nhos-redhat-leeds-2017.11.14/
+slides: https://slides.marcusbaw.com/2017-nhos-redhat-leeds/
 pdf: nhos-redhat-leeds.pdf
 tags:
   - open-source
@@ -19,11 +19,11 @@ tags:
 
 NHoS, the volunteer project to build an open source desktop operating system for the NHS: why it is needed and what it can do.
 
-[Open slides](https://pacharanero.github.io/nhos-redhat-leeds-2017.11.14/){ .md-button .md-button--primary }
+[Open slides](https://slides.marcusbaw.com/2017-nhos-redhat-leeds/){ .md-button .md-button--primary }
 
 <div class="deck-embed" markdown>
-<iframe src="https://pacharanero.github.io/nhos-redhat-leeds-2017.11.14/" title="Slides: NHoS: an operating system for the NHS" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
+<iframe src="https://slides.marcusbaw.com/2017-nhos-redhat-leeds/" title="Slides: NHoS: an operating system for the NHS" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>
 </div>
 
 - Slides as PDF: [download](nhos-redhat-leeds.pdf)
-- Slides source: [pacharanero/nhos-redhat-leeds-2017.11.14](https://github.com/pacharanero/nhos-redhat-leeds-2017.11.14)
+- Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2017-nhos-redhat-leeds)

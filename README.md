@@ -24,7 +24,7 @@ s/docs
 
 ## What it is
 
-A [Zensical](https://zensical.org/) site that is the canonical home for Marcus's personal content. It replaces the 2023 Hugo site, and over time takes over the personal archive now on the [Baw Medical forum](https://bawmedical.co.uk/). Slide decks are not stored here: each deck lives in its own repository, and the site gives every talk a page that embeds the deck, plus a short URL such as [`marcusbaw.com/pews`](https://marcusbaw.com/pews) that opens it full screen.
+A [Zensical](https://zensical.org/) site that is the canonical home for Marcus's personal content. It replaces the 2023 Hugo site, and over time takes over the personal archive now on the [Baw Medical forum](https://bawmedical.co.uk/). Marcus's slide decks are hosted at [slides.marcusbaw.com](https://slides.marcusbaw.com/). The talk pages embed decks where available, and current talks have short URLs such as [`marcusbaw.com/pews`](https://marcusbaw.com/pews).
 
 The design and the plan are in [spec/](spec/README.md).
 

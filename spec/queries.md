@@ -10,7 +10,6 @@ Open questions that need Marcus's decision. Each has a recommendation an agent m
 
 - **Q21 - Leigh Rotary deck.** *A micro-industrial future for Leigh* (2015) is held back because page 6 shows a child; pages 13 and 20 show adults at the hackspace. Marcus is checking whether the child is his son or daughter (both now adults). Recommendation: publish if so; otherwise crop or blur page 6. The pre-2010 clinical decks are tracked separately as Q26.
 
-- **Q25 - One repo for Marcus's decks.** Decided in principle on 5 December 2026: Marcus's own decks move into `pacharanero/presentations` at `slides.marcusbaw.com`, revising Q3's "decks stay in their own repos" (`site.md`, Where decks live). Open until the pilot deck (presentations R3) proves the redirects from old addresses; then record the final decision in `site.md`.
 
 - **Q23 - Open Health Hub posts to import.** `other-writing.md` shortlists 16 of Marcus's 139 Open Health Hub topics as standalone essays and guides worth copying into the blog, with a link back to each discussion. Recommendation: import the shortlist except where a post duplicates a forum blog post already moving in R30, and leave community posts on Open Health Hub. Blocks the rest of R24.
 
@@ -21,6 +20,8 @@ Open questions that need Marcus's decision. Each has a recommendation an agent m
 - **Q28 - NHS staff WiFi survey files.** The 2013 and 2014 survey posts (forum topics 61 and 55) link to result summaries (PDF), the question set, a map and raw data (CSV) that lived only in the old Jekyll blog repo; the forum's links to them were already dead. They are kept locally in `.private/archives/old-jekyll-blog/uploads/`. The 2014 CSV has an IP address in every one of its 463 rows and must never be published. Recommendation: publish the 2013 and 2014 summary PDFs, the question set and the map with the survey posts when they migrate (R30), after a check of the free-text comments for identifying details; leave both raw CSVs unpublished.
 
 ## Resolved
+
+- **Q25 - One repo for Marcus's decks.** Resolved 8 December 2026: all 24 inventoried talk pages now use `slides.marcusbaw.com`. The pilot and subsequent cutovers verified the legacy redirects. Organisation-owned decks and Google Slides stay where they are.
 
 - **Q6 - Visual identity.** Resolved 4 December 2026: the site gets its own Marcus Baw identity, not the Solarized deck theme, and must look different from the OHTF site. Dusty earth tones with olive leading, plus aubergine, brown and burnt orange on beige; Oswald headings with a plain sans body; light and dark schemes following the system. Decks stay Solarized. Recorded in `site.md` under Visual identity.
 

@@ -1,6 +1,6 @@
 # Agent instructions
 
-This repository is marcusbaw.com, Marcus Baw's personal website and the canonical home for his CV, presentations, media appearances, blog and, over time, the rest of his personal archive. It is a Zensical site deployed to GitHub Pages. It does not host slide decks: each deck lives in its own repository and the site links to it and embeds it.
+This repository is marcusbaw.com, Marcus Baw's personal website and the canonical home for his CV, presentations, media appearances, blog and, over time, the rest of his personal archive. It is a Zensical site deployed to GitHub Pages. Talk pages embed slide decks hosted elsewhere.
 
 This file is the entry point for AI coding agents. Read it before changing anything.
 
@@ -14,7 +14,7 @@ This file is the entry point for AI coding agents. Read it before changing anyth
 ## Core invariants
 
 - Use the terms in `spec/ubiquitous-language.md`: a **talk** is one delivery of a **deck** at one event; every talk has one **talk page**; a **short URL** opens the deck.
-- Decks are never copied into this repository. Link and embed them from their own repositories (Q3).
+- Link and embed Marcus's decks from `slides.marcusbaw.com` (Q25). Organisation-owned decks and Google Slides stay on their existing hosts. Do not copy web decks into this repository.
 - Every talk page follows the layout in `spec/site.md` (Talk pages). Its front matter is the source of truth: never edit the generated year pages, Presentations list or nav by hand; run `s/sync-talks`.
 - Every PDF of slides is checked page by page for patient data, identifiable people and third-party material before it is committed (`spec/site.md`, PDFs of decks). Every short URL is checked against the reserved names list there before it is added to `redirects` in `mkdocs.yml`.
 - Colour values live only in the token blocks at the top of `docs/stylesheets/extra.css`. Keep every text pair at WCAG 2.2 AA in both the light and dark schemes; `spec/site.md` (Visual identity) records the palette and its contrast ratios. Do not load fonts from a CDN; Oswald is self-hosted and `theme.font` stays `false`.

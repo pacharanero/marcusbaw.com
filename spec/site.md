@@ -108,13 +108,9 @@ Every talk page has, in this order: title; date, event and location; a one-parag
 
 ### Where decks live
 
-Decision (Q3, 4 December 2026): decks stay where Marcus made them. The site never copies or hosts a deck.
+Decision (Q25, 8 December 2026): Marcus's own web decks live in `pacharanero/presentations` and publish at `https://slides.marcusbaw.com/<year>-<slug>/`, where `<slug>` is the talk page's slug. Its specification owns the deck inventory and legacy redirects. This site owns the talk pages and PDFs, not the web decks.
 
-- A deck in a deck repo with a working GitHub Pages URL is linked and embedded from its talk page. Example: `ohtf/pcht2026`.
-- A deck that exists only in the presentations workspace cannot be linked until it has a public home. If Marcus wants one published, it gets its own deck repo with GitHub Pages, as his other decks have, and is then indexed here.
-- Decks keep house-style `presentations.md` conventions (pinned Reveal.js CDN, Solarized, Oswald). Fixing an old deck is work in its own repo, not here.
-
-Change in progress (Q25, 5 December 2026): Marcus's own decks are moving from one repo per talk into a single repo, `pacharanero/presentations`, published at `https://slides.marcusbaw.com/<year>-<slug>/`, where `<slug>` is the talk page's slug. Its `spec/` (local: `~/code/presentations/spec/`) owns the import, the deck inventory and the redirects from the old `pacharanero.github.io` addresses. The site still never hosts a deck, so the rule above holds; only the deck addresses change, one batch at a time (R36). Decks owned by organisations (`ohtf`, `NHSbuntu`, `rcpch`) and Google Slides decks are unchanged.
+Organisation-owned decks, including `ohtf/pcht2026`, and Google Slides stay on their existing hosts. A deck that exists only in the presentations workspace cannot be linked until it has a public home. Apply the deck repository's presentation conventions when publishing or updating Marcus's decks.
 
 ### PDFs of decks
 

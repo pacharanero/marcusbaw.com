@@ -213,6 +213,7 @@ Decision (4 December 2026): the `cv`, `blog` and `marcus-baw` categories move he
 - Exception: if a topic has a reply from anyone other than Marcus, it is not deleted. It is closed and gets a one-line note at the top linking to the new page. None had such replies on 4 December 2026; the retire script re-checks.
 - Permalinks cover `/t/<slug>/<id>`, `/t/<id>` and post-number variants such as `/t/<slug>/<id>/2`. R29 proves whether Discourse's `permalink_normalizations` setting can map all of these to one permalink per topic before any topic is deleted.
 - Empty categories are kept, with a one-line description pointing to the new section, and permalinks as listed in `forum-migration.md`.
+- An agent runs the retire script (Q18), through the `dsc` Discourse CLI and its configured credentials; no API key is passed into an agent session.
 - Retiring is a public change on another site. It runs in batches (R34), each approved by Marcus, with a dry run that lists the topics, their reply check, and the target URLs first.
 
 ## Redirects from the Hugo site

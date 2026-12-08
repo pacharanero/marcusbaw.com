@@ -58,7 +58,7 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 - [Grass roots NHS IT development](2022/lets-talk-digital-debate.md)
   <span class="talk-meta">18 March 2022 · Let's Talk Digital 2022, debate on in-house development in the NHS</span>
 - [The RCPCH Audit Engine and Epilepsy12 platform](2022/about-the-rcpch-audit-engine-epilepsy12.md)
-  <span class="talk-meta">2022</span>
+  <span class="talk-meta">2022 · Online presentation to RCPCH stakeholders</span>
 - [Royal Colleges 3.0, or who's going to build the missing NHS tech infrastructure?](2022/rewired-rc3-rcpchdgc.md)
   <span class="talk-meta">2022 · Digital Health Rewired 2022</span>
 
@@ -158,7 +158,7 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 - [NHS-HE Forum 2015](2015/nhs-he-2015.md)
   <span class="talk-meta">November 2015 · NHS-HE Forum</span>
 - [A micro-industrial future for Leigh](2015/leigh-hackspace-leigh-rotary.md)
-  <span class="talk-meta">21 September 2015 · Leigh Rotary Club · Leigh · slides not online yet</span>
+  <span class="talk-meta">21 September 2015 · Leigh Rotary Club · Leigh</span>
 - [NHS.UK alpha](2015/nhs-uk-alpha-jgpitc.md)
   <span class="talk-meta">September 2015 · Joint GP IT Committee · slides not online yet</span>
 - [Clinical calculation API](2015/clinical-calculator-nhs-expo-2015.md)

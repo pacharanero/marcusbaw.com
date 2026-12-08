@@ -2,6 +2,7 @@
 title: "The RCPCH Audit Engine and Epilepsy12 platform"
 description: "The background to the national Epilepsy12 audit and the new RCPCH Audit Engine platform built for it: the problems with the old platform, the approach taken in the new one, and some technical detail for the interested."
 when: "2022"
+event: "Online presentation to RCPCH stakeholders"
 nav_title: "RCPCH Audit Engine and Epilepsy12"
 slides: https://rcpch.github.io/about-the-rcpch-audit-engine-epilepsy12/
 pdf: about-the-rcpch-audit-engine-epilepsy12.pdf
@@ -12,7 +13,7 @@ tags:
 
 # The RCPCH Audit Engine and Epilepsy12 platform
 
-**2022**.
+**2022**, online presentation to RCPCH stakeholders.
 
 The background to the national Epilepsy12 audit and the new RCPCH Audit Engine platform built for it: the problems with the old platform, the approach taken in the new one, and some technical detail for the interested.
 

@@ -14,7 +14,7 @@ description: Talks I gave in 2015, with slides where they are online.
 - [NHS-HE Forum 2015](nhs-he-2015.md)
   <span class="talk-meta">November 2015 · NHS-HE Forum</span>
 - [A micro-industrial future for Leigh](leigh-hackspace-leigh-rotary.md)
-  <span class="talk-meta">21 September 2015 · Leigh Rotary Club · Leigh · slides not online yet</span>
+  <span class="talk-meta">21 September 2015 · Leigh Rotary Club · Leigh</span>
 - [NHS.UK alpha](nhs-uk-alpha-jgpitc.md)
   <span class="talk-meta">September 2015 · Joint GP IT Committee · slides not online yet</span>
 - [Clinical calculation API](clinical-calculator-nhs-expo-2015.md)

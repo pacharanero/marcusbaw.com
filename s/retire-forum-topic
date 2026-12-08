@@ -19,13 +19,15 @@
 # Redirect page is live on marcusbaw.com (and its #anchor exists), and lists
 # the permalinks it would create.
 #
-# --apply needs DISCOURSE_API_KEY (an admin key) and DISCOURSE_API_USERNAME
-# in the environment; they are never written anywhere. For each topic that
+# --apply makes its changes through the dsc Discourse CLI (koloki-co/dsc,
+# 0.26 or later for `dsc permalink`), using the forum named `bawmedical` in
+# dsc's own configuration, so no API key passes through this script (Q18).
+# Set DSC to use a dsc binary other than the one on PATH. For each topic that
 # passed its checks it creates the permalinks first, then deletes the topic,
 # or, if anyone else has posted in it, closes it and puts a one-line pointer
 # at the top instead. It then marks the row `retired`. Python rather than
-# Bash because it talks JSON to two APIs and edits a Markdown table;
-# standard library only.
+# Bash because it reads JSON and edits a Markdown table; standard library
+# only.
 
 import argparse
 import json
@@ -43,19 +45,14 @@ TABLE = ROOT / "spec/forum-migration.md"
 FORUM = "https://bawmedical.co.uk"
 SITE = "https://marcusbaw.com"
 OWNER = "marcusbaw"
+DSC_FORUM = "bawmedical"
+DSC = os.environ.get("DSC", "dsc")
 UA = "marcusbaw.com retire-forum-topic"
 CELL = re.compile(r"(?<!\\)\|")
 
 
-def request(url, method="GET", data=None, key=None):
-    headers = {"User-Agent": UA}
-    body = None
-    if key:
-        headers.update({"Api-Key": key[0], "Api-Username": key[1]})
-    if data is not None:
-        body = json.dumps(data).encode()
-        headers["Content-Type"] = "application/json"
-    req = urllib.request.Request(url, data=body, method=method, headers=headers)
+def request(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=60) as resp:
         text = resp.read().decode("utf-8", "replace")
         return resp.status, (json.loads(text) if text.strip().startswith(("{", "[")) else text)
@@ -111,28 +108,30 @@ def permalinks(topic):
     return [f"t/{topic['slug']}/{topic['id']}", f"t/{topic['id']}"]
 
 
-def apply(row, topic, key):
+def dsc(*args, stdin=None):
+    """Run one dsc command against the forum; stop on any failure."""
+    cmd = [DSC, *args]
+    result = subprocess.run(cmd, input=stdin, text=True, capture_output=True)
+    if result.returncode != 0:
+        raise SystemExit(f"{' '.join(cmd)} failed:\n{result.stderr.strip() or result.stdout.strip()}")
+    return result.stdout
+
+
+def apply(row, topic):
     target = SITE + row["redirect"]
     for url in permalinks(topic):
-        try:
-            request(f"{FORUM}/admin/permalinks.json", "POST",
-                    {"permalink": {"url": url, "permalink_type": "external_url",
-                                   "permalink_type_value": target}}, key)
-        except urllib.error.HTTPError as e:
-            detail = e.read().decode("utf-8", "replace")[:200]
-            if "taken" not in detail:
-                raise SystemExit(f"permalink {url} failed: {e.code} {detail}")
+        dsc("permalink", "create", DSC_FORUM, url, "--to-external-url", target)
     others = {p["username"] for p in topic["post_stream"]["posts"]
               if p["post_type"] == 1 and p["username"] not in (OWNER, "system")}
     if others:
-        first = topic["post_stream"]["posts"][0]
-        _, post = request(f"{FORUM}/posts/{first['id']}.json", key=key)
+        first = topic["post_stream"]["posts"][0]["id"]
+        raw = dsc("post", "pull", DSC_FORUM, str(first))
         note = f"**This has moved to [marcusbaw.com]({target}).**\n\n"
-        if not post["raw"].startswith(note):
-            request(f"{FORUM}/posts/{first['id']}.json", "PUT", {"post": {"raw": note + post["raw"]}}, key)
-        request(f"{FORUM}/t/{topic['id']}/status.json", "PUT", {"status": "closed", "enabled": "true"}, key)
+        if not raw.startswith(note):
+            dsc("post", "push", DSC_FORUM, str(first), "-", stdin=note + raw)
+        dsc("topic", "close", DSC_FORUM, str(topic["id"]))
         return "closed with a pointer"
-    request(f"{FORUM}/t/{topic['id']}.json", "DELETE", key=key)
+    dsc("topic", "delete", DSC_FORUM, str(topic["id"]))
     return "deleted"
 
 
@@ -152,11 +151,10 @@ def main():
     if not chosen:
         sys.exit("no matching rows")
 
-    key = None
     if args.apply:
-        key = (os.environ.get("DISCOURSE_API_KEY"), os.environ.get("DISCOURSE_API_USERNAME"))
-        if not all(key):
-            sys.exit("--apply needs DISCOURSE_API_KEY and DISCOURSE_API_USERNAME in the environment")
+        help_text = subprocess.run([DSC, "permalink", "--help"], text=True, capture_output=True)
+        if help_text.returncode != 0:
+            sys.exit(f"--apply needs dsc with `dsc permalink` (0.26 or later); {DSC} has none. Set DSC to its path.")
 
     failed = 0
     for row in chosen:
@@ -171,7 +169,7 @@ def main():
         for url in permalinks(topic):
             print(f"       permalink /{url}")
         if args.apply:
-            result = apply(row, topic, key)
+            result = apply(row, topic)
             mark_retired(row["line"])
             print(f"       {result}; marked retired")
     print(f"\n{len(chosen) - failed} ready, {failed} blocked" + ("" if args.apply else " (dry run; nothing changed)"))

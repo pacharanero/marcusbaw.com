@@ -17,7 +17,7 @@ Inventory taken from the public forum on 4 December 2026. No topic in these thre
 | Topic | Date | Title | Target | Redirect | Own posts | State |
 | --- | --- | --- | --- | --- | --- | --- |
 | 12 | 2019-10-23 | Dr Marcus Baw - CV 2026 | CV (`/cv/`) | `/cv/` | | migrated |
-| 69 | 2020-01-10 | Software Developer, Sysadmin and Health Technology CV | Drop; redirect to `/cv/` | `/cv/` | | listed |
+| 69 | 2020-01-10 | Software Developer, Sysadmin and Health Technology CV | Drop; redirect to `/cv/` | `/cv/` | | retired |
 | 703 | 2022-03-14 | Clinical Medicine CV | Drop; redirect to `/cv/` | `/cv/` | | listed |
 
 ## blog (40)

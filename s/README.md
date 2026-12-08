@@ -53,7 +53,7 @@ Retire forum topics that now live here (spec/site.md, Retiring the forum copy). 
 
 - `s/retire-forum-topic --section cv` - dry run for a section of the migration table
 - `s/retire-forum-topic 69 --state listed` - dry run for a dropped topic
-- `--apply` - create the permalinks, delete the topic (or close it with a pointer if others posted), and mark the row `retired`; needs `DISCOURSE_API_KEY` and `DISCOURSE_API_USERNAME` in the environment
+- `--apply` - create the permalinks, delete the topic (or close it with a pointer if others posted), and mark the row `retired`; works through the `dsc` Discourse CLI (0.26 or later, for `dsc permalink`) and its `bawmedical` configuration, so no API key is needed here. Set `DSC` to use a dsc binary other than the one on `PATH`
 
 ## `s/new-talk`
 

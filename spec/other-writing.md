@@ -8,30 +8,65 @@ Where Marcus's writing lives outside the Baw Medical forum, and what moves here 
 - **Hashnode** (`blog.bawmedical.co.uk`): the domain now points at the Baw Medical forum's server, so the Hashnode blog no longer exists. Its posts were moved to the forum.
 - **Open Health Hub** (`openhealthhub.org`, user `pacharanero`): 139 topics started by Marcus, 2015 to 2026. Most are community posts that belong there: category descriptions, wiki pages, Clinical Digital Manifesto pages, project and event announcements. Open Health Hub is moving to the Open Health Technology Foundation, so those stay where they are.
 
-## Open Health Hub shortlist
+## Open Health Hub candidates
 
-Proposed for import as blog posts (Q23): standalone essays and guides by Marcus. Each would be copied with its original date and a link back to the discussion; the Open Health Hub topic stays, because most have replies from others.
+Numbered candidates for Marcus to choose from (Q23, 8 December 2026). The numbers are stable: never renumber or reuse them. **Import** copies the post into the blog with its original date and a link back to the discussion; the Open Health Hub topic stays, because most have replies. **Link** adds a line, and where useful a short quote, to the relevant Projects or Publications entry instead. Community posts (category descriptions, events, wiki stubs, link shares and replies) stay on Open Health Hub and are not listed.
 
-| Topic | Date | Title | Category | Posts |
-| --- | --- | --- | --- | --- |
-| [3025](https://openhealthhub.org/t/do-we-need-an-open-health-technology-foundation/3025) | 2026-07-10 | Do we need an Open Health Technology Foundation? | open forum | 25 |
-| [3006](https://openhealthhub.org/t/build-your-own-ai-assisted-personal-health-record/3006) | 2026-06-20 | Build your own AI-assisted personal health record | open forum | 9 |
-| [2981](https://openhealthhub.org/t/nhs-england-is-closing-all-its-public-open-source-code-repositories-on-may-11th-because-theyre-scared-of-mythos/2981) | 2026-05-01 | NHS England is closing all its Public/Open-Source code repositories on May 11th because they're scared of Mythos | open forum | 9 |
-| [2926](https://openhealthhub.org/t/coding-tools-in-2026/2926) | 2026-02-11 | Coding tools in 2026 | Clinicians Who Code | 7 |
-| [2063](https://openhealthhub.org/t/how-to-report-an-nhs-it-clinical-safety-or-cybersecurity-issue-to-nhs-digital/2063) | 2019-04-30 | How To: Report an NHS IT Clinical Safety or Cybersecurity Issue to NHS Digital | open forum | 1 |
-| [2049](https://openhealthhub.org/t/clinical-autocomplete-autosuggest-how-not-to-do-it/2049) | 2019-04-10 | Clinical Autocomplete / Autosuggest - how not to do it | open forum | 1 |
-| [1862](https://openhealthhub.org/t/simulating-plausible-dummy-data-for-an-average-type-2-diabetic-patient/1862) | 2018-11-07 | Simulating plausible dummy data for an average Type 2 Diabetic patient | Uncategorized | 9 |
-| [1805](https://openhealthhub.org/t/prsb-headings-in-machine-readable-form-youre-welcome/1805) | 2018-10-04 | PRSB Headings in machine-readable form - you're welcome! | open forum | 6 |
-| [1759](https://openhealthhub.org/t/eli5-how-gp-connect-works/1759) | 2018-09-12 | ELI5: How GP Connect works | NHS Spine & APIs Support | 2 |
-| [1126](https://openhealthhub.org/t/eps-electronic-prescribing-system-for-dummies-on-developer-nhs-uk/1126) | 2017-08-01 | EPS (Electronic Prescribing System) For Dummies - on developer.nhs.uk | Uncategorized | 1 |
-| [946](https://openhealthhub.org/t/centile-part-3-work-thats-been-done/946) | 2017-05-10 | Centile Part 3 - Work That's Been Done | Child Health Centiles / Growth Charts | 11 |
-| [557](https://openhealthhub.org/t/nhs-wifi-user-stories/557) | 2016-08-08 | NHS WiFi - User Stories | open forum | 14 |
-| [464](https://openhealthhub.org/t/centile-part-2-whats-the-problem/464) | 2016-05-17 | Centile Part 2 - What's the Problem? | Child Health Centiles / Growth Charts | 6 |
-| [463](https://openhealthhub.org/t/centile-part-1-what-are-centiles/463) | 2016-05-17 | Centile Part 1 - What Are Centiles? | Child Health Centiles / Growth Charts | 4 |
-| [457](https://openhealthhub.org/t/howto-getting-an-hscic-spine-opentest-account/457) | 2016-05-15 | HOWTO: Getting an HSCIC Spine OpenTest Account | open forum | 7 |
-| [174](https://openhealthhub.org/t/principles-of-a-healthcare-open-platform/174) | 2016-03-13 | Principles of a Healthcare open platform | open forum | 35 |
+### Essays and opinion
 
-Possible duplicates of forum posts, to check during import: *Clinical Software Usability Questions* (Open Health Hub 456 and forum blog 116), *Open Source Is The Only Way For Medicine* (Open Health Hub 2914 and forum blog 80), and the *Centile* series (Open Health Hub 463, 464, 946 and forum blog 57).
+| # | Topic | Date | Title | Suggested | Note |
+| --- | --- | --- | --- | --- | --- |
+| OHH-1 | [2012](https://openhealthhub.org/t/an-open-clinical-terminology/2012) | 2019-03-08 | An Open Clinical Terminology? | Import | The case for an open alternative to SNOMED CT; 60 posts, the forum's liveliest thread |
+| OHH-2 | [2049](https://openhealthhub.org/t/clinical-autocomplete-autosuggest-how-not-to-do-it/2049) | 2019-04-10 | Clinical autocomplete / autosuggest - how not to do it | Import | Follows on from OHH-1 |
+| OHH-3 | [2911](https://openhealthhub.org/t/soft-interoperability-between-healthcare-systems/2911) | 2026-01-12 | 'Soft' interoperability between healthcare systems | Import | Defines a term Marcus coined about 2020 |
+| OHH-4 | [1982](https://openhealthhub.org/t/what-is-a-hackshop/1982) | 2019-01-27 | What is a Hackshop? | Import | Workshop plus hack day, for hard-to-adopt standards |
+| OHH-5 | [2954](https://openhealthhub.org/t/the-nhs-npfit-messaging-implementation-manual-mim/2954) | 2026-03-27 | The NHS (NPfIT) Messaging Implementation Manual (MIM) | Import | The state of the GP2GP specification |
+| OHH-6 | [2909](https://openhealthhub.org/t/the-openhealthhub-wiki-proposal-and-principles-rfc/2909) | 2026-01-12 | The openhealthhub wiki - proposal and principles | Link | Why GP computing knowledge is being lost; mostly about the wiki itself |
+| OHH-7 | [3122](https://openhealthhub.org/t/background-to-the-clinical-digital-manifesto/3122) | 2026-11-27 | Background to the Clinical Digital Manifesto | Link | First posted on the manifesto's own forum in 2025 |
+| OHH-8 | [2914](https://openhealthhub.org/t/open-source-is-the-only-way-for-medicine-ositowfm/2914) | 2026-01-26 | Open Source Is The Only Way For Medicine (All Things Open) | Link | The forum post is a pointer; the [All Things Open article](https://allthingsopen.org/articles/open-source-only-way-medicine) belongs on Publications. The essay itself is already a blog post |
+
+### Guides
+
+| # | Topic | Date | Title | Suggested | Note |
+| --- | --- | --- | --- | --- | --- |
+| OHH-9 | [3006](https://openhealthhub.org/t/build-your-own-ai-assisted-personal-health-record/3006) | 2026-06-20 | Build your own AI-assisted personal health record | Import | |
+| OHH-10 | [2926](https://openhealthhub.org/t/coding-tools-in-2026/2926) | 2026-02-11 | Coding tools in 2026 | Import | A sequel to the blog's *What I Use (2021)* |
+| OHH-11 | [1045](https://openhealthhub.org/t/how-nhs-smart-cards-work-a-beginners-guide/1045), [1046](https://openhealthhub.org/t/how-nhs-smart-cards-work-a-slightly-more-technical-guide/1046) | 2017-06-26 | How NHS Smart Cards work (beginner's and technical guides) | Import | Two posts, written for NHSbuntu |
+| OHH-12 | [1759](https://openhealthhub.org/t/eli5-how-gp-connect-works/1759) | 2018-09-12 | ELI5: How GP Connect works | Import | |
+| OHH-13 | [3115](https://openhealthhub.org/t/the-s-flag-pds-sensitive-flag-and-the-summary-care-record/3115) | 2026-11-27 | The 'S flag' (PDS sensitive flag) and the Summary Care Record | Import | 2,500 words; a wiki article, so it may change there |
+| OHH-14 | [2961](https://openhealthhub.org/t/a-simple-guide-to-gp-system-integration-options/2961) | 2026-03-31 | A simple guide to GP system integration options | Link | The post says an LLM wrote it from Marcus's conversations |
+| OHH-15 | [2063](https://openhealthhub.org/t/how-to-report-an-nhs-it-clinical-safety-or-cybersecurity-issue-to-nhs-digital/2063) | 2019-04-30 | How to report an NHS IT clinical safety or cybersecurity issue to NHS Digital | Import, with a dated note | NHS Digital has since merged into NHS England, so the contacts are out of date |
+| OHH-16 | [1862](https://openhealthhub.org/t/simulating-plausible-dummy-data-for-an-average-type-2-diabetic-patient/1862) | 2018-11-07 | Simulating plausible dummy data for an average type 2 diabetic patient | Import | |
+| OHH-17 | [1805](https://openhealthhub.org/t/prsb-headings-in-machine-readable-form-youre-welcome/1805) | 2018-10-04 | PRSB headings in machine-readable form | Link | 85 words; a pointer to a GitHub repo |
+| OHH-18 | [457](https://openhealthhub.org/t/howto-getting-an-hscic-spine-opentest-account/457) | 2016-05-15 | HOWTO: Getting an HSCIC Spine OpenTest account | Leave | The service and its documentation are long gone |
+| OHH-19 | [2936](https://openhealthhub.org/t/reveal-js-in-browser-js-presentations-framework-and-my-cdn-loading-template-for-it/2936) | 2026-03-02 | Reveal.js and my CDN-loading template for it | Import | The 2026 successor to the two Reveal.js blog posts (2016, 2017); link all three |
+
+### Child health centiles
+
+| # | Topic | Date | Title | Suggested | Note |
+| --- | --- | --- | --- | --- | --- |
+| OHH-20 | [463](https://openhealthhub.org/t/centile-part-1-what-are-centiles/463), [464](https://openhealthhub.org/t/centile-part-2-whats-the-problem/464), [946](https://openhealthhub.org/t/centile-part-3-work-thats-been-done/946) | 2016-05-17 to 2017-05-10 | Centile parts 1 to 3 | Import | The series behind the RCPCH Digital Growth Charts; part 1 overlaps the 2014 blog post *Child health centiles... doing them in code part 1*, so link them |
+| OHH-21 | [2906](https://openhealthhub.org/t/2014-original-centile-app-screenshots/2906) | 2025-12-27 | 2014 original centile app screenshots | Link | Two screenshots for the growth charts Projects entry |
+
+### Project moments
+
+| # | Topic | Date | Title | Suggested | Note |
+| --- | --- | --- | --- | --- | --- |
+| OHH-22 | [39](https://openhealthhub.org/t/opengpsocs-2013-manifesto/39) | 2015-05-27 | openGPSoC's 2013 manifesto | Import | A copy of the openGPSoC manifesto (2013), from the Wayback Machine |
+| OHH-23 | [908](https://openhealthhub.org/t/welcome-to-nhsbuntu/908) | 2017-04-25 | Welcome to NHSbuntu! | Link | The launch, after the South West CIO Forum |
+| OHH-24 | [1211](https://openhealthhub.org/t/nhsbuntu-name-change/1211) | 2017-09-29 | NHSbuntu name change | Import | The Department of Health's brand letter forces the rename to NHoS |
+| OHH-25 | [1385](https://openhealthhub.org/t/nhos-closedown-the-final-straw/1385) | 2018-01-17 | NHoS closedown - the final straw | Import | Why the project stopped; quoted by Digital Health News and The Register |
+| OHH-26 | [557](https://openhealthhub.org/t/nhs-wifi-user-stories/557) | 2016-08-08 | NHS WiFi - user stories | Link | Marcus's work with the NHS WiFi Programme Board |
+| OHH-27 | [2163](https://openhealthhub.org/t/announcement-closure-of-openhealthhub-org/2163) | 2019-12-13 | Closure of openhealthhub.org | Link | The planned 2019 closure, later reversed |
+| OHH-28 | [2544](https://openhealthhub.org/t/open-health-hub-shortlisted-for-an-open-uk-award/2544) | 2021-11-03 | Open Health Hub shortlisted for an OpenUK Award | Link | Alongside the RCPCH Digital Growth Charts |
+| OHH-29 | [2700](https://openhealthhub.org/t/the-nhs-number-python-package-collaboration-background/2700) | 2023-05-25 | The `nhs-number` Python package collaboration | Link | For a `nhs-number` Projects entry |
+| OHH-30 | [2956](https://openhealthhub.org/t/sct-modern-fast-snomed-ct-tooling-for-the-agentic-age/2956) | 2026-03-27 | `sct` - modern, fast SNOMED CT tooling | Import | The launch post for `sct` |
+| OHH-31 | [3025](https://openhealthhub.org/t/do-we-need-an-open-health-technology-foundation/3025) | 2026-07-10 | Do we need an Open Health Technology Foundation? | Import | Where OHTF began |
+| OHH-32 | [3110](https://openhealthhub.org/t/announcing-the-open-health-technology-foundation-a-home-for-open-source-health-software/3110) | 2026-11-18 | Announcing the Open Health Technology Foundation | Link | |
+| OHH-33 | [3136](https://openhealthhub.org/t/news-open-health-hub-forums-adoption-by-open-health-technology-foundation/3136) | 2026-12-04 | Open Health Hub adopted by the OHTF | Link | |
+| OHH-34 | [2981](https://openhealthhub.org/t/nhs-england-is-closing-all-its-public-open-source-code-repositories-on-may-11th-because-theyre-scared-of-mythos/2981) | 2026-05-01 | NHS England closing its public code repositories | Link | A short news pointer; useful context for the OHTF story |
+
+Already on the site, so not listed: *Clinical Software Usability Questions* (Open Health Hub 456 is the same text as the blog post) and the NHSbuntu episode of Everything Digital Health (2864, on the YouTube page).
 
 ## The old Jekyll blog (pacharanero/bawmedical.co.uk)
 

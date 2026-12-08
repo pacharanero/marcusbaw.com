@@ -10,7 +10,7 @@ Where Marcus's writing lives outside the Baw Medical forum, and what moves here 
 
 ## Open Health Hub candidates
 
-Numbered candidates for Marcus to choose from (Q23, 8 December 2026). The numbers are stable: never renumber or reuse them. **Import** copies the post into the blog with its original date and a link back to the discussion; the Open Health Hub topic stays, because most have replies. **Link** adds a line, and where useful a short quote, to the relevant Projects or Publications entry instead. Community posts (category descriptions, events, wiki stubs, link shares and replies) stay on Open Health Hub and are not listed.
+Numbered candidates for Marcus to choose from (Q23, 8 December 2026). The numbers are stable: never renumber or reuse them. **Import** copies the post into the blog with its original date and a link back to the discussion; the Open Health Hub topic stays, because most have replies. **Link** adds a line, and where useful a short quote, to the relevant Projects or Publications entry instead. Community posts (category descriptions, events, wiki stubs, link shares and replies) stay on Open Health Hub and are not listed. Imported so far: OHH-1 and OHH-2 (8 December 2026, for Marcus's review).
 
 ### Essays and opinion
 

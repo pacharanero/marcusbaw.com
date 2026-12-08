@@ -632,3 +632,360 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
   font-size: 0.7rem;
   line-height: 1.45;
 }
+
+/* ---------------------------------------------------------------------------
+ * Essay components for long-form blog posts (first used by the posts
+ * brought over from Open Health Hub). Each degrades to plain Markdown
+ * structure: run-in bold leads, ordinary lists and figures.
+ * ------------------------------------------------------------------------ */
+
+/* The theme centres and shrink-wraps figures; essay figures span the
+   column and align with the text. */
+.md-typeset :is(.term-contrast, .pull-quote, .autosuggest) {
+  width: auto;
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+  text-align: left;
+}
+
+/* The opening paragraph, which is also the excerpt on the blog index. */
+.md-typeset .standfirst {
+  max-width: 38rem;
+  margin: 0.5rem 0 1.75rem;
+  color: var(--mb-ink);
+  font-size: 1.05rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .standfirst {
+    font-size: 0.95rem;
+  }
+}
+
+/* On the blog index the standfirst is an excerpt like any other. */
+.md-post--excerpt .md-typeset .standfirst,
+.md-typeset .md-post--excerpt .standfirst {
+  max-width: none;
+  margin: 0 0 1em;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+/* A bold lead-in at the start of a list item reads as a run-in heading. */
+.md-typeset :is(.point-list, .timeline, .reason-list) li > strong:first-child,
+.md-typeset :is(.point-list, .timeline, .reason-list) li > p:first-child > strong:first-child {
+  color: var(--mb-heading);
+}
+
+/* A list of points separated by hairlines, without bullets. */
+[dir] .md-typeset .point-list > ul {
+  list-style: none;
+  margin: 1.25rem 0 2rem;
+  padding: 0;
+  border-top: 1px solid var(--mb-border);
+}
+
+[dir] .md-typeset .point-list > ul > li {
+  margin: 0;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--mb-border);
+}
+
+[dir] .md-typeset .point-list > ul > li > p {
+  margin: 0;
+}
+
+/* A short code set against what it means. */
+.md-typeset .term-contrast {
+  display: block;
+  margin: 2.25rem 0;
+}
+
+.md-typeset .term-contrast__pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  border-block: 1px solid var(--mb-border);
+}
+
+.md-typeset .term-contrast__pair p {
+  align-items: flex-start;
+  margin: 0;
+  padding: 1rem 1.25rem 1.1rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.md-typeset .term-contrast__words {
+  padding-left: 1.25rem !important;
+  border-left: 1px solid var(--mb-border);
+  color: var(--mb-heading);
+  font-family: var(--mb-display-font);
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.md-typeset .term-contrast__code code {
+  align-self: flex-start;
+  padding: 0;
+  background: none;
+  color: var(--mb-muted);
+  font-size: 1.75rem;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+.md-typeset .term-contrast__label {
+  color: var(--mb-muted);
+  font-family: var(--md-text-font-family, inherit);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.md-typeset .term-contrast figcaption,
+.md-typeset .pull-quote figcaption {
+  max-width: none;
+  margin: 0.6rem 0 0;
+  color: var(--mb-muted);
+  font-size: 0.75rem;
+  font-style: normal;
+  text-align: left;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .term-contrast__pair {
+    grid-template-columns: 1fr;
+  }
+
+  .md-typeset .term-contrast__words {
+    padding-left: 0 !important;
+    border-left: 0;
+    border-top: 1px solid var(--mb-border);
+  }
+
+  .md-typeset .term-contrast__words,
+  .md-typeset .term-contrast__code code {
+    font-size: 1.45rem;
+  }
+}
+
+/* A pull quote: display type with a short burnt orange rule above. */
+.md-typeset .pull-quote {
+  display: block;
+  margin: 2.5rem 0;
+}
+
+.md-typeset .pull-quote::before {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-bottom: 1rem;
+  background-color: var(--mb-indicator);
+}
+
+[dir] .md-typeset .pull-quote blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--mb-heading);
+}
+
+.md-typeset .pull-quote blockquote p {
+  margin: 0;
+  font-family: var(--mb-display-font);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.md-typeset .pull-quote blockquote p {
+  text-indent: -0.4em;
+}
+
+.md-typeset .pull-quote blockquote p::before {
+  content: "\201C";
+}
+
+.md-typeset .pull-quote blockquote p::after {
+  content: "\201D";
+}
+
+/* A dated timeline on a rail, oldest first. */
+[dir] .md-typeset .timeline > ul {
+  position: relative;
+  list-style: none;
+  margin: 1.5rem 0 2rem;
+  padding: 0 0 0 1.75rem;
+}
+
+.md-typeset .timeline > ul > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 1rem;
+  bottom: -1.7rem;
+  left: -1.45rem;
+  width: 2px;
+  background-color: var(--mb-border);
+}
+
+[dir] .md-typeset .timeline > ul > li {
+  position: relative;
+  margin: 0 0 1.4rem;
+}
+
+.md-typeset .timeline > ul > li::before {
+  content: "";
+  position: absolute;
+  top: 0.3rem;
+  left: -1.75rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  box-sizing: border-box;
+  border: 2px solid var(--mb-indicator);
+  border-radius: 50%;
+  background-color: var(--mb-paper);
+}
+
+.md-typeset .timeline > ul > li:last-child::before {
+  background-color: var(--mb-indicator);
+}
+
+.md-typeset .timeline time {
+  display: block;
+  margin-bottom: 0.15rem;
+  color: var(--mb-brown);
+  font-family: var(--mb-display-font);
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+
+/* A numbered list of reasons with display numerals. */
+[dir] .md-typeset .reason-list > ol {
+  list-style: none;
+  counter-reset: reason;
+  margin: 1.25rem 0 2rem;
+  padding: 0;
+}
+
+[dir] .md-typeset .reason-list > ol > li {
+  position: relative;
+  counter-increment: reason;
+  margin: 0 0 1.25rem;
+  padding-left: 2.75rem;
+}
+
+.md-typeset .reason-list > ol > li::before {
+  content: counter(reason);
+  position: absolute;
+  top: -0.35rem;
+  left: 0;
+  color: var(--mb-indicator);
+  font-family: var(--mb-display-font);
+  font-size: 1.9rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+/* Screenshot figures that pair what was typed with what the system did. */
+.md-typeset .autosuggest {
+  display: block;
+  margin: 2rem 0 0.9rem;
+  padding: 0.75rem;
+  border: 1px solid var(--mb-border);
+  background-color: var(--mb-surface);
+}
+
+.md-typeset .autosuggest a:has(img) {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.md-typeset .autosuggest img {
+  display: block;
+  margin: 0;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--mb-border);
+}
+
+.md-typeset .autosuggest figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.75rem;
+  max-width: none;
+  margin: 0.7rem 0 0;
+  color: var(--mb-ink);
+  font-size: 0.8rem;
+  font-style: normal;
+  text-align: left;
+}
+
+.md-typeset .autosuggest__typed,
+.md-typeset .autosuggest__suggested {
+  display: block;
+}
+
+.md-typeset .autosuggest__label,
+.md-typeset .autosuggest figcaption :is(kbd, code) {
+  margin-right: 0.4em;
+}
+
+.md-typeset .autosuggest__label {
+  color: var(--mb-muted);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.md-typeset .autosuggest kbd {
+  padding: 0.05em 0.45em;
+  border: 1px solid var(--mb-border);
+  border-bottom-width: 2px;
+  border-radius: 3px;
+  background-color: var(--mb-paper);
+  box-shadow: none;
+  color: var(--mb-ink);
+  font-size: 0.8rem;
+}
+
+.md-typeset .autosuggest code {
+  background-color: var(--mb-paper);
+}
+
+/* Where a post was first published, with a link to the discussion. */
+.md-typeset .source-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin: 3rem 0 1rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--mb-border);
+  background-color: var(--mb-surface);
+}
+
+.md-typeset .source-note p {
+  flex: 1 1 18rem;
+  margin: 0;
+  color: var(--mb-muted);
+  font-size: 0.8rem;
+}
+
+.md-typeset .source-note p:has(.md-button) {
+  flex: 0 0 auto;
+}
+
+.md-typeset .source-note .md-button {
+  margin: 0;
+}

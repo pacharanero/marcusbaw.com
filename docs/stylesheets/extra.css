@@ -674,9 +674,8 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
   line-height: inherit;
 }
 
-/* A bold lead-in at the start of a list item reads as a run-in heading. */
-.md-typeset :is(.point-list, .timeline, .reason-list) li > strong:first-child,
-.md-typeset :is(.point-list, .timeline, .reason-list) li > p:first-child > strong:first-child {
+/* In a point list, each item's bold lead-in reads as a run-in heading. */
+.md-typeset .point-list li > p:first-child > strong:first-child {
   color: var(--mb-heading);
 }
 

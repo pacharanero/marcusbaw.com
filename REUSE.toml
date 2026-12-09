@@ -37,6 +37,15 @@ precedence = "override"
 SPDX-FileCopyrightText = "Marcus Baw; guests and third-party material shown belong to their owners"
 SPDX-License-Identifier = "LicenseRef-Slides"
 
+# The Clinicians That Code "verified builder" badge, a copy of
+# https://cliniciansthatcode.com/badge/verified.svg served locally so the home
+# page makes no third-party request. It belongs to Clinicians That Code.
+[[annotations]]
+path = "docs/assets/badges/clinicians-that-code-verified.svg"
+precedence = "override"
+SPDX-FileCopyrightText = "Clinicians That Code (https://cliniciansthatcode.com)"
+SPDX-License-Identifier = "LicenseRef-Slides"
+
 # Oswald, self-hosted. The font files come from @fontsource-variable/oswald
 # 5.3.0; OFL.txt beside them is the upstream licence notice.
 [[annotations]]

@@ -9,7 +9,9 @@
   The introduction's copy lives in the `intro:` front matter of docs/index.md,
   so it can be edited without touching this template. Action links are site
   paths such as `cv/`, not Markdown paths: front matter is not rewritten the
-  way links in the page body are. s/linkcheck catches a wrong one.
+  way links in the page body are. s/linkcheck catches a wrong one. Optional
+  `badges` are images served from this site (no third-party requests), each
+  linking to the listing that awards it.
 -#}
 {% extends "main.html" %}
 
@@ -35,6 +37,13 @@
               <a href="{{ action.link | url }}" class="md-button{% if loop.first %} md-button--primary{% endif %}">{{ action.label }}</a>
             {% endfor %}
           </div>
+          {% if intro.badges %}
+            <ul class="mb-intro__badges">
+              {% for badge in intro.badges %}
+                <li><a href="{{ badge.link }}"><img src="{{ badge.image | url }}" alt="{{ badge.alt | e }}" width="{{ badge.width }}" height="{{ badge.height }}"></a></li>
+              {% endfor %}
+            </ul>
+          {% endif %}
         </div>
       </div>
     </div>

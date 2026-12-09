@@ -15,6 +15,12 @@ intro:
       link: presentations/
     - label: CV
       link: cv/
+  badges:
+    - image: assets/badges/clinicians-that-code-verified.svg
+      alt: "clinicians that code: verified builder"
+      link: https://cliniciansthatcode.com/directory/#p-marcus-baw
+      width: 260
+      height: 28
 ---
 
 # Marcus Baw

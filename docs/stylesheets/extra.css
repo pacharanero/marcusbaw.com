@@ -378,6 +378,27 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
   margin: 0;
 }
 
+/* Directory badges under the buttons, at their own size. */
+.mb-intro__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mb-intro__badges a {
+  display: block;
+  line-height: 0;
+}
+
+.mb-intro__badges img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
 /* The intro's buttons sit outside .md-typeset, so restate the button look. */
 [data-md-color-scheme] .mb-intro .md-button {
   min-height: 44px;

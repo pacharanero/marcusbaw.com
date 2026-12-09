@@ -45,7 +45,7 @@ EMOJI = {"left_speech_bubble": "🗨️", "smile": "🙂", "slight_smile": "🙂
          "+1": "👍", "thumbsup": "👍", "tada": "🎉", "rofl": "🤣", "joy": "😂", "thinking": "🤔",
          "heart": "❤️", "rocket": "🚀", "warning": "⚠️", "white_check_mark": "✅", "x": "❌"}
 FENCE = re.compile(r"^(\s*)(```|~~~)")
-BARE_URL = re.compile(r"(?<![(<\[\"'=])\bhttps?://[^\s<>()\]\[\"']+[^\s<>()\]\[\"'.,;:!?]")
+BARE_URL = re.compile(r"(?<![(<\[\"'=])\bhttps?://[^\s<>()\]\[\"'*]+[^\s<>()\]\[\"'.,;:!?*_~]")
 
 
 def get(url):

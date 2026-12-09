@@ -866,6 +866,55 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
   letter-spacing: 0.02em;
 }
 
+/* The same rail and dots on a run of dated sections, oldest first, where
+   each event is a heading with prose under it (a post's dated updates, or a
+   history told year by year). The top heading level inside gets the dots;
+   the last is filled. The rail runs from the first dot to the end of the
+   block, alongside the last event's text. */
+.md-typeset .timeline-sections {
+  position: relative;
+  margin: 1.5rem 0 2rem;
+  padding-left: 1.75rem;
+}
+
+.md-typeset .timeline-sections::before {
+  content: "";
+  position: absolute;
+  top: 0.75rem;
+  bottom: 0.25rem;
+  left: 0.3rem;
+  width: 2px;
+  background-color: var(--mb-border);
+}
+
+.md-typeset .timeline-sections > :first-child {
+  margin-top: 0;
+}
+
+.md-typeset .timeline-sections > h2,
+.md-typeset .timeline-sections:not(:has(> h2)) > h3 {
+  position: relative;
+}
+
+.md-typeset .timeline-sections > h2::before,
+.md-typeset .timeline-sections:not(:has(> h2)) > h3::before {
+  content: "";
+  position: absolute;
+  top: calc(0.65em - 0.35rem);
+  left: -1.75rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  box-sizing: border-box;
+  border: 2px solid var(--mb-indicator);
+  border-radius: 50%;
+  background-color: var(--mb-paper);
+}
+
+.md-typeset .timeline-sections > h2:last-of-type::before,
+.md-typeset .timeline-sections:not(:has(> h2)) > h3:last-of-type::before {
+  background-color: var(--mb-indicator);
+}
+
 /* A numbered list of reasons with display numerals. */
 [dir] .md-typeset .reason-list > ol {
   list-style: none;

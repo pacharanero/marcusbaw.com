@@ -129,6 +129,8 @@ As I asked earlier in this article, I ask again, how do those clinicians justify
 
 This article is a development of my original talk ‘Open Source Is The Only Way For Medicine’ — [the slides for which are (openly) available here](https://pacharanero.github.io/opensourceistheonlyway/#/) ([source code](https://github.com/pacharanero/opensourceistheonlyway))
 
+<div class="timeline-sections" markdown>
+
 ## Update, 16 January 2020
 
 I’m pleased to announce that this article has been used as the base for an adaptation into a French article by the erudite [Dr Adrien Parrot](https://fr.linkedin.com/in/adrien-parrot-doc?trk=author_mini-profile_title) and the text is available here for the Francophone world to enjoy!
@@ -150,3 +152,5 @@ Here are the PDF and ODP slides for Open Source Is The Only Way For Medicine: Co
 [#OSITOWFM  COPYRIGHT EDITION.pdf](open-source-is-the-only-way-for-medicine/sfoTBEwcZZW2neuRddZwIRF0nCQ.pdf) (1.5 MB)
 
 [#OSITOWFM  COPYRIGHT EDITION.odp](open-source-is-the-only-way-for-medicine/h0QBPzsfe0OxmPfK3DbZgnKrELX.odp) (2.7 MB)
+
+</div>

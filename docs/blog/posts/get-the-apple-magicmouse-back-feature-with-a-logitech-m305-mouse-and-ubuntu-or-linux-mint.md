@@ -41,6 +41,8 @@ It worked almost suspiciously well, making me wonder what it’s broken…. But 
 
 And I put an entry in Startup Applications so it should start automatically when the machine boots up. This also seems to work.
 
+<div class="timeline-sections" markdown>
+
 ## Update February 2016
 
 I switched to Google Chrome after 10 years of using Firefox, as recent updates (FF43-45 on Linux) have been REALLY slow. The `imwheel` hack also works on Chrome:
@@ -87,3 +89,5 @@ None,Right,Alt_L|Right
 None,Left,Alt_L|Left
 None,Right,Alt_L|Right
 ```
+
+</div>

@@ -105,6 +105,8 @@ If this idea resonates with you and you want to talk about it more, either comme
 #### First published on Medium, December 2020
 <https://marcus-baw.medium.com/royal-colleges-3-0-best-practice-as-code-7065bce821a7>
 
+<div class="timeline-sections" markdown>
+
 ## Update, 4 March 2025
 
 ### Video from presentation at HTN
@@ -122,3 +124,5 @@ Here's a PDF and ODP version of the 2022 'Rewired' Royal Colleges 3.0 presentati
 
 - PDF: on the [Royal Colleges 3.0 talk page](../../presentations/2022/rewired-rc3-rcpchdgc.md)
 - [Royal Colleges 3.0.odp](royal-colleges-3-0-best-practice-as-code/5aWvaOFLvQ7kY445vjiq4j8HMdq.odp) (2.1 MB)
+
+</div>

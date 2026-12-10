@@ -34,7 +34,7 @@ The source material is in the presentations workspace, Marcus's local cloud-sync
 
 | Workspace folder | Talk | Date | Event | Format | Current home | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| `2026-digital-pews-pcht2026` | Open Source Is The ONLY Way You'll Get Digital PEWS Charts Everywhere! | 2026-12-03 | RCPCH Paediatric Clinical Health Technology conference (PCHT 2026), Sheffield | Marp | Deck repo `ohtf/pcht2026`, live at <https://ohtf.github.io/pcht2026/> | OHTF-owned; stays there. PDF exists. Chart is pre-alpha; data synthetic. |
+| `2026-digital-pews-pcht2026` | Open Source Is The ONLY Way You'll Get Digital PEWS Charts Everywhere! | 2026-12-03 | RCPCH Paediatric Clinical Health Technology conference (PCHT 2026), Sheffield | Marp | <https://slides.marcusbaw.com/2026-digital-pews-pcht2026/> | Imported from `ohtf/pcht2026`; [OHTF copy](https://ohtf.github.io/pcht2026/) stays online. PDF exists. Chart is pre-alpha; data synthetic. |
 | `2026-gitehr` | GitEHR pitch deck | 2026, unknown | Not a talk at a public event | Reveal.js, unpinned CDN, rebuilt from the original PDF; original in Google Slides | Local only, no repo | Not public (Q4). Not on the site. |
 | `2026-presentations/2026.02.24-nhs-data-centres.html` | NHS data centres | 2026-02-24 | Unknown | Single-file Reveal.js 5 | Local only, no repo | Never delivered (Q5), so not a talk. Not on the site. |
 | `2026-sct-walkthrough` | sct - SNOMED CT walkthrough | 2026, folder dated June | Unknown | Reveal.js 5.1.0 with Chart.js | Local only, no repo | Never delivered (Q5), so not a talk. Not on the site. |

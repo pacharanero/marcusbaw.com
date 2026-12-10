@@ -116,7 +116,7 @@ plugins:
       redirect_maps:
         # Short URLs for talks. They open the deck itself (spec/site.md,
         # Short URLs). Check new names against the reserved list there.
-        pews.md: https://ohtf.github.io/pcht2026/
+        pews.md: https://slides.marcusbaw.com/2026-digital-pews-pcht2026/
         # Convenience addresses for Marcus's other sites (spec/site.md,
         # Marcus's other sites).
         recipes.md: https://pacharanero.github.io/recipes/

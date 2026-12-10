@@ -110,7 +110,7 @@ Every talk page has, in this order: title; date, event and location; a one-parag
 
 Decision (Q25, 8 December 2026): Marcus's own web decks live in `pacharanero/presentations` and publish at `https://slides.marcusbaw.com/<year>-<slug>/`, where `<slug>` is the talk page's slug. Its specification owns the deck inventory and legacy redirects. This site owns the talk pages and PDFs, not the web decks.
 
-Organisation-owned decks, including `ohtf/pcht2026`, and Google Slides stay on their existing hosts. A deck that exists only in the presentations workspace cannot be linked until it has a public home. Apply the deck repository's presentation conventions when publishing or updating Marcus's decks.
+Selected OHTF decks, starting with the PCHT 2026 Digital PEWS talk, can be imported into `pacharanero/presentations`. The talk page and short URL then use the imported copy, and the original OHTF URL stays online. RCPCH-owned decks and Google Slides stay on their existing hosts. A deck that exists only in the presentations workspace cannot be linked until it has a public home.
 
 ### PDFs of decks
 

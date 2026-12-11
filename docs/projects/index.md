@@ -111,6 +111,19 @@ A Discourse forum I set up as the RCGP's immediate response to the COVID-19 pand
 
 A volunteer project to build an open-source desktop operating system for the NHS, as an alternative to costly and hard-to-upgrade Windows desktops.
 
+<div class="timeline" markdown>
+
+- <time datetime="2017-04-25">25 April 2017</time>
+  [Welcome to NHSbuntu!](https://openhealthhub.org/t/welcome-to-nhsbuntu/908) The team launched the project publicly after presenting it at the South West CIO Forum.
+
+- <time datetime="2017-09-29">29 September 2017</time>
+  [NHSbuntu name change](../blog/posts/nhsbuntu-name-change.md). The Department of Health told the team to stop using the NHSbuntu name. They proposed NHoS instead.
+
+- <time datetime="2018-01-17">17 January 2018</time>
+  [NHoS closedown - the final straw](../blog/posts/nhos-closedown-the-final-straw.md). After a second letter, the volunteers shelved the project rather than rebrand again.
+
+</div>
+
 Talks: [Red Hat, Bristol](../presentations/2017/nhsbuntu-redhat-bristol.md), [Summer School](../presentations/2017/nhsbuntu-summer-school.md) and [Red Hat, Leeds](../presentations/2017/nhos-redhat-leeds.md) (all 2017)
 
 ### Clinical Software Usability Survey

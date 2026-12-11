@@ -146,7 +146,7 @@ This is not adopted. It would move every `pacharanero` project Pages site, inclu
 - Name, the one-line description from the CV ("Clinical informatician, clinical safety officer and software developer"), and a photo stored in this repo (not loaded from Gravatar).
 - Two or three short paragraphs drawn from the CV profile.
 - A "Recent" list of the latest talks and, once there are new ones, posts.
-- The photo is the black and white headshot also used on the OHTF Advisers page (`docs/assets/marcus-baw.jpg`), pending Marcus's confirmation in Q13.
+- Keep the black and white headshot also used on the OHTF Advisers page (`docs/assets/marcus-baw.jpg`) on the home page and in social previews (Q13, confirmed 11 December 2026).
 - Links to the site's own sections (CV, Presentations, Blog), then two link groups, decided in Q7:
   - **Profiles:** GitHub ([`pacharanero`](https://github.com/pacharanero)), LinkedIn ([`marcusbaw`](https://www.linkedin.com/in/marcusbaw/), not the old `marcus-baw-74418118b` URL in the Hugo config), Bluesky ([`@marcusbaw.com`](https://bsky.app/profile/marcusbaw.com)), Mastodon ([`@marcusbaw@mastodon.social`](https://mastodon.social/@marcusbaw), no longer `hachyderm.io`) and X ([`@marcus_baw`](https://x.com/marcus_baw)), plus email (`marcus@marcusbaw.com`).
   - **Organisations Marcus founded or runs:** Open Health Technology Foundation ([openhealthtechnology.org](https://openhealthtechnology.org/)), Koloki Ltd ([koloki.co](https://koloki.co/)) and Baw Medical ([bawmedical.co.uk](https://bawmedical.co.uk/)). Each gets a one-line description of Marcus's role.

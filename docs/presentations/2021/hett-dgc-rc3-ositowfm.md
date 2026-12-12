@@ -25,4 +25,5 @@ Unblocking health tech one API at a time: the RCPCH Digital Growth Charts, why o
 </div>
 
 - Slides as PDF: [download](hett-dgc-rc3-ositowfm.pdf)
+- [Second deck: Royal Colleges 3.0 and the Growth Charts API (PDF, 22 slides)](hett-dgc-rc3-apis.pdf). Covers how APIs work, with Alexa and Uber as examples, and how the RCPCH planned to sustain the Growth Charts API. This copy omits three slides with clinical charts and the original closing slide.
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2021-hett-dgc-rc3-ositowfm)

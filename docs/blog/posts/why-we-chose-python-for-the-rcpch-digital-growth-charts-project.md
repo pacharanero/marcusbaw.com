@@ -33,7 +33,7 @@ So I didn’t want to use is a language that has a very high initial learning cu
 
 Python is one of those great languages where you can open the command line type ‘python’, and you’re using Python.
 
-They teach Python in my children’s high school, which I think is that is a good sign in terms of accessibility — if school children can learn this as their first language, then that’s a great thing.
+They teach Python in my children’s high school, which I think is that is a good sign in terms of accessibility - if school children can learn this as their first language, then that’s a great thing.
 
 A few years back I’d used a lot of Python with Open Health Care UK and their platforms built with the (Django-based) Opal framework, so I knew enough Python to quite like it. Not as much as Ruby though… 😉
 
@@ -51,6 +51,6 @@ Although a lot of the calculations are statistical, we needed a language which h
 
 Prof. Tim Cole, who designed modern UK growth charts back in the 1990s is chief tester, and he used R to generate fictional children and measurements with known centiles and SDS scores, and we would then throw these at the API and compare the results till be got perfect accuracy.
 
-Of course, the design of our API means that our future work doesn’t necessarily have to be in the same language. And users of the API don’t need to care at all what it is written in — they use their preferred language to access accurate growth chart data via the REST API.
+Of course, the design of our API means that our future work doesn’t necessarily have to be in the same language. And users of the API don’t need to care at all what it is written in - they use their preferred language to access accurate growth chart data via the REST API.
 
 We’d love to have feedback on this idea and hear your views on this choice. I’d love to know what other technologies we could have used, maybe when we’re on 2.0 we’ll give them a try!

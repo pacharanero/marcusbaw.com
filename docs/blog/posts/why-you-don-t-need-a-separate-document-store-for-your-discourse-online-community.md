@@ -22,7 +22,7 @@ Yes, you might argue that we should really be moving away from uploading documen
 
 What the users *think* they want is a cloud based ‘directory structure’ into which the community can upload their useful shareable documents. In my communities this is often professional shareable resources like job descriptions for roles, clinical safety cases for health tech, internal policy documents, and standards definitions.
 
-Having had a great deal of experience with this kind of file storage user request while running *Discourse-as-a-Service* for numerous professional communities in healthcare technology and related fields — **I’m going to tell you now why I don’t think you need it.**
+Having had a great deal of experience with this kind of file storage user request while running *Discourse-as-a-Service* for numerous professional communities in healthcare technology and related fields - **I’m going to tell you now why I don’t think you need it.**
 
 > ![Industry standard naming conventions for confusing and chaotic shared document stores (official, final, final v7.7)](why-you-don-t-need-a-separate-document-store-for-your-discourse-online-community/edxuG9bjBUfTDbizJ5ziQkDkui0.png)
 > <small>Industry standard naming conventions for confusing and chaotic shared document stores (official, final, final v7.7)</small>
@@ -33,9 +33,9 @@ The Tragedy of the Commons is a phenomenon with which people who run communities
 
 And this is exactly what happens with shared file-store platforms. Whilst there is often an initial fervour and lots of initial engagement in uploading new files and sharing, and lots of excitement about the information that’s available to everybody, this wanes after a time and, after a period of three to six months (YMMV), you’ll find that what’s left in your file store is total chaos.
 
-Nobody knows who the files belong to, how old they are, or if they’re still current. Because of this, even if you do want to ‘tidy up’ the file store — few people quite have the courage to delete anything, because it could be something that somebody still needs. Even with active curation of the store, it’s nigh-on impossible for the curators to keep a tidy and usable repository.
+Nobody knows who the files belong to, how old they are, or if they’re still current. Because of this, even if you do want to ‘tidy up’ the file store - few people quite have the courage to delete anything, because it could be something that somebody still needs. Even with active curation of the store, it’s nigh-on impossible for the curators to keep a tidy and usable repository.
 
-You’ll find that the files are usually not versioned and there’s not always any indication of the owner of the file. Consequently, what you end up with is a jumble of files with random naming schemes (if there is a discernible naming pattern at all), making it impossible after a while to find anything — even if your site has good search.
+You’ll find that the files are usually not versioned and there’s not always any indication of the owner of the file. Consequently, what you end up with is a jumble of files with random naming schemes (if there is a discernible naming pattern at all), making it impossible after a while to find anything - even if your site has good search.
 
 ### Experience with Discourse and Alfresco
 
@@ -59,6 +59,6 @@ And so it’s much easier to keep track of what is current. What is old. What is
 
 **And so, actually, this is the solution to the problem. You don’t need a separate file storage system. You just need to educate your community to use their Discourse discussion platform for this.**
 
-In Discourse, the content starts to form its own kind of self-curating ‘library of useful stuff’. Something that was uploaded by somebody in a thread that six years old, is probably likely to have been superseded or outdated by now. So it kind of keeps itself tidy. Text searching on the title of the document will still work, just as it would have done in the file-store paradigm, but additionally you have so much else that the search can hit — the context and discussion around the document aids discoverability of the documents.
+In Discourse, the content starts to form its own kind of self-curating ‘library of useful stuff’. Something that was uploaded by somebody in a thread that six years old, is probably likely to have been superseded or outdated by now. So it kind of keeps itself tidy. Text searching on the title of the document will still work, just as it would have done in the file-store paradigm, but additionally you have so much else that the search can hit - the context and discussion around the document aids discoverability of the documents.
 
 And so in short, if your community is asking for a file store, the actual answer is they don’t need one. But as a good community manager, you **do** need to explain to them **why** they don’t need one, what will inevitably happen if they DO use one, and make the strong case for using Discourse as your document store. As ever, bringing your community along with you is the key to doing it well.

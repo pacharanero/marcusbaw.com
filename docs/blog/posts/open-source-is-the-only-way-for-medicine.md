@@ -18,7 +18,7 @@ I believe that closed-source, proprietary clinical software is fundamentally une
 
 When developing healthcare software it is important to recognise the additional ethical dimension that medicine brings with it. Medicine affects all human life in such profound ways that we need to consider the moral dimensions of its technological developments in a completely different way to that of other industries:
 
-In other areas of human endeavour, for example, there is usually more choice available to the consumer — including, often, the choice to **opt out** of use of that technology. **People cannot ‘choose’ not to need healthcare.**
+In other areas of human endeavour, for example, there is usually more choice available to the consumer - including, often, the choice to **opt out** of use of that technology. **People cannot ‘choose’ not to need healthcare.**
 
 Further, the consequences to an individual of being denied access to the best available treatment may well include physical harm, early death, unnecessary pain, avoidable disability, and many other unpleasant and potentially permanent disadvantages.
 
@@ -32,9 +32,9 @@ Looking to the future, we’re promised that ‘just around the corner’ (I’m
 
 But, with these closed-source proprietary systems, there’s no way to independently test their claims, there’s no scientific process, and the need for proper clinical peer review has been completely over-ridden by the wish of the company to make profit.
 
-**As software and technology have become more and more part of medicine itself — neither distinguishable or separable from the practice of medicine — we must consider that these software artefacts now have to become part of the corpus of medical knowledge** **, and thus there is an ethical duty to share these technological artefacts openly, as Open Source software and Open Hardware, in order for the maximum benefit to humankind.**
+**As software and technology have become more and more part of medicine itself - neither distinguishable or separable from the practice of medicine - we must consider that these software artefacts now have to become part of the corpus of medical knowledge** **, and thus there is an ethical duty to share these technological artefacts openly, as Open Source software and Open Hardware, in order for the maximum benefit to humankind.**
 
-Increasingly, software is being developed which — through whatever mechanism such as reducing error, improving clinician information presentation, decision support etc — has the *inherent capability to reduce suffering and save lives* , and in such circumstances it is **unethical and immoral** not to be able to openly share such innovation with the world. The model of open-source software provides a clear platform for such sharing.
+Increasingly, software is being developed which - through whatever mechanism such as reducing error, improving clinician information presentation, decision support etc - has the *inherent capability to reduce suffering and save lives* , and in such circumstances it is **unethical and immoral** not to be able to openly share such innovation with the world. The model of open-source software provides a clear platform for such sharing.
 
 Indeed it is hard to imagine how clinicians involved in healthcare innovation could argue against the open-sourcing of this work without it coming into conflict with their responsibilities as a medical professional. If you are a clinician involved in software development, let me ask you: how *are* you justifying the restriction of that intellectual property to only those patients who can pay?
 
@@ -42,13 +42,13 @@ Indeed it is hard to imagine how clinicians involved in healthcare innovation co
 
 Medicine has historically always been an ‘open-source’ profession, even before the term open-source came into being. As an ancient profession, doctors have had ample opportunity over the millennia to experience the dangers of quackery, alchemy, and witchcraft which are the unavoidable sequelae of a lack of open sharing and open peer-review of developments in medicine.
 
-The earliest medical pledge, the Hippocratic Oath, contains in its [second paragraph](https://github.com/pacharanero/opensourceistheonlyway/blob/gh-pages/HIPPOCRATIC_OATH.md#hipp2) a clear knowledge-sharing commitment — to teach the next generation of doctors ‘without fee or indenture’ (although it stops short of recommending *openly* sharing the secrets of the medical arts such as sharing with non-doctors)
+The earliest medical pledge, the Hippocratic Oath, contains in its [second paragraph](https://github.com/pacharanero/opensourceistheonlyway/blob/gh-pages/HIPPOCRATIC_OATH.md#hipp2) a clear knowledge-sharing commitment - to teach the next generation of doctors ‘without fee or indenture’ (although it stops short of recommending *openly* sharing the secrets of the medical arts such as sharing with non-doctors)
 
 The [Declaration of Geneva](https://github.com/pacharanero/opensourceistheonlyway/blob/gh-pages/DECLARATION_OF_GENEVA.md#10), which is the internationally-ratified successor to the Hippocratic Oath, makes this knowledge-sharing responsibility even clearer:
 
-> ‘I will share my medical knowledge for the benefit of the patient and the advancement of healthcare’. — Declaration of Geneva
+> ‘I will share my medical knowledge for the benefit of the patient and the advancement of healthcare’. - Declaration of Geneva
 
-So it’s clear in historical precedent that medical professionals have a duty to share medical knowledge with their peers (I’m including all clinicians under this ethical umbrella — even ones who do not take the Declaration of Geneva or the Hippocratic Oath)
+So it’s clear in historical precedent that medical professionals have a duty to share medical knowledge with their peers (I’m including all clinicians under this ethical umbrella - even ones who do not take the Declaration of Geneva or the Hippocratic Oath)
 
 ## Closed Source subverts the Scientific Process
 
@@ -66,7 +66,7 @@ Let’s try a thought experiment. If I was to announce that I had developed a ne
 
 Using closed-source software subverts the scientific process by preventing researchers from fully inspecting the intervention they are trying to study.
 
-Medicine nowadays is a relatively conservative profession, deliberately slow to jump onto the latest exciting technological trend, for very good reasons — much of the harms of the latest tech is not immediately apparent, and may take decades to be obvious. After radiation was discovered in the early 20th century, an incredible array of quack cures sprang up — [radium and radon as a general tonic](https://en.wikipedia.org/wiki/History_of_radiation_therapy#Commercialization,_quackery,_and_the_end_of_an_era_(1915%E2%80%931935)), X-rays to treat TB — only for the appalling harms of radiation to become apparent in the decades to come.
+Medicine nowadays is a relatively conservative profession, deliberately slow to jump onto the latest exciting technological trend, for very good reasons - much of the harms of the latest tech is not immediately apparent, and may take decades to be obvious. After radiation was discovered in the early 20th century, an incredible array of quack cures sprang up - [radium and radon as a general tonic](https://en.wikipedia.org/wiki/History_of_radiation_therapy#Commercialization,_quackery,_and_the_end_of_an_era_(1915%E2%80%931935)), X-rays to treat TB - only for the appalling harms of radiation to become apparent in the decades to come.
 
 ![radioactive-toothpaste](open-source-is-the-only-way-for-medicine/lljyBsT4HPt3Qe4bLMGDOJRKAef.jpeg)
 **Radioactive Toothpaste**
@@ -75,7 +75,7 @@ In order for the benefits and harms of a new intervention to become apparent it 
 
 ## So, what happens when medical innovations are kept secret?
 
-History gives us a particularly appalling demonstration of the human consequences of secret medical treatments — the Chamberlen family of obstetricians — [who for around 150 years kept secret](https://en.m.wikipedia.org/wiki/Forceps_in_childbirth#History) their development of obstetric forceps. During the time that the innovation was kept hidden from the rest of the world, it is likely that *hundreds of thousands of mothers and babies died* as a result of the lack of this treatment.
+History gives us a particularly appalling demonstration of the human consequences of secret medical treatments - the Chamberlen family of obstetricians - [who for around 150 years kept secret](https://en.m.wikipedia.org/wiki/Forceps_in_childbirth#History) their development of obstetric forceps. During the time that the innovation was kept hidden from the rest of the world, it is likely that *hundreds of thousands of mothers and babies died* as a result of the lack of this treatment.
 
 Their secret forceps were found by accident hundreds of years later, and it was only then that it was realised how the Chamberlens had been delivering babies, using their proprietary technology, for the exceedingly rich and Europe’s royal families only.
 
@@ -83,11 +83,11 @@ It is because of such precedents that modern healthcare interventions are **requ
 
 ## Open source for quality, safety, and speed.
 
-Sharing knowledge means **reduced duplication of effort** — if knowledge is freely available to me as a clinician I don’t need to use my resources to create it all over again. Instead I can use *my* resources to create *new* knowledge which I can then also share, meaning we all benefit from two interventions rather than one. We all progress faster.
+Sharing knowledge means **reduced duplication of effort** - if knowledge is freely available to me as a clinician I don’t need to use my resources to create it all over again. Instead I can use *my* resources to create *new* knowledge which I can then also share, meaning we all benefit from two interventions rather than one. We all progress faster.
 
 Open publication of medical innovations is the only way to obtain **independent scrutiny of experimental results** , which helps us ensure that assertions of clinical efficacy are supported by evidence. Without this, we simply have to rely on the assertions of the owners of the technology that the intervention is clinically safe and efficacious.
 
-Open publication allows for continuous, iterative development of an existing technology —for example, another team’s refinement of a published surgical technique in order to reduce risks or improve outcomes — but in the case of closed-source, proprietary software this iterative development simply cannot happen. The copyright owners have exclusive control of the direction of development, and indeed whether development happens at all.
+Open publication allows for continuous, iterative development of an existing technology - for example, another team’s refinement of a published surgical technique in order to reduce risks or improve outcomes - but in the case of closed-source, proprietary software this iterative development simply cannot happen. The copyright owners have exclusive control of the direction of development, and indeed whether development happens at all.
 
 ## Public Money, Public Code
 
@@ -107,11 +107,11 @@ Think: If one developed a clinical innovation that *provably* saves lives, then 
 
 By denying it to people who can’t afford it, **forever** , I’m harming those people who can’t access that technological wonder.
 
-“Aha”, you’re about to say, “what about drugs? — the pharma industry denies access to its latest drugs, patents them, charges for them, denies them to those that can’t afford them. And the medical profession goes along with it, even joins in with it!”
+“Aha”, you’re about to say, “what about drugs? - the pharma industry denies access to its latest drugs, patents them, charges for them, denies them to those that can’t afford them. And the medical profession goes along with it, even joins in with it!”
 
-You’d be right — it’s [deeply unethical](https://en.wikipedia.org/wiki/Chemical_patent) — but *even in the pharmaceutical industry* , their limited patent or exclusivity right has a relatively short life, a fixed duration after which the drug becomes generic, and anyone can make it, meaning expensive proprietary drugs become cheap and widely available with a decade or so of their inception. (And as an aside, you probably shouldn’t be using “well the pharmaceutical industry does it” as a defence of a moral standpoint under any circumstances.)
+You’d be right - it’s [deeply unethical](https://en.wikipedia.org/wiki/Chemical_patent) - but *even in the pharmaceutical industry* , their limited patent or exclusivity right has a relatively short life, a fixed duration after which the drug becomes generic, and anyone can make it, meaning expensive proprietary drugs become cheap and widely available with a decade or so of their inception. (And as an aside, you probably shouldn’t be using “well the pharmaceutical industry does it” as a defence of a moral standpoint under any circumstances.)
 
-The pharmaceutical industry has yet to come up with any alternative business models that allow them to ‘recoup’ research and development costs (plus several thousand percent) — without having a period of exclusive production.
+The pharmaceutical industry has yet to come up with any alternative business models that allow them to ‘recoup’ research and development costs (plus several thousand percent) - without having a period of exclusive production.
 
 But in the case of software, we **do** have alternative business models: SaaS (Software as a Service), provision of core services around the free software itself, development of custom functionality, integrations, data migrations, feature plugins, apps, security testing, hosting, warranty provision, user support and much more. There’s plenty of ways to make a perfectly good business around an open source product. And because of the collaborative development, the R&D costs can be shared across a huge open source community, rather than being a burden on a single entity.
 
@@ -121,13 +121,13 @@ With software, replication of the original costs almost nothing, so there’s si
 
 As I make all these assertions about how clinical software should be developed and shared, and very hyperbolically state that who impede open sharing of clinical software may be committing crimes against humanity, I’m also aware that there are some among the medical profession who are complicit in this process of closed-sourcing medicine and developing proprietary clinical interventions.
 
-As I asked earlier in this article, I ask again, how do those clinicians justify their involvement in the closed-source, proprietary software that they are developing? Without independent peer review it’s *impossible* for them to know if they are actually doing good or harm with their intervention, and — if their intervention IS actually doing good — then by keeping the intervention secret they are just as guilty as the Chamberlen family.
+As I asked earlier in this article, I ask again, how do those clinicians justify their involvement in the closed-source, proprietary software that they are developing? Without independent peer review it’s *impossible* for them to know if they are actually doing good or harm with their intervention, and - if their intervention IS actually doing good - then by keeping the intervention secret they are just as guilty as the Chamberlen family.
 
 **I propose that the clinicians and the medical community should actively take steps to prevent the further ‘proprietorization’ of medicine, and going forward we should insist on Open Source software for all of medicine.**
 
-**We must educate other clinicians in open source software, and advocate openness in all areas — open governance, open algorithms, open standards, open data, and open organisations.**
+**We must educate other clinicians in open source software, and advocate openness in all areas - open governance, open algorithms, open standards, open data, and open organisations.**
 
-This article is a development of my original talk ‘Open Source Is The Only Way For Medicine’ — [the slides for which are (openly) available here](https://pacharanero.github.io/opensourceistheonlyway/#/) ([source code](https://github.com/pacharanero/opensourceistheonlyway))
+This article is a development of my original talk ‘Open Source Is The Only Way For Medicine’ - [the slides for which are (openly) available here](https://pacharanero.github.io/opensourceistheonlyway/#/) ([source code](https://github.com/pacharanero/opensourceistheonlyway))
 
 <div class="timeline-sections" markdown>
 

@@ -1,7 +1,7 @@
 ---
 date: 2017-08-03
 slug: using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting
-description: "For a few years now I’ve been using the JavaScript-based, interoperable presentation platform called Reveal.js — the HTML presentation framework"
+description: "For a few years now I’ve been using the JavaScript-based, interoperable presentation platform called Reveal.js - the HTML presentation framework"
 tags:
   - productivity
 forum_topic: 85
@@ -16,7 +16,7 @@ nav_title: "Reveal.js with GitHub Pages (2017)"
 
 ## Reveal.js
 
-For a few years now I’ve been using the JavaScript-based, interoperable presentation platform called [Reveal.js — the HTML presentation framework](http://lab.hakim.se/reveal-js/#/)
+For a few years now I’ve been using the JavaScript-based, interoperable presentation platform called [Reveal.js - the HTML presentation framework](http://lab.hakim.se/reveal-js/#/)
 
 <!-- more -->
 
@@ -31,7 +31,7 @@ I guess I *could* use [Libreoffice Impress](https://www.libreoffice.org/discover
 >In Reveal.js you can style everything easily* and consistently* using CSS/SASS
 ![Morpheus from The Matrix, captioned: What if I told you CSS could do that](using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting/fLRcYMxEzICp0GrSEmdB7Z1bjbI.jpeg)
 
-LibreOffice is also just a PowerPoint clone, meaning it apes a lot of PowerPoint behaviours that I don’t like and don’t need — including the automatic hierarchy of bullet points that has been [criticised for implying semantics that aren’t there](http://www.edwardtufte.com/tufte/powerpoint).
+LibreOffice is also just a PowerPoint clone, meaning it apes a lot of PowerPoint behaviours that I don’t like and don’t need - including the automatic hierarchy of bullet points that has been [criticised for implying semantics that aren’t there](http://www.edwardtufte.com/tufte/powerpoint).
 
 I quite like [Google Slides](https://www.google.co.uk/slides/about/), but when travelling a lot on trains with decidedly wobbly WiFi, there’s just too much activity on the wire to work with Google Docs, and it can seriously hamper productivity. (OK, OK, with Chrome you can work offline and it’s actually usable)
 
@@ -48,7 +48,7 @@ So: I now use **Reveal.js** with a (mostly) **offline** git-based workflow, whic
 
 1. create a new GitHub repo with the name you want the presentation to be known as (other online Git-integrated source control platforms are available)
 2. `git clone` this repo to a suitable local directory, which should create a subdirectory of the same name as your presentation.
-3. Get a blank reveal.js presentation from <https://github.com/hakimel/reveal.js/releases> — this comes with some ‘placeholder’ or demo slides which are all the introduction you need. I have a blank presentation stored locally that includes all the theming I like to use, and has some of my preferences preset. So I just copy and paste the code.
+3. Get a blank reveal.js presentation from <https://github.com/hakimel/reveal.js/releases> - this comes with some ‘placeholder’ or demo slides which are all the introduction you need. I have a blank presentation stored locally that includes all the theming I like to use, and has some of my preferences preset. So I just copy and paste the code.
 4. Start adding content to your slides. The [Reveal.js documentation](https://github.com/hakimel/reveal.js/wiki/Articles-&-Tutorials) is very simple, and very helpful. I won’t duplicate it here.
 5. Make local commits (eg `git commit -am "my commit message"` ) as required. Usually I just work in the master branch, and make commits irresponsibly infrequently. So sue me.
 6. Push to GitHub
@@ -59,10 +59,10 @@ So: I now use **Reveal.js** with a (mostly) **offline** git-based workflow, whic
 
 * All your **content** is in HTML
 * All your **styling** in in CSS/SASS and therefore can be applied consistently to all slides, a subset of slides, or individual elements. Global templates therefore behave more predictably than templates do in LibreOffice (awful) or even Google Slides (better than LO but still not great)
-* **You can present direct from the Internet —**  so there’s no hassle with USB keys and local machines, you just fire up Chrome, hit the URL of your presentation, full-screen it with F11 and get going. [Bit.ly](http://bit.ly) is your friend here — just create a custom bitlink for your presentation at bit.ly/somethingmemorableandpithy
-* **It’s just HTML5, in a browser —** so you can present via [Chromecast](https://www.google.com/chromecast/tv/chromecast/) to basically anything (see my other blog on this)
-* **Your presentations get hosted online for free —** and therefore you don’t need to cosy up with the Military-Industrial-SlideShare-LinkedIN Complex. You don’t need to be *that* SlideShare guy.
-* **Your presentations are natively web-based —** you can easily share URLs of your slides before, during, or after your presentation. Great for tweeting the link at an event. Tweet out that link *during* your presentation!
+* **You can present direct from the Internet -** so there’s no hassle with USB keys and local machines, you just fire up Chrome, hit the URL of your presentation, full-screen it with F11 and get going. [Bit.ly](http://bit.ly) is your friend here - just create a custom bitlink for your presentation at bit.ly/somethingmemorableandpithy
+* **It’s just HTML5, in a browser -** so you can present via [Chromecast](https://www.google.com/chromecast/tv/chromecast/) to basically anything (see my other blog on this)
+* **Your presentations get hosted online for free -** and therefore you don’t need to cosy up with the Military-Industrial-SlideShare-LinkedIN Complex. You don’t need to be *that* SlideShare guy.
+* **Your presentations are natively web-based -** you can easily share URLs of your slides before, during, or after your presentation. Great for tweeting the link at an event. Tweet out that link *during* your presentation!
 * **You can embed a fully-functioning Reveal.js presentation in a web page with an** `<iframe>` **!**
 
 ## Downsides

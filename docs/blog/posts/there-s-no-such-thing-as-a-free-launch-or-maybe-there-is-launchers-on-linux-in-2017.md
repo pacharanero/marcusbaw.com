@@ -11,11 +11,11 @@ nav_title: "Launchers on Linux in 2017"
 # There’s no such thing as a free Launch (or maybe there is)… Launchers on Linux in 2017
 
 ![Albert launcher on Linux Mint, listing matches for the search goo](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/zlSEDBd6GoEMCU60j3lnFRNfKBH.png)
-The winner — Albert Launcher — on Linux Mint 18.2
+The winner - Albert Launcher - on Linux Mint 18.2
 
 > **Confession: I once owned a MacBook Pro.**
 
-There was once a time when I just *had* to try a Mac and see what all the fuss was about. In the end I came back to Linux (yes, really. Long story). But MacOSX left one permanent mark on me — I learned the productivity-enhancing value of **application launchers** like [Spotlight](https://en.wikipedia.org/wiki/Spotlight_(software)) and [Alfred](https://www.alfredapp.com/).
+There was once a time when I just *had* to try a Mac and see what all the fuss was about. In the end I came back to Linux (yes, really. Long story). But MacOSX left one permanent mark on me - I learned the productivity-enhancing value of **application launchers** like [Spotlight](https://en.wikipedia.org/wiki/Spotlight_(software)) and [Alfred](https://www.alfredapp.com/).
 
 <!-- more -->
 
@@ -23,7 +23,7 @@ When I came back to Linux I looked around for a nice-looking, customisable launc
 
 I thought I’d share the results of my hunt for a free launch here. I had some loose criteria for what’s a ‘good’ launcher for NHSbuntu, which I’ve listed at the bottom of the article.
 
-> For those not familiar with launchers — a launcher is a text box which pops up when you use a particular key combination (often Ctrl + Space, Alt + Space, anything that is very quick and easy to execute). You can then type into the text box to launch applications, find files, play music, execute shell commands, search the web, and many other activities. **It keeps your hands on the keyboard** and makes it fast and easy to switch tasks, open new browser searches, and accomplish tasks.
+> For those not familiar with launchers - a launcher is a text box which pops up when you use a particular key combination (often Ctrl + Space, Alt + Space, anything that is very quick and easy to execute). You can then type into the text box to launch applications, find files, play music, execute shell commands, search the web, and many other activities. **It keeps your hands on the keyboard** and makes it fast and easy to switch tasks, open new browser searches, and accomplish tasks.
 
 ![Ulauncher listing LibreOffice applications for the search li](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/9LtaUYjNhMTPyK3VsAkMuyAEHKz.png)
 A launcher (in this case [uLauncher](http://ulauncher.io/))
@@ -41,7 +41,7 @@ Here’s my run-through of the available options for cross-platform launchers on
 
 ## [Zazu](http://zazuapp.org/)
 ![Zazu launcher listing Photoshop, Photos and Photo Booth for the search photo](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/rIQLVuD0eWRPerJkKCxg8DhX6C9.png)
-**Zazu** — a self-confessed Alfred clone, but beautifully done, cross-platform, and incredibly extensible.
+**Zazu** - a self-confessed Alfred clone, but beautifully done, cross-platform, and incredibly extensible.
 
 * **Zazu** is a relatively new entrant, being based on based on the [Electron](https://electron.atom.io/) cross-platform native application framework and is written in Javascript/HTML/CSS. Named after the Rowan Atkinson character from the Lion King, apparently.
 * **Language:** Javascript
@@ -110,16 +110,16 @@ Here’s my run-through of the available options for cross-platform launchers on
 * **Dext** is another cross-platform launcher app that is powered by the [Electron](https://electron.atom.io/) platform (Chromium browser + node.js). There are quite a few of these now and I don’t really have time to review them all here.
 * **Language:** Javascript
 * **Pro** : Visually great, lots of plugins and has its own CLI package manager for adding plugins. Lovely GIF animation of it in use is really illustrative to people who haven’t used a launcher.
-* **Con** : Slow performance (related to the limitations of Electron mainly); Also, it seems to be doing a very similar thing to Zazu and I wondered if they might be able to merge the projects in order to consolidate their user base and develop faster (in the long run), heavy on resources due to Electron, large download size — again due to Electron.
+* **Con** : Slow performance (related to the limitations of Electron mainly); Also, it seems to be doing a very similar thing to Zazu and I wondered if they might be able to merge the projects in order to consolidate their user base and develop faster (in the long run), heavy on resources due to Electron, large download size - again due to Electron.
 * **Suitability for NHoS:** Moderate
 * **License:** MIT
 
 ## What makes a good launcher?
 I’ve made some judgements about the launchers I’ve tried, based on some criteria that I think are important, but I accept that other people’s priorities are going to be different. I invite debate in the comments below.
 
-* **Cross-platform:** NHoS is a Linux-based operating system (available in Ubuntu flavour, RHEL flavour available soon!) — BUT I wanted to ensure that whatever launcher we chose for NHoS had cross-platform availability so that users who are using more than one OS in their work and home lives can use the launcher for everything they do. Cross-platform usually also means a larger user-base, better plugins, and more features.
+* **Cross-platform:** NHoS is a Linux-based operating system (available in Ubuntu flavour, RHEL flavour available soon!) - BUT I wanted to ensure that whatever launcher we chose for NHoS had cross-platform availability so that users who are using more than one OS in their work and home lives can use the launcher for everything they do. Cross-platform usually also means a larger user-base, better plugins, and more features.
 
-* **Extensible:** We are creating an OS for NHS clinical professionals — they might eventually find uses for their launchers that we haven’t even imagined yet — we’d expect a good launcher to allow extensions to be written in some fairly accessible programming language (eg Python, Javascript, Ruby)
+* **Extensible:** We are creating an OS for NHS clinical professionals - they might eventually find uses for their launchers that we haven’t even imagined yet - we’d expect a good launcher to allow extensions to be written in some fairly accessible programming language (eg Python, Javascript, Ruby)
 
 * **Fast:** I can’t recommend an option that is laggy on my *own* machine (a fast laptop) when much of the NHS uses very old and slow machines which we want to speed up by using a lightweight linux.
 

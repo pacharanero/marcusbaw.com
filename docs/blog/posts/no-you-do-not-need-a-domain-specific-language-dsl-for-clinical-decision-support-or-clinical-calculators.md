@@ -11,13 +11,13 @@ nav_title: "No DSL needed for clinical decision support"
 # No, you do not need a Domain Specific Language (DSL) for Clinical Decision Support or Clinical Calculators.
 
 > ![A Swiss Army knife fitted with a full-size machete, an axe, a pipe wrench and a corkscrew](no-you-do-not-need-a-domain-specific-language-dsl-for-clinical-decision-support-or-clinical-calculators/iQQic0kgxLMOr5tS9iZ2MlLA2Lf.jpeg)
-> <small>Image credit — unknown (image [link](https://www.bladeforums.com/threads/useless-knives.1615076/page-5)) — found through searching ‘useless tools’</small>
+> <small>Image credit - unknown (image [link](https://www.bladeforums.com/threads/useless-knives.1615076/page-5)) - found through searching ‘useless tools’</small>
 
 Otherwise known as Computable Biomedical Knowledge artefacts, or perhaps less pompously as Digital Clinical Tools, clinical decision support and clinical calculators *could* be built quite simply using mainstream programming languages. This is what I would regard as positive effort towards solving a problem. Libraries of testable, open source, reusable code, each solving one problem in the huge problem space of medicine.
 
 <!-- more -->
 
-But most of the work that currently exists in this area is actually in developing abstract standards — spending time and effort to **not** solve the problem. Not solving the problem simply kicks the can down the road, expecting other future clinicians to take the time and learn your special bespoke DSL, and write the digital clinical tools.
+But most of the work that currently exists in this area is actually in developing abstract standards - spending time and effort to **not** solve the problem. Not solving the problem simply kicks the can down the road, expecting other future clinicians to take the time and learn your special bespoke DSL, and write the digital clinical tools.
 
 Implementation also becomes a problem, because now ‘someone’ has to write and maintain a runtime which can interpret the DSL information, and execute it in an error-free way.
 
@@ -25,15 +25,15 @@ I thought I’d treat the world to a nice balanced ;-) appraisal of the pros and
 
 ## Reasons TO use a custom DSL
 
-*For non-techs: ‘$LANGUAGE’ below is used in the way placeholder variables are used in code — you can replace it with the name of any language, eg ‘Java’, or ‘Python’*
+*For non-techs: ‘$LANGUAGE’ below is used in the way placeholder variables are used in code - you can replace it with the name of any language, eg ‘Java’, or ‘Python’*
 
 * If you choose *$LANGUAGE* you will never stop having to explain to irate people why you chose that ugly/slow/insert-insult-here language *$LANGUAGE*.
-* “Building a clinical decision support DSL avoids tying the entire project to a single mainstream language” — by simply creating a whole new problem of *tying the entire project to your bespoke language, which nobody else on the planet uses*. Neat. Well done you.
+* “Building a clinical decision support DSL avoids tying the entire project to a single mainstream language” - by simply creating a whole new problem of *tying the entire project to your bespoke language, which nobody else on the planet uses*. Neat. Well done you.
 
 * “It avoids having to teach clinicians to code”. Hello, it’s 2021 and children in primary school are being taught mainstream programming languages without any problems. And clinicians, who can read, understand, and actually make some useful clinical decisions on the basis of 35 pages of NICE guidance, are *probably* intelligent enough to learn some code.
 * Using a DSL for clinical decision support **prevents the mainstream language chosen being PHP**. (This is the *only* valid reason in this list)
 * (In the DSL sales brochure) “multiple implementations of *$SOME_ACADEMIC_DECISION_SUPPORT_DSL* runtime can exist, built in various languages, so users in all languages are equally well catered for”. (Reality) Welcome to your new multilingual maintenance and clinical safety nightmare, population: 1.
-* On the other hand, nobody ever got 17 academic papers, a decade of conference talks, and a professorship for writing some calculators in Python. And nobody got a nice sideline in their private consultancy from implementing clinical calculators in Python. For that you need a really arcane and difficult DSL — ideally one only *you* understand.
+* On the other hand, nobody ever got 17 academic papers, a decade of conference talks, and a professorship for writing some calculators in Python. And nobody got a nice sideline in their private consultancy from implementing clinical calculators in Python. For that you need a really arcane and difficult DSL - ideally one only *you* understand.
 
 ## Reasons TO just write it in a language
 
@@ -49,7 +49,7 @@ I thought I’d treat the world to a nice balanced ;-) appraisal of the pros and
 * *Writing* a DSL is the easy bit. Maintenance of a runtime which interprets the DSL and turns it into something usable is the hard bit, and a problem not to be underestimated. If you just use a mainstream language, you don’t need to build and maintain this.
 * If there is even **one** critical error in the runtime of your DSL interpreter, you can harm thousands of patients. And with a DSL you are going to have to implement a lot of **basic** functionality. Simple conditionals, branching logic… all there for you to implement from scratch and ripe for you to make an error in doing so.
 * The kind of clinicians that would get involved in this type of slightly technical work would learn *whatever language is necessary*. If a clinician can learn to understand *$SOME_ACADEMIC_DECISION_SUPPORT_DSL* then why is it presumed that they cannot learn to understand *$LANGUAGE.*
-* You can leverage *existing* ‘make it easier’ frameworks around existing languages (eg [EduBlocks](https://edublocks.org/) for Python) — just in case your clinicians do end up needing that GUI or visual toolkit for designing digital clinical tools. Again no need to write the whole thing from scratch.
+* You can leverage *existing* ‘make it easier’ frameworks around existing languages (eg [EduBlocks](https://edublocks.org/) for Python) - just in case your clinicians do end up needing that GUI or visual toolkit for designing digital clinical tools. Again no need to write the whole thing from scratch.
 * Existing languages may have useful medical tools already built for things like handling of clinical terminologies (libraries like PyMedTermino), and the shared language can form a nucleus around which a clinical coding community can form. This will never happen with a single-purpose DSL, simply because it is not comprehensive enough.
 
 * If you need the clinical calculator to be technology stack independent there are many strategies to achieve this while still allowing you to use a mainstream programming language. For example, you could use REST as the ‘agnostic’ layer, or transact JSON via stdin/stdout (both of which I’ve used myself)

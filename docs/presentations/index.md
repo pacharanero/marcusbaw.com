@@ -118,7 +118,7 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 - [NHS Hack Day briefing and introduction](2017/summer-schools-nhs-hack-day-briefing.md)
   <span class="talk-meta">12 April 2017 · Summer Schools · slides not online yet</span>
 - [Why are health apps so hard?](2017/why-are-health-apps-so-hard.md)
-  <span class="talk-meta">2017 · NHS Digital</span>
+  <span class="talk-meta">2017 · NHS Digital · recording</span>
 - [Open source is the only way for medicine](2017/ositowfm-nhs-digital-hackweek.md)
   <span class="talk-meta">2017 · NHS Digital hack week · slides not online yet · recording</span>
 - [NHSbuntu: an operating system for the NHS](2017/nhsbuntu-summer-school.md)

@@ -11,23 +11,18 @@
 #   s/retire-forum-topic --state listed --section cv
 #                                           include topics not yet migrated
 #                                           (for the Drop rows)
+#   s/retire-forum-topic --state retired 69  check a legacy redirect; read-only
 #   s/retire-forum-topic ... --apply        do it
 #
-# A dry run needs no credentials and changes nothing. For each topic it reads
-# the row in spec/forum-migration.md, checks the topic still exists on the
-# forum, re-checks for posts by anyone other than Marcus, checks the
-# Redirect page is live on marcusbaw.com (and its #anchor exists), and lists
-# the permalinks it would create.
+# A dry run needs no credentials and changes nothing. It checks the target
+# page and anchor and, for a retired topic, the signed-out redirect.
 #
-# --apply makes its changes through the dsc Discourse CLI (koloki-co/dsc,
-# 0.26 or later for `dsc permalink`), using the forum named `bawmedical` in
-# dsc's own configuration, so no API key passes through this script (Q18).
-# Set DSC to use a dsc binary other than the one on PATH. For each topic that
-# passed its checks it creates the permalinks first, then deletes the topic,
-# or, if anyone else has posted in it, closes it and puts a one-line pointer
-# at the top instead. It then marks the row `retired`. Python rather than
-# Bash because it reads JSON and edits a Markdown table; standard library
-# only.
+# --apply needs Marcus's approval for the batch. It uses dsc, configured with
+# the forum named `bawmedical`, to archive the original thread locally and
+# replace its first post without deleting the topic. Multiple posts by Marcus
+# need manual review so none are left as duplicate copies. Legacy deleted
+# topics are audit-only: editing one can make its replies public again.
+# Set DSC to use another dsc binary. Python standard library only.
 
 import argparse
 import json
@@ -36,12 +31,13 @@ import pathlib
 import re
 import subprocess
 import sys
+import tempfile
 import urllib.error
-import urllib.parse
 import urllib.request
 
 ROOT = pathlib.Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip())
 TABLE = ROOT / "spec/forum-migration.md"
+ARCHIVE = ROOT / ".private/forum-pointers/originals"
 FORUM = "https://bawmedical.co.uk"
 SITE = "https://marcusbaw.com"
 OWNER = "marcusbaw"
@@ -51,11 +47,25 @@ UA = "marcusbaw.com retire-forum-topic"
 CELL = re.compile(r"(?<!\\)\|")
 
 
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+def redirect(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    try:
+        with urllib.request.build_opener(NoRedirect()).open(req, timeout=30) as resp:
+            return resp.status, resp.headers.get("Location")
+    except urllib.error.HTTPError as exc:
+        return exc.code, exc.headers.get("Location")
+
+
 def request(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=60) as resp:
         text = resp.read().decode("utf-8", "replace")
-        return resp.status, (json.loads(text) if text.strip().startswith(("{", "[")) else text)
+        return json.loads(text) if text.lstrip().startswith(("{", "[")) else text
 
 
 def rows():
@@ -67,116 +77,129 @@ def rows():
         cells = CELL.split(line)
         if line.startswith("| ") and len(cells) == 9 and cells[1].strip().isdigit():
             out.append({"line": n, "id": int(cells[1].strip()), "title": cells[3].strip(),
-                        "target": cells[4].strip(), "redirect": cells[5].strip().strip("`"),
-                        "state": cells[7].strip(), "section": section})
+                        "redirect": cells[5].strip().strip("`"),
+                        "state": cells[7].strip(), "section": section,
+                        "drop": cells[4].strip().startswith("Drop")})
     return out
 
 
-def mark_retired(line_no):
+def mark_pointer(line_no):
     lines = TABLE.read_text().split("\n")
     cells = CELL.split(lines[line_no])
-    cells[7] = " retired "
+    cells[7] = " pointer "
     lines[line_no] = "|".join(cells)
     TABLE.write_text("\n".join(lines))
 
 
 def check(row):
-    """Return (ok, notes, topic) for one row."""
-    notes = []
-    if not row["redirect"]:
-        return False, ["no Redirect in the table"], None
+    """Verify the target and select the safe action for this topic."""
+    if row["state"] == "listed" and not row["drop"]:
+        raise RuntimeError("this topic is still awaiting a migration decision")
+    if not row["redirect"].startswith("/") or row["redirect"].startswith("//"):
+        raise RuntimeError("expected a site-local Redirect path")
     target = SITE + row["redirect"]
     page, _, anchor = target.partition("#")
-    try:
-        status, html = request(page)
-    except urllib.error.HTTPError as e:
-        return False, [f"{page} returns {e.code}"], None
+    html = request(page)
     if anchor and f'id="{anchor}"' not in html:
-        return False, [f"{page} has no #{anchor}"], None
-    try:
-        _, topic = request(f"{FORUM}/t/{row['id']}.json")
-    except urllib.error.HTTPError as e:
-        return False, [f"forum topic returns {e.code} (already deleted?)"], None
-    _, category = request(f"{FORUM}/c/{topic['category_id']}/show.json")
-    if category["category"].get("topic_url", "").rstrip("/").endswith(f"/{row['id']}"):
-        return False, ["the category's definition topic: Discourse cannot delete it; "
-                       "replace its text with a pointer instead (see Category pages in forum-migration.md)"], None
-    others = sorted({p["username"] for p in topic["post_stream"]["posts"]
-                     if p["post_type"] == 1 and p["username"] not in (OWNER, "system")})
-    if others:
-        notes.append(f"posts by {', '.join(others)}: will be closed with a pointer, not deleted")
-    return True, notes, topic
+        raise RuntimeError(f"{page} has no #{anchor}")
+    topic_url = f"{FORUM}/t/{row['id']}"
+    if row["state"] == "retired":
+        status, location = redirect(topic_url)
+        if (status, location) != (301, target):
+            raise RuntimeError(f"expected a direct 301, got {status} {location or ''}")
+        return "verified public 301; no forum edits allowed"
+    topic = request(f"{topic_url}.json")
+    if not isinstance(topic, dict) or "category_id" not in topic:
+        raise RuntimeError("forum did not return a topic")
+    category = request(f"{FORUM}/c/{topic['category_id']}/show.json")
+    if (category["category"].get("topic_url") or "").rstrip("/").endswith(f"/{row['id']}"):
+        raise RuntimeError("edit the category description separately (see forum-migration.md)")
+    first = topic["post_stream"]["posts"][0]
+    if first["post_number"] != 1 or first["username"] != OWNER:
+        raise RuntimeError("first post is not by Marcus; left unchanged")
+    return "replace the first post with a public pointer and close the topic; keep replies"
 
 
-def permalinks(topic):
-    return [f"t/{topic['slug']}/{topic['id']}", f"t/{topic['id']}"]
-
-
-def dsc(*args, stdin=None):
+def dsc(*args):
     """Run one dsc command against the forum; stop on any failure."""
     cmd = [DSC, *args]
-    result = subprocess.run(cmd, input=stdin, text=True, capture_output=True)
+    result = subprocess.run(cmd, text=True, capture_output=True, timeout=180)
     if result.returncode != 0:
-        raise SystemExit(f"{' '.join(cmd)} failed:\n{result.stderr.strip() or result.stdout.strip()}")
+        raise RuntimeError(f"{' '.join(cmd)} failed:\n{result.stderr.strip() or result.stdout.strip()}")
     return result.stdout
 
 
-def apply(row, topic):
+def apply(row):
     target = SITE + row["redirect"]
-    for url in permalinks(topic):
-        dsc("permalink", "create", DSC_FORUM, url, "--to-external-url", target)
-    others = {p["username"] for p in topic["post_stream"]["posts"]
-              if p["post_type"] == 1 and p["username"] not in (OWNER, "system")}
-    if others:
-        first = topic["post_stream"]["posts"][0]["id"]
-        raw = dsc("post", "pull", DSC_FORUM, str(first))
-        note = f"**This has moved to [marcusbaw.com]({target}).**\n\n"
-        if not raw.startswith(note):
-            dsc("post", "push", DSC_FORUM, str(first), "-", stdin=note + raw)
-        dsc("topic", "close", DSC_FORUM, str(topic["id"]))
-        return "closed with a pointer"
-    dsc("topic", "delete", DSC_FORUM, str(topic["id"]))
-    return "deleted"
+    topic_id = str(row["id"])
+    backup = ARCHIVE / f"topic-{topic_id}.md"
+    note = f"This post has moved to [marcusbaw.com]({target}).\n"
+    with tempfile.TemporaryDirectory(dir=ARCHIVE) as temp:
+        folder = pathlib.Path(temp)
+        thread = folder / "thread.md"
+        dsc("topic", "pull", DSC_FORUM, topic_id, str(thread), "--full")
+        original = thread.read_text()
+        authors = re.findall(r"^## Post (\d+) · ([^·]+) · ", original, re.M)
+        if not authors or authors[0] != ("1", OWNER):
+            raise RuntimeError("first post is not by Marcus; left unchanged")
+        if any(number != "1" and author == OWNER for number, author in authors):
+            raise RuntimeError("Marcus has follow-up posts; review and replace them individually")
+        if not backup.exists():
+            with backup.open("x") as stream:
+                stream.write(original)
+        draft = folder / "pointer.md"
+        draft.write_text(note)
+        dsc("topic", "push", DSC_FORUM, topic_id, str(draft), "--no-bump")
+        readback = folder / "readback.md"
+        dsc("topic", "pull", DSC_FORUM, topic_id, str(readback))
+        if readback.read_text().strip() != note.strip():
+            raise RuntimeError("the first post did not match the pointer after the edit")
+    dsc("topic", "close", DSC_FORUM, topic_id)
+    return "closed with a public pointer"
 
 
 def main():
     ap = argparse.ArgumentParser(description="Retire migrated forum topics (dry run unless --apply).")
     ap.add_argument("topics", nargs="*", type=int)
     ap.add_argument("--section", help="a ## section of forum-migration.md, eg cv, blog, marcus-baw")
-    ap.add_argument("--state", default="migrated", help="rows in this state (default migrated)")
+    ap.add_argument("--state", default="migrated", choices=("migrated", "listed", "retired"))
     ap.add_argument("--apply", action="store_true")
     args = ap.parse_args()
 
+    if not args.topics and not args.section:
+        sys.exit("name topics or a --section")
+    if args.apply and args.state == "retired":
+        sys.exit("legacy redirects are audit-only: editing a soft-deleted topic can expose old replies")
     chosen = [r for r in rows() if r["state"] == args.state
               and (not args.topics or r["id"] in args.topics)
               and (not args.section or r["section"] == args.section)]
-    if not args.topics and not args.section:
-        sys.exit("name topics or a --section")
     if not chosen:
         sys.exit("no matching rows")
+    missing = set(args.topics) - {r["id"] for r in chosen}
+    if missing:
+        sys.exit(f"requested topics outside this selection: {sorted(missing)}")
 
     if args.apply:
-        help_text = subprocess.run([DSC, "permalink", "--help"], text=True, capture_output=True)
-        if help_text.returncode != 0:
-            sys.exit(f"--apply needs dsc with `dsc permalink` (0.26 or later); {DSC} has none. Set DSC to its path.")
+        if subprocess.run(["git", "check-ignore", "-q", str(ARCHIVE)]).returncode != 0:
+            sys.exit("refusing to write archives outside a Git-ignored path")
+        os.umask(0o077)
+        ARCHIVE.mkdir(parents=True, exist_ok=True)
 
     failed = 0
     for row in chosen:
-        ok, notes, topic = check(row)
-        print(f"{row['id']:>5}  {row['title'][:60]}")
-        print(f"       -> {SITE}{row['redirect']}")
-        for n in notes:
-            print(f"       ! {n}")
-        if not ok:
+        print(f"{row['id']:>5}  {row['title'][:60]}", flush=True)
+        try:
+            print(f"       -> {SITE}{row['redirect']}", flush=True)
+            print(f"       {check(row)}", flush=True)
+            if args.apply:
+                result = apply(row)
+                mark_pointer(row["line"])
+                print(f"       {result}", flush=True)
+        except (KeyError, IndexError, TypeError, ValueError, OSError, RuntimeError, subprocess.TimeoutExpired) as exc:
+            print(f"       ! {exc}", flush=True)
             failed += 1
-            continue
-        for url in permalinks(topic):
-            print(f"       permalink /{url}")
-        if args.apply:
-            result = apply(row, topic)
-            mark_retired(row["line"])
-            print(f"       {result}; marked retired")
-    print(f"\n{len(chosen) - failed} ready, {failed} blocked" + ("" if args.apply else " (dry run; nothing changed)"))
+    status = "verified" if args.apply else "ready (dry run; nothing changed)"
+    print(f"\n{len(chosen) - failed} {status}, {failed} blocked or failed")
     sys.exit(1 if failed else 0)
 
 

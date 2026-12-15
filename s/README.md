@@ -49,11 +49,11 @@ Import a Baw Medical forum topic as a page (spec/site.md, Moving a topic). Only 
 
 ## `s/retire-forum-topic`
 
-Retire forum topics that now live here (spec/site.md, Retiring the forum copy). A dry run by default: it checks each topic still exists, has no posts by anyone else, and that its Redirect page in `spec/forum-migration.md` is live, then lists the permalinks it would create.
+Replace a migrated forum topic with a pointer to the checked destination in `spec/forum-migration.md`. The default is a dry run.
 
 - `s/retire-forum-topic --section cv` - dry run for a section of the migration table
-- `s/retire-forum-topic 69 --state listed` - dry run for a dropped topic
-- `--apply` - create the permalinks, delete the topic (or close it with a pointer if others posted), and mark the row `retired`; works through the `dsc` Discourse CLI (0.26 or later, for `dsc permalink`) and its `bawmedical` configuration, so no API key is needed here. Set `DSC` to use a dsc binary other than the one on `PATH`
+- `s/retire-forum-topic 69 --state retired` - check a legacy redirect without editing the forum
+- `--apply` - back up the thread in `.private/forum-pointers/originals/`, replace Marcus's first post with a link, close the topic and mark it `pointer`. Other people's replies stay unchanged. Threads with follow-ups by Marcus need manual review first. The command uses `dsc` and its `bawmedical` configuration; set `DSC` to use a different binary. Legacy soft-deleted topics are read-only (R41).
 
 ## `s/new-talk`
 

@@ -22,5 +22,6 @@ Use these terms in page copy, front matter, file names, scripts and commit messa
 | Music | The section for Marcus's guitar work on recordings and music events he has run or played. | |
 | Forum topic | A topic on bawmedical.co.uk, identified by its numeric ID. | "Thread" |
 | Migrated | A forum topic whose content now has a live page on marcusbaw.com. | |
-| Retired | A migrated forum topic that has been deleted (or, with outside replies, closed) and redirected to its page here. | "Archived", "removed" |
+| Pointer | A forum topic kept at its original address, with a short link replacing Marcus's copy. | |
+| Retired | A migrated forum topic soft-deleted in the original migration, with a permalink to marcusbaw.com. | "Archived", "removed" |
 | Presentations workspace | Marcus's local, cloud-synced folder holding every historical deck in `YYYY-slug` folders. It is source material, not part of this repo. | |

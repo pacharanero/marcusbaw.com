@@ -10,7 +10,7 @@ Inventory taken from the public forum on 4 December 2026. No topic in these thre
 - **Target**: the site section it moves to. `Check` means the right section needs Marcus's knowledge (Q14). `Merge` means a duplicate that folds into another topic (Q15). `Drop` means the topic is not migrated but its URL still redirects.
 - **Redirect**: the marcusbaw.com address the topic's old forum URLs redirect to once it is retired; `s/retire-forum-topic` reads it. Dropped topics redirect to the nearest section.
 - **Own posts**: how many posts Marcus wrote in the topic when more than one. Follow-ups are folded into the page, usually as a dated "Update" section.
-- **State**: `listed`, then `migrated` once the page is live on marcusbaw.com, then `retired` once the forum topic is deleted and its permalink points here.
+- **State**: `listed`, then `migrated` once the page is live on marcusbaw.com. `pointer` means the original forum topic remains online with a link to the canonical page. `retired` is the legacy state for a soft-deleted topic with a permalink here (or an existing category pointer noted in the row).
 
 ## cv (3)
 
@@ -43,7 +43,7 @@ All move to the Blog with their original date. Posts with more than one of Marcu
 | 163 | 2020-06-09 | Set up Bluetooth toggling via keyboard shortcut | Blog: `/blog/2020/06/09/set-up-bluetooth-toggling-via-keyboard-shortcut/` | `/blog/2020/06/09/set-up-bluetooth-toggling-via-keyboard-shortcut/` | | retired |
 | 116 | 2020-02-06 | Clinical Software Usability Questions | Blog: `/blog/2020/02/06/clinical-software-usability-questions/` | `/blog/2020/02/06/clinical-software-usability-questions/` | 2 | retired |
 | 81 | 2018-11-14 | The TRUD Must Die | Blog: `/blog/2018/11/14/the-trud-must-die/` | `/blog/2018/11/14/the-trud-must-die/` | | retired |
-| 80 | 2018-06-18 | Open Source Is The Only Way For Medicine | Blog: `/blog/2018/06/18/open-source-is-the-only-way-for-medicine/` | `/blog/2018/06/18/open-source-is-the-only-way-for-medicine/` | 3 | retired |
+| 80 | 2018-06-18 | Open Source Is The Only Way For Medicine | Blog: `/blog/2018/06/18/open-source-is-the-only-way-for-medicine/` | `/blog/2018/06/18/open-source-is-the-only-way-for-medicine/` | 3 | pointer |
 | 82 | 2017-11-14 | There's no such thing as a free Launch (or maybe there is)... Launchers on Linux in 2017 | Blog: `/blog/2017/11/14/there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/` | `/blog/2017/11/14/there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/` | | retired |
 | 85 | 2017-08-03 | Using Reveal.js for presentations, with a (mostly) offline git-based workflow, and free GitHub Pages hosting | Blog (links to 51; Q15): `/blog/2017/08/03/using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting/` | `/blog/2017/08/03/using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting/` | 2 | retired |
 | 47 | 2017-01-27 | Govroam, the NHS, and WiFi | Blog: `/blog/2017/01/27/govroam-the-nhs-and-wifi/` | `/blog/2017/01/27/govroam-the-nhs-and-wifi/` | | retired |

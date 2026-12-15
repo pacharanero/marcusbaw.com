@@ -120,7 +120,7 @@ Every talk I have a record of, newest first, from clinical teaching in 2003 to o
 - [Why are health apps so hard?](2017/why-are-health-apps-so-hard.md)
   <span class="talk-meta">2017 · NHS Digital</span>
 - [Open source is the only way for medicine](2017/ositowfm-nhs-digital-hackweek.md)
-  <span class="talk-meta">2017 · NHS Digital hack week · slides not online yet</span>
+  <span class="talk-meta">2017 · NHS Digital hack week · slides not online yet · recording</span>
 - [NHSbuntu: an operating system for the NHS](2017/nhsbuntu-summer-school.md)
   <span class="talk-meta">2017 · Summer School 2017</span>
 - [In-house development: the good, the bad and the ugly](2017/nhs-developer-network-at-summer-school.md)

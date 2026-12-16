@@ -65,6 +65,14 @@ The forum topics move by section. Presentations from the forum join their year i
 
 - [~] **R41 - Keep forum pointers at the old addresses.** Marcus chose public pointers instead of deleting migrated topics. Topic 80 is now closed, with the first post and both updates replaced by links. The retire script no longer deletes topics. Leave the remaining soft-deleted topics and their permalinks alone until an approach has been tested that does not make old replies or revisions public again.
 
+## Future work
+
+- [ ] **R42 - Email subscriptions for new blog posts.** Park for a future pitch. No service chosen. Keep the [public blog RSS feed](https://marcusbaw.com/feed_rss_created.xml) available to readers. Cap additional spend at £10/month, including hosting, Mailgun overages and tax. The December 2026 appraisal is summarised below; the full report is local-only at `.private/reports/Blog email subscriptions.md`.
+    - **Self-hosted automatic:** [phpList with the RSS Feed plugin](https://github.com/bramley/phplist-plugin-rssfeed) and [Mailgun plugin](https://github.com/bramley/phplist-plugin-mailgun) is the closest fit found. It needs PHP, a database and scheduled jobs. Check plugin maintenance, first-run behaviour and permanent-bounce handling before choosing it.
+    - **Mailgun with manual sends:** Self-hosted or managed listmonk handles signup and unsubscribe; it needs an integration to read an external RSS feed. A homegrown GitHub Actions send via Mailgun SMTP is also viable, but signup and consent need a separate backend. Allow 3–5 engineer-days for the homegrown route and check the existing Mailgun plan's allowance and unsubscribe scope.
+    - **Hosted automatic:** Brevo Free and Buttondown Basic are the shortlist. Recheck daily send limits and UK checkout prices at pitch time.
+    - **Launch checks:** Confirm opt-in, keep consent and suppression records private, test unsubscribe and bounce handling, and leave tracking off. If automatic, use a separate announcement feed containing only approved new posts. Backdated imports, edits and deployment retries must not send mail.
+
 ## House-Style Audit
 
 Audit date: 2026-12-04

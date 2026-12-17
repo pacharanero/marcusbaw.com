@@ -45,7 +45,7 @@ Numbered candidates for Marcus to choose from (Q23, 8 December 2026). The number
 
 | # | Topic | Date | Title | Suggested | Note |
 | --- | --- | --- | --- | --- | --- |
-| OHH-20 | [463](https://openhealthhub.org/t/centile-part-1-what-are-centiles/463), [464](https://openhealthhub.org/t/centile-part-2-whats-the-problem/464), [946](https://openhealthhub.org/t/centile-part-3-work-thats-been-done/946) | 2016-05-17 to 2017-05-10 | Centile parts 1 to 3 | Import | The series behind the RCPCH Digital Growth Charts; part 1 overlaps the 2014 blog post *Child health centiles... doing them in code part 1*, so link them |
+| OHH-20 | [463](https://openhealthhub.org/t/centile-part-1-what-are-centiles/463), [464](https://openhealthhub.org/t/centile-part-2-whats-the-problem/464), [946](https://openhealthhub.org/t/centile-part-3-work-thats-been-done/946) | 2016-05-17 to 2017-05-10 | Centile parts 1 to 3 | Import | Prepared for review as three dated archive posts, cross-linked with the 2014 post and the RCPCH Digital Growth Charts project. Illustrations, clinical screenshot and licence attachment stay on the forum. Part 3 omits unverified pricing speculation and includes two dated excerpts from Marcus's follow-ups. |
 | OHH-21 | [2906](https://openhealthhub.org/t/2014-original-centile-app-screenshots/2906) | 2025-12-27 | 2014 original centile app screenshots | Link | Two screenshots for the growth charts Projects entry |
 
 ### Project moments

@@ -31,6 +31,21 @@ An open-source API that returns accurate child growth centiles and related calcu
 
 Talks: [HTN Now](../presentations/2020/htn-now-digital-child-growth.md) (2020), [HETT](../presentations/2021/hett-dgc-rc3-ositowfm.md) (2021), [BCS PHCSG conference](../presentations/2023/rcpch-dgc-bcs-phcsg-conference.md) (2023). It grew out of earlier work: [Centiles: a problem too small to bother with](../presentations/2014/nhsopensource-centiles.md) (2014) and the [clinical calculation API](../presentations/2015/clinical-calculator-nhs-expo-2015.md) (2015).
 
+Earlier writing on centiles:
+
+<div class="timeline" markdown>
+
+- <time datetime="2014-05-09">9 May 2014</time>
+  [Child health centiles… doing them in code part 1](../blog/posts/child-health-centiles-doing-them-in-code-part-1.md)
+
+- <time datetime="2016-05-17">17 May 2016</time>
+  [Part 1: What Are Centiles?](../blog/posts/centile-part-1-what-are-centiles.md) and [Part 2: What's the Problem?](../blog/posts/centile-part-2-whats-the-problem.md)
+
+- <time datetime="2017-05-10">10 May 2017</time>
+  [Part 3: Work That's Been Done](../blog/posts/centile-part-3-work-thats-been-done.md)
+
+</div>
+
 ### RCPCH Incubator
 
 Software developer; helped pioneer the model

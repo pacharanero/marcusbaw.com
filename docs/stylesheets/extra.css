@@ -289,6 +289,53 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
   font-size: 0.8rem;
 }
 
+.md-typeset .mb-share {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  color: var(--mb-muted);
+  font-size: 0.7rem;
+  line-height: 1;
+}
+
+.md-typeset :is(h1, h2):has(+ .mb-share) {
+  margin-bottom: 0.25rem;
+}
+
+.md-typeset .mb-share :is(a, button) {
+  display: grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  color: var(--mb-link);
+  cursor: pointer;
+}
+
+.mb-share svg {
+  width: 0.85rem;
+  height: 0.85rem;
+  fill: currentColor;
+}
+
+.mb-share button svg {
+  fill: none;
+}
+
+.mb-share [role="status"] {
+  margin-inline-start: 0.25rem;
+}
+
+.mb-share :is(a, button):is(:hover, :focus-visible) {
+  background: var(--mb-surface);
+  outline: 2px solid var(--mb-link);
+}
+
+@media print {
+  .md-typeset .mb-share {
+    display: none;
+  }
+}
+
 /* ---------------------------------------------------------------------------
  * Embedded decks on talk pages
  * ------------------------------------------------------------------------ */

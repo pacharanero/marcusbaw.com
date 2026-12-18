@@ -1,0 +1,24 @@
+{#-
+  SPDX-FileCopyrightText: 2026 Marcus Baw
+  SPDX-License-Identifier: CC-BY-SA-4.0
+-#}
+<template id="share-buttons" {% if page.meta.date or page.meta.when %}data-single{% endif %}>
+  <span class="mb-share" role="group">
+    Share
+    {% for name, icon, intent in [
+      ("X", "x-twitter", "https://x.com/intent/post?text="),
+      ("Bluesky", "bluesky", "https://bsky.app/intent/compose?text="),
+      ("LinkedIn", "linkedin", "https://www.linkedin.com/feed/?shareActive=true&text="),
+      ("Mastodon", "mastodon", "https://share.joinmastodon.org/?text=")
+    ] %}
+      <a href="{{ intent | e }}" target="_blank" rel="noopener noreferrer"
+         aria-label="Share on {{ name }} (opens in a new tab)" title="Share on {{ name }}">
+        {% include ".icons/fontawesome/brands/" ~ icon ~ ".svg" %}
+      </a>
+    {% endfor %}
+    <button type="button" title="Copy link" aria-label="Copy link">
+      {% include ".icons/lucide/link.svg" %}
+    </button>
+    <span role="status"></span>
+  </span>
+</template>

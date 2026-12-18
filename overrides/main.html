@@ -37,3 +37,11 @@
   <meta name="twitter:image" content="{{ share_image }}">
   <link rel="me" href="https://mastodon.social/@marcusbaw">
 {% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  {% if page and page.url and (page.url is startingwith("blog/") or page.url is startingwith("presentations/")) %}
+    {% include "partials/share.html" %}
+    <script src="{{ 'javascripts/share.js' | url }}"></script>
+  {% endif %}
+{% endblock %}

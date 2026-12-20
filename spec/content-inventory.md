@@ -49,6 +49,20 @@ The source material is in the presentations workspace, Marcus's local cloud-sync
 - Migrated on 4 December 2026 (R18): 53 talk pages from 2003 to 2025. Two pairs of folders were one talk each (`2016-hackyourproductivity` and `2016-productivity-workshop`; `2021-hett-dgc-rc3.0-apis` and `2021-hett-dgc-rc3.0-ositowfm`), as were the 2017 "Why are health apps so hard?" deck and its recording, and the two 2018 Pint of Science folders. Left out: four pieces of written work that were not talks (1998, 1999, 2001, 2004 salicylate; see `site.md`, Rights and privacy) and five folders whose status is unclear (Q20).
 - The CHT 2025 folder holds other speakers' slides and recordings, which stay out. Marcus's own talk there has its own deck repo, `pacharanero/2025-rcpch-incubator-child-health-tech-conference`, which is embedded.
 
+### Export review (R40, 20 December 2026)
+
+The 6 December exports yielded one additional deck for an existing talk. The [HETT 2021 talk page](https://marcusbaw.com/presentations/2021/hett-dgc-rc3-ositowfm/) links to a 22-slide copy of `2021-hett-dgc-rc3-apis`. It omits slides 17 (paper charts with entries), 21 and 22 (clinical screenshots, one naming a GP) and 26 (link to the unedited deck). The two-slide Pint of Science export adds only an alternate title and an argument already on page 72 of the published snapshot.
+
+The early decks still need full clearance under [Rights and privacy](site.md#rights-and-privacy) before publication through the presentations repository (Q26). Text and thumbnail screening found:
+
+- **2003 carbon monoxide poisoning:** case history on slide 3 and photographs.
+- **2004 hand-cleansing:** journal figures and tables on slides 7, 8, 11 and 17.
+- **2007 fascia iliaca block:** joint authorship, third-party diagrams and a radiograph on slide 10.
+- **2009 neonatal intubation:** historical drug doses, diagrams, a device photograph and a table. Check clinical context and reuse rights.
+- **2009 peak oil:** the 24- and 34-slide versions share charts of uncertain provenance. Confirm which version was delivered.
+
+The 2016 `ClinicalAPI` draft (*Where’s my Awesome Health App Ecosystem?*) has four heading-only slides and a blank final slide. The 2021 *What even is open source and why should I care?* outline gives no event or date. Neither has a confirmed delivery. Keep the 2020 FCI Teams chat and private GitEHR pitch deck out of the site.
+
 ## Other sources for later sections
 
 - Publications: the 2025 *Archives of Disease in Childhood* paper on the RCPCH Incubator (<https://doi.org/10.1136/archdischild-2025-329017>), plus older work from the 1998-2009 clinical talks.

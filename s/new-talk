@@ -27,6 +27,7 @@ RESERVED = {
     "cv", "blog", "presentations", "projects", "publications", "media", "making", "music", "recipes", "tags", "youtube",
     "assets", "search", "stylesheets", "feed_rss_created.xml", "feed_rss_updated.xml",
     "feed_json_created.json", "feed_json_updated.json", "rss.xsl", "search.json", "sitemap.xml",
+    "robots.txt", "llms.txt", "content.json", "index.md",
     "redirect.json", "404.html", "CNAME", "about", "archive", "posts", "_posts", "categories",
     "series", "page",
 }

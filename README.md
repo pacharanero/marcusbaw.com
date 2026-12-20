@@ -46,6 +46,7 @@ s/sync-youtube --check
 s/sync-blog --check
 s/cv-pdf --check
 s/build --strict
+.venv/bin/python s/test-discovery.py
 s/linkcheck
 s/check-size
 reuse lint

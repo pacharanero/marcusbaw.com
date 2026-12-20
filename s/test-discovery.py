@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Marcus Baw
+# SPDX-License-Identifier: CC-BY-SA-4.0
+"""Run after s/build. No credentials, external requests or real performance data."""
+
+import json
+import re
+import tempfile
+import unittest
+from datetime import date
+from importlib.machinery import SourceFileLoader
+from importlib.util import module_from_spec, spec_from_loader
+from pathlib import Path
+from unittest.mock import patch
+from xml.etree import ElementTree
+
+import discovery
+from bs4 import BeautifulSoup
+from discovery import BASE, SITE
+
+loader = SourceFileLoader("performance", "s/search-performance")
+performance = module_from_spec(spec_from_loader(loader.name, loader))
+loader.exec_module(performance)
+
+
+class Discovery(unittest.TestCase):
+    def test_public_pages(self):
+        records = json.loads((SITE / "content.json").read_text())
+        urls = {r["url"] for r in records}
+        sitemap = ElementTree.parse(SITE / "sitemap.xml")
+        self.assertEqual(urls, {n.text for n in sitemap.findall(".//{*}loc")})
+        self.assertEqual(len(records), len(urls))
+        self.assertEqual(
+            {r["markdown"] for r in records},
+            {BASE + str(p.relative_to(SITE)) for p in SITE.rglob("index.md")},
+        )
+        self.assertIn(f"Sitemap: {BASE}sitemap.xml", (SITE / "robots.txt").read_text())
+        for path in re.findall(r"\]\((.*?)\)", (SITE / "llms.txt").read_text()):
+            self.assertTrue(path.startswith(BASE) and (SITE / path.removeprefix(BASE)).is_file(), path)
+
+        titles = set()
+        for row in records:
+            url = row["url"]
+            with self.subTest(url=url):
+                folder = SITE / url.removeprefix(BASE)
+                html = (folder / "index.html").read_text()
+                head = BeautifulSoup(html.split("</head>")[0], "html.parser")
+                self.assertNotIn(head.title.text, titles)
+                titles.add(head.title.text)
+                self.assertEqual(head.select_one('link[rel="canonical"]')["href"], url)
+                self.assertEqual(head.select_one('link[type="text/markdown"]')["href"], row["markdown"])
+                graph = json.loads(head.select_one('script[type="application/ld+json"]').string)["@graph"]
+                person, website, page = graph
+                self.assertEqual(page["url"], url)
+                self.assertEqual(page["author"]["@id"], person["@id"])
+                self.assertEqual(page["isPartOf"]["@id"], website["@id"])
+                if row["type"] == "post":
+                    self.assertEqual(page["mainEntity"]["datePublished"], row["date"])
+                if "pdf" in row:
+                    self.assertTrue((SITE / row["pdf"].removeprefix(BASE)).is_file())
+                md = (folder / "index.md").read_text()
+                self.assertIn("Canonical: " + url, md)
+                self.assertNotRegex(md, r"<!--|<script\b|\.private/|\]\((?:\.{0,2}/|javascript:)")
+        self.assertIn("I build open-source software", (SITE / "index.md").read_text())
+        self.assertNotIn(BASE + "pews/", urls)
+
+    def test_public_content_boundary(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(discovery, "SITE", Path(tmp)):
+            path = Path(tmp) / "sample/index.html"
+            path.parent.mkdir()
+            path.write_text(f'''<head><title>Title</title><meta name="description" content="Sample">
+                <link rel="canonical" href="{BASE}sample/"></head>
+                <article class="md-content__inner"><h1>&lt;/script&gt; &amp; test</h1>
+                <!-- hidden note --><p hidden>hidden draft</p><a href="../cv/">CV</a></article>''')
+            discovery.build_page("sample/", (None, {"internal": "hidden field"}), {}, set())
+            md = path.with_suffix(".md").read_text()
+            self.assertNotIn("hidden", md)
+            self.assertIn(BASE + "cv/", md)
+            script = BeautifulSoup(path.read_text(), "html.parser").script.string
+            self.assertEqual(json.loads(script)["@graph"][-1]["name"], "</script> & test")
+
+
+class Monitoring(unittest.TestCase):
+    def test_google_scope_and_missing_data(self):
+        prop = "sc-domain:marcusbaw.com"
+        replies = [
+            {"siteEntry": [{"siteUrl": prop, "permissionLevel": "siteOwner"}]},
+            {},
+            {"rows": [{"keys": ["2026-11-30"], "clicks": 3, "impressions": 90}]},
+        ]
+        with patch.object(performance, "request", side_effect=replies) as request:
+            report = performance.google("test", date(2026, 12, 1), False)
+        self.assertIn("sc-domain%3Amarcusbaw.com", request.call_args.args[0])
+        self.assertIsNone(report["periods"][0]["clicks"])
+        self.assertEqual(report["periods"][1]["clicks"], 3)
+        self.assertIsNone(report["sitemap"])
+
+    def test_bing_submission_and_report(self):
+        replies = [
+            {},
+            {"d": [{"Url": BASE + "sitemap.xml", "Status": "Success"}]},
+            {"d": [{"Date": "/Date(1316156400000-0700)/", "Clicks": 15, "Impressions": 100}]},
+        ]
+        with patch.object(performance, "request", side_effect=replies) as request:
+            report = performance.bing("test", date(2011, 9, 30), True)
+        self.assertEqual(request.call_args_list[0].args[2]["feedUrl"], BASE + "sitemap.xml")
+        self.assertEqual(report["periods"][1]["impressions"], 100)
+        self.assertEqual(report["sitemap"]["Status"], "Success")
+
+
+if __name__ == "__main__":
+    unittest.main()

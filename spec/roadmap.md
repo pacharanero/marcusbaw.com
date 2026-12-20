@@ -1,6 +1,6 @@
 # Roadmap
 
-Legend: [~] in progress, [ ] not started. Remove closed items and keep their history in Git. Never renumber or reuse codes. R1 to R42 and HS-1 to HS-9 have been assigned.
+Legend: [~] in progress, [ ] not started. Remove closed items and keep their history in Git. Never renumber or reuse codes. R1 to R47 and HS-1 to HS-9 have been assigned.
 
 ## Archive
 
@@ -10,6 +10,8 @@ Legend: [~] in progress, [ ] not started. Remove closed items and keep their his
 - [~] **R41 - Forum pointers.** Leave soft-deleted topics and permalinks alone until a tested approach keeps old replies and revisions private. Topic 80 is the example of a public pointer. Changes to bawmedical.co.uk need Marcus's approval.
 
 ## Site and GitHub profile
+
+- [~] **R47 - Search performance.** Verify Google Search Console and Bing Webmaster Tools access, submit the canonical sitemap and check processing. Record a private baseline with [s/search-performance](../s/README.md#ssearch-performance) and compare the next 28 days. Provider access is pending.
 
 - [~] **R37 - GitHub profile.** Change the website field to `https://marcusbaw.com` in GitHub settings or with the `user` scope on the `gh` login.
 - [ ] **HS-6 - Directory name.** Rename the local checkout from `marcusbaw.com-website` to `marcusbaw.com` to match the repository.

@@ -11,9 +11,18 @@ Serve the site with live reload on the first free port from 8000, and open it in
 
 ## `s/build`
 
-Build the site into `site/`, as CI does.
+Build the site into `site/`, as CI does. `s/discovery.py` runs after Zensical and writes the search metadata, sitemap dates, robots file, Markdown alternates, `llms.txt` and `content.json`. Use this build to inspect these files. The live-reload server runs Zensical alone.
 
 - `s/build --strict` - fail on warnings, as CI does
+
+## `s/search-performance`
+
+1. Check the existing property in [Google Search Console](https://search.google.com/search-console/) and [Bing Webmaster Tools](https://www.bing.com/webmasters/). Use the verified `https://marcusbaw.com/` property or Google's `sc-domain:marcusbaw.com`. Import from Search Console into Bing only with the owner's consent. Obtain approval before DNS changes.
+2. Submit `https://marcusbaw.com/sitemap.xml` in each console and inspect its processing status and indexed pages. The script's optional `--submit` does the submission with write access. By default it is read-only.
+3. For API reports, supply short-lived [Google](https://developers.google.com/webmaster-tools/v1/how-tos/authorizing) and [Bing](https://learn.microsoft.com/en-us/bingwebmaster/oauth2) OAuth tokens via `GSC_ACCESS_TOKEN` and `BING_WEBMASTER_ACCESS_TOKEN` from a secure environment. Use `webmasters.readonly` and `Webmaster.read` for reporting. Never put tokens in Git, command arguments or reports.
+4. Run `s/search-performance` or select `--provider google` or `--provider bing`. Save successful reports under `.private/` if needed. The JSON contains sitemap status and daily aggregates summed over adjacent 28-day periods, ending four days ago unless `--end YYYY-MM-DD` is supplied. A null sitemap means it was absent from the returned list. Check `days_reported` before comparing periods. Missing data is not a zero. Compare each provider with its own history because their coverage differs.
+
+Run `.venv/bin/python s/test-discovery.py` after a strict build to validate the public files and test monitoring against local fixtures. CI needs no search credentials.
 
 ## `s/check-docs-nav`
 

@@ -15,11 +15,14 @@ cd "$(git rev-parse --show-toplevel)"
 
 if [[ -x .venv/bin/zensical ]]; then
   ZENSICAL=.venv/bin/zensical
+  PYTHON=.venv/bin/python
 elif command -v zensical >/dev/null 2>&1; then
   ZENSICAL=zensical
+  PYTHON=python3
 else
   echo "zensical is not installed. Run: python3 -m venv .venv && ./.venv/bin/pip install -r requirements.txt" >&2
   exit 1
 fi
 
-exec "$ZENSICAL" build --clean "$@"
+"$ZENSICAL" build --clean "$@"
+exec "$PYTHON" s/discovery.py

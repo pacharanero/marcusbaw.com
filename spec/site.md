@@ -19,11 +19,21 @@ It also takes over the personal content currently on the Baw Medical forum (bawm
 
 - **Generator:** Zensical, configured in `mkdocs.yml` as house-style `docs.md` specifies, with `theme.variant: modern`. Pin `zensical` in `requirements.txt` at a current version confirmed at implementation time, and no lower than the highest "native since" version of any plugin enabled.
 - **Plugins for the first release:** `blog`, `redirects`, `rss` and `tags` (search is on by default). All four were native in Zensical by 0.0.65; the current release on 4 December 2026 is 0.1.5. Zensical has no `social` plugin, so Open Graph tags and a social card come from a small `overrides/main.html`, as on the OHTF site. Everything else must be justified when added. Zensical does not run custom MkDocs plugins or `gen-files`, so any generated content comes from scripts in `s/` that run before `zensical build`.
-- **Scripts:** `s/docs` runs `zensical serve` on the first free port in 8000-8030 and opens the browser, as house-style `docs.md` and `scripts.md` describe. `s/build` runs `zensical build --clean`. `s/check-docs-nav` fails on pages missing from the nav. They replaced the Hugo `s/serve` and `s/build`.
+- **Scripts:** `s/docs` runs `zensical serve` on the first free port in 8000-8030 and opens the browser, as house-style `docs.md` and `scripts.md` describe. `s/build` runs `zensical build --clean` followed by `s/discovery.py`. `s/check-docs-nav` fails on pages missing from the nav.
 - **Deployment:** `.github/workflows/pages.yml` builds with Python and `s/build --strict` and deploys `site/` with the artifact-based GitHub Pages deploy, on pushes to `live` (and `main`, should one ever exist). `.github/workflows/ci.yml` runs the nav check, a strict build, REUSE and zizmor on every push and pull request. Revalidate every action SHA before changing it.
 - **Domain:** `docs/CNAME` contains `marcusbaw.com`. GitHub serves the apex and redirects `www`. Do not touch the `_atproto.marcusbaw.com` TXT record, which verifies the `@marcusbaw.com` Bluesky handle.
 - **Removed at cutover (4 December 2026):** Hugo config, layouts, theme files, `netlify.toml`, the StaticCMS admin under `static/admin/`, and vendored Bootstrap, jQuery and Glyphicons. They stay in Git history; commit `50ad564` is the last Hugo state.
 - **Default branch:** `live`, not house style's `main`. It predates this rebuild and the Pages deploy and links depend on it; renaming it is not worth the churn.
+
+## Search and agent discovery
+
+The production build uses the sitemap to identify canonical pages (R43-R46). Keep HTML as the citation URL. The post-build step disambiguates repeated talk titles by event and year, numbers blog archive pages and keeps social metadata in sync. `robots.txt` advertises the sitemap and preserves open crawling. It makes no separate decision on model training. Use the latest Git commit date of the underlying Markdown for `lastmod`, omitting dirty sources, shallow history and generated blog and tag indexes. A talk's delivery date and a post's publication date remain separate from edits.
+
+Each page embeds JSON-LD with stable identifiers `https://marcusbaw.com/#marcus-baw` and `https://marcusbaw.com/#website`. Use `ProfilePage` for the home page and CV, `BlogPosting` for posts, `PresentationDigitalDocument` for available decks and `Event` only for named events with an exact date. A collection may list works by other authors. The site author does not automatically own them.
+
+`llms.txt` points to selected sections and `content.json` lists every canonical page with its Markdown URL. Each `index.md` is generated from the rendered article, with absolute links. Beautiful Soup isolates public content including the template's introduction, and markdownify preserves headings, tables and code. This avoids copying private source comments, raw front matter and site navigation. The generated Markdown and inventory share a single route map. The feeds for recent posts are independent of this inventory.
+
+Search performance (R47) is checked separately from builds, using [the monitoring procedure](../s/README.md#ssearch-performance). Keep private reports and access tokens out of the site.
 
 ## Information architecture
 
@@ -132,7 +142,7 @@ Decision (Q1, Q2 and Q3, 4 December 2026):
 - Every current talk has a short URL at the top level, such as `marcusbaw.com/pews`, created with the `redirects` plugin. Older talks get one only if they need it.
 - A short URL opens the deck directly, because it is what the AV desk and the audience type. Where the deck repo is Marcus's own, its final slide links to the talk page.
 - GitHub Pages cannot issue server-side redirects, so these are HTML pages that redirect in the browser. Test them in an ordinary browser before relying on them at an event.
-- Reserved top-level names that a short URL must never use: `cv`, `blog`, `presentations`, `projects`, `publications`, `media`, `making`, `music`, `recipes`, `tags`, `youtube`, `assets`, `search`, `stylesheets`, `feed_rss_created.xml`, `feed_rss_updated.xml`, `feed_json_created.json`, `feed_json_updated.json`, `rss.xsl`, `search.json`, `sitemap.xml`, `redirect.json`, `404.html`, `CNAME`, and the old Hugo paths that now redirect: `about`, `archive`, `posts`, `_posts`, `categories`, `series`, `page`. Add any new top-level path here when it is created.
+- Reserved top-level names that a short URL must never use: `cv`, `blog`, `presentations`, `projects`, `publications`, `media`, `making`, `music`, `recipes`, `tags`, `youtube`, `assets`, `search`, `stylesheets`, `feed_rss_created.xml`, `feed_rss_updated.xml`, `feed_json_created.json`, `feed_json_updated.json`, `rss.xsl`, `search.json`, `sitemap.xml`, `robots.txt`, `llms.txt`, `index.md`, `content.json`, `redirect.json`, `404.html`, `CNAME`, and the old Hugo paths that now redirect: `about`, `archive`, `posts`, `_posts`, `categories`, `series`, `page`. Add any new top-level path here when it is created.
 - Short URLs in use: `pews` (PCHT 2026).
 
 ### Rejected alternative: user-site custom domain

@@ -1,7 +1,7 @@
 ---
 date: 2017-08-03
 slug: using-reveal-js-for-presentations-with-a-mostly-offline-git-based-workflow-and-free-github-pages-hosting
-description: "For a few years now I’ve been using the JavaScript-based, interoperable presentation platform called Reveal.js - the HTML presentation framework"
+description: "How to prepare Reveal.js slides offline, track changes in Git and publish the deck on GitHub Pages. Updated in 2017."
 tags:
   - productivity
 forum_topic: 85

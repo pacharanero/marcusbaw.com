@@ -2,12 +2,10 @@
   SPDX-FileCopyrightText: 2026 Marcus Baw
   SPDX-License-Identifier: CC-BY-SA-4.0
 
-  Copy of the theme's partials/header.html (zensical-ui 0.0.44, shipped with
-  zensical 0.1.5) with one change: the header's source slot, which shows a
-  repository link on documentation sites, shows the profile links from
-  extra.social instead. The theme hides this slot below 60em, where the
-  footer's identical links remain. Re-check against the theme's header.html
-  when upgrading Zensical.
+  Based on zensical_ui/templates/partials/header.html. The only change is
+  in md-header__source: show the profile links from extra.social in place
+  of the repository link. Below 60em the links remain in the footer.
+  Compare this override with the installed template when upgrading Zensical.
 -#}
 {% set class = "md-header" %}
 {% if "navigation.tabs.sticky" in features %}

@@ -27,6 +27,8 @@ Numbered candidates for Marcus to choose from (Q23, 8 December 2026). The number
 
 ### Guides
 
+Imported on 21 December 2026: [OHH-9](../docs/blog/posts/build-your-own-ai-assisted-personal-health-record.md) and [OHH-10](../docs/blog/posts/coding-tools-in-2026.md). OHH-9 omits the local-only processing claim and adds a separate privacy note because Claude Code can send document contents to a remote service.
+
 | # | Topic | Date | Title | Suggested | Note |
 | --- | --- | --- | --- | --- | --- |
 | OHH-9 | [3006](https://openhealthhub.org/t/build-your-own-ai-assisted-personal-health-record/3006) | 2026-06-20 | Build your own AI-assisted personal health record | Import | |
@@ -49,6 +51,8 @@ Numbered candidates for Marcus to choose from (Q23, 8 December 2026). The number
 | OHH-21 | [2906](https://openhealthhub.org/t/2014-original-centile-app-screenshots/2906) | 2025-12-27 | 2014 original centile app screenshots | Link | Two screenshots for the growth charts Projects entry |
 
 ### Project moments
+
+Imported on 21 December 2026: [OHH-30](../docs/blog/posts/sct-modern-fast-snomed-ct-tooling-for-the-agentic-age.md) and [OHH-31](../docs/blog/posts/do-we-need-an-open-health-technology-foundation.md).
 
 | # | Topic | Date | Title | Suggested | Note |
 | --- | --- | --- | --- | --- | --- |

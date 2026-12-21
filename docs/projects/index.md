@@ -15,6 +15,8 @@ Founder and director, 2026 to now · [openhealthtechnology.org](https://openheal
 
 A neutral, long-term home for open-source health technology. Its projects include Digital PEWS, the `nhs-number` Python package, `clincalc` and Open Clinical Terminology.
 
+[Do we need an Open Health Technology Foundation?](../blog/posts/do-we-need-an-open-health-technology-foundation.md) (July 2026)
+
 ### Digital PEWS
 
 Developer · [ohtf/digital-pews](https://github.com/ohtf/digital-pews)
@@ -67,6 +69,8 @@ Talk: [Making clinical safety better](../presentations/2025/lets-talk-digital-cl
 Author · [documentation](https://pacharanero.github.io/sct/) · [pacharanero/sct](https://github.com/pacharanero/sct)
 
 Fast, local SNOMED CT tooling: turns SNOMED CT releases into NDJSON, SQLite, Parquet, Markdown and code lists for querying and reuse, including UK medicines terminology and legacy CTV3 and Read v2 data.
+
+[The original `sct` launch post](../blog/posts/sct-modern-fast-snomed-ct-tooling-for-the-agentic-age.md) (March 2026)
 
 ### greenbook
 

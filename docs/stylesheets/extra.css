@@ -158,6 +158,11 @@
   color: var(--mb-on-olive);
 }
 
+/* The drawer repeats the pale header mark on paper in the light theme. */
+[data-md-color-scheme="default"] .md-nav__button.md-logo img {
+  filter: brightness(0.32);
+}
+
 .md-header__title {
   font-size: 1.05rem;
 }

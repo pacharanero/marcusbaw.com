@@ -9,15 +9,17 @@ ohh_topic: 3006
 
 # Build your own AI-assisted personal health record
 
+A write-up of something I've been doing for a few months as a bit of an experiment.
+
+> **The idea**: collect every scrap of your own medical record into one folder on your computer, then let an LLM read, organise, and find patterns in it.
+
+<!-- more -->
+
 <aside class="source-note" markdown>
 
 **Privacy note:** This excerpt describes a June 2026 experiment. Claude Code can send file contents to a remote service even when the files are stored locally and model training is switched off. Try the workflow with fictional records first. Check any summary against the originals before relying on it.
 
 </aside>
-
-A write-up of something I've been doing for a few months as a bit of an experiment.
-
-> **The idea**: collect every scrap of your own medical record into one folder on your computer, then let an LLM read, organise, and find patterns in it.
 
 ## The workflow
 

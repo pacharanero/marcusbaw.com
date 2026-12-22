@@ -305,6 +305,7 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
 
 .md-typeset :is(h1, h2):has(+ .mb-share) {
   margin-bottom: 0.25rem;
+  text-wrap: balance;
 }
 
 .md-typeset .mb-share :is(a, button) {
@@ -701,6 +702,12 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
   text-align: left;
 }
 
+/* Keep long prompts and commands readable without horizontal scrolling. */
+.md-typeset .highlight pre > code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
 /* The opening paragraph, which is also the excerpt on the blog index. */
 .md-typeset .standfirst {
   max-width: 38rem;
@@ -1073,6 +1080,11 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
   padding: 1rem 1.25rem;
   border: 1px solid var(--mb-border);
   background-color: var(--mb-surface);
+}
+
+/* An opening note belongs with the introduction, before the first section. */
+.md-typeset .source-note:has(+ h2) {
+  margin-top: 1.25rem;
 }
 
 .md-typeset .source-note p {

@@ -13,6 +13,8 @@ Just starting off a bit of a thread about what coding tools us Clinicians Who Co
 
 The last year, and the last few months in particular, have seen an incredible acceleration in the capability of agentic coding tools, so my toolset has definitely shifted in that direction.
 
+<!-- more -->
+
 ## Editor
 
 My main text editor is still [VS Code](https://code.visualstudio.com/). I hear a lot of people are using [Cursor](https://cursor.com/), and the old-skool use [NeoVim](https://neovim.io/) of course

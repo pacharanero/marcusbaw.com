@@ -53,6 +53,8 @@ def posts():
         meta = yaml.safe_load(m.group(1)) or {}
         if meta.get("draft"):
             continue
+        if (meta.get("ohh_topic") or meta.get("forum_topic")) and "<!-- more -->" not in text[m.end():]:
+            sys.exit(f"{page.relative_to(ROOT)}: add <!-- more --> after the blog excerpt")
         heading = re.search(r"^# (.+)$", text[m.end():], re.M)
         title = meta.get("nav_title") or meta.get("title") or (heading.group(1).strip() if heading else None)
         if not title or not meta.get("date"):

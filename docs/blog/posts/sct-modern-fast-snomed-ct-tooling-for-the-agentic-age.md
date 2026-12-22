@@ -13,6 +13,8 @@ ohh_topic: 2956
 
 I had an interesting day today thinking about SNOMED-CT Terminology Servers and how inefficient it is to have to call a web server for SCT queries. I have always found it difficult to get started with SNOMED because of the requirement to set up a server, or to use one of the clunky web UIs.
 
+<!-- more -->
+
 I wanted a local-first SNOMED tool that I could understand and which I could play with on the command line. Maybe such things exist somewhere, but a decent search didn't turn up anything that was obviously easier to get to grips with than the Ontoservers and Snowstorms and suchlike.
 
 Using SNOMED and LLMs via a Web Terminology Server is likely to be incredibly slow, because of the latency of the web connection, then multiple queries required, and the relatively heavy context window overhead for LLMs of crafting REST queries compared to using `jq` or `ripgrep`.

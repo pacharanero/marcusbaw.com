@@ -18,7 +18,7 @@ theme:
   variant: modern
   custom_dir: overrides
   language: en
-  logo: assets/mb-mark.svg
+  logo: assets/mb-mark.svg#header
   favicon: assets/mb-mark.svg
   # Oswald is self-hosted by fonts.css in extra_css and the body uses the
   # system sans-serif stack; false stops the theme loading Google Fonts.

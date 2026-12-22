@@ -16,7 +16,7 @@ Legend: [~] in progress, [ ] not started. Remove closed items and keep their his
 - [~] **R37 - GitHub profile.** Change the website field to `https://marcusbaw.com` in GitHub settings or with the `user` scope on the `gh` login.
 - [ ] **HS-6 - Directory name.** Rename the local checkout from `marcusbaw.com-website` to `marcusbaw.com` to match the repository.
 - [~] **HS-7 - Social preview.** Marcus to upload `design/social-preview.png` (1200 × 630) under the GitHub repository's Settings, Social preview. Check the shared link shows the branded card.
-- [~] **HS-8 - Brand mark.** Compare the remaining candidates in the `designer` repository's `projects/marcusbaw-mark/` at favicon size and in monochrome. Exclude the ECG design. Once Marcus chooses, retain the SVG master, replace `docs/assets/mb-mark.svg` and record the reason in `site.md`.
+- [x] **HS-8 - Brand mark.** Marcus chose Splice on 22 December 2026 after the favicon, monochrome and header comparisons. The [visual identity](site.md#visual-identity) records the choice.
 
 ## Later
 

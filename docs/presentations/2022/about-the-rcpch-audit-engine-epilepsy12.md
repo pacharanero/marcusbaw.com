@@ -25,3 +25,11 @@ The background to the national Epilepsy12 audit and the new RCPCH Audit Engine p
 
 - Slides as PDF: [download](about-the-rcpch-audit-engine-epilepsy12.pdf)
 - Slides source: [rcpch/about-the-rcpch-audit-engine-epilepsy12](https://github.com/rcpch/about-the-rcpch-audit-engine-epilepsy12)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 2](about-the-rcpch-audit-engine-epilepsy12.pdf#page=2): National Audit of Epilepsy care for the first 12 months following diagnosis
+- [PDF p. 4](about-the-rcpch-audit-engine-epilepsy12.pdf#page=4): No API, meaning there is no way for other systems to send data automatically
+- [PDF p. 9](about-the-rcpch-audit-engine-epilepsy12.pdf#page=9): Relatively simple to integrate a Trust EPR with an external API

@@ -27,3 +27,11 @@ NHoS, the volunteer project to build an open source desktop operating system for
 
 - Slides as PDF: [download](nhos-redhat-leeds.pdf)
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2017-nhos-redhat-leeds)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 8](nhos-redhat-leeds.pdf#page=8): NHoS takes a Linux desktop and optimises it for the NHS.
+- [PDF p. 60](nhos-redhat-leeds.pdf#page=60): Hard dependencies on: Internet Explorer, Microsoft Word, Microsoft OneNote even!
+- [PDF p. 76](nhos-redhat-leeds.pdf#page=76): Open source from the first commit. Open governance under Apperta Foundation.

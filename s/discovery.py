@@ -302,6 +302,8 @@ def build_page(route, source, dates, repeated):
     if kind in ("presentation", "post") and meta.get("date"):
         record["date"] = str(meta["date"])
     if kind == "presentation":
+        if body.select_one("h2#slide-text"):
+            record["slide_text"] = url + "#slide-text"
         for key in ("event", "when", "location", "with"):
             if meta.get(key):
                 record[key] = meta[key]

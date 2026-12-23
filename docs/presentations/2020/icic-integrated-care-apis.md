@@ -23,3 +23,11 @@ A GP's view of why integrated care is so hard to deliver with today's clinical r
 [![First slide of the deck: Integrated cEHRs: why is it so hard to make integrated care work?](icic-integrated-care-apis.webp){ .deck-cover }](icic-integrated-care-apis.pdf)
 
 - Recording: [Watch on Vimeo (from 26 minutes)](https://vimeo.com/459265639#t=26m01s)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 4](icic-integrated-care-apis.pdf#page=4): ‘Human middleware’: humans compensate for deficiencies in the organisation’s systems.
+- [PDF p. 7](icic-integrated-care-apis.pdf#page=7): Siloed applications which do one thing in one organisation but have no integration options.
+- [PDF p. 20](icic-integrated-care-apis.pdf#page=20): Health Services - Booking and Appointments, Laboratory Tests, Phlebotomy, Radiology, Emergency care flows.

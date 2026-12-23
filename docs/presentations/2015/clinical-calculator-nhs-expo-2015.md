@@ -20,3 +20,11 @@ An extensible API for the results of important clinical calculations, such as gr
 [Open slides (PDF)](clinical-calculator-nhs-expo-2015.pdf){ .md-button .md-button--primary }
 
 [![First slide of the deck: Clinical calculation API](clinical-calculator-nhs-expo-2015.webp){ .deck-cover }](clinical-calculator-nhs-expo-2015.pdf)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 5](clinical-calculator-nhs-expo-2015.pdf#page=5): Sending a request to the server API with Postman
+- [PDF p. 6](clinical-calculator-nhs-expo-2015.pdf#page=6): Response comes back from API with height, weight, and BMI centile data.
+- [PDF p. 21](clinical-calculator-nhs-expo-2015.pdf#page=21): SMART App Gallery Pediatric Growth Chart. Growth Charts UK-WHO for Android by Chris Kelly.

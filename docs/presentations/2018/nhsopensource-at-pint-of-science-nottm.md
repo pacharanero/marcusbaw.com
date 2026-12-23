@@ -25,3 +25,11 @@ My open source talk for a general audience at Pint of Science: why the sharing c
 
 - Slides as PDF: [download](nhsopensource-at-pint-of-science-nottm.pdf)
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2018-nhsopensource-at-pint-of-science-nottm)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 31](nhsopensource-at-pint-of-science-nottm.pdf#page=31): Openly published, peer reviewed, verifiable, audited
+- [PDF p. 55](nhsopensource-at-pint-of-science-nottm.pdf#page=55): If nobody can examine the code, how do we know this medical device is safe?
+- [PDF p. 69](nhsopensource-at-pint-of-science-nottm.pdf#page=69): If you want to improve something and don't have the skills, with OSS you can hire someone to do it.

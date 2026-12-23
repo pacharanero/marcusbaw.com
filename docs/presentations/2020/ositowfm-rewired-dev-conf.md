@@ -24,3 +24,11 @@ An updated version of my talk on why open source is the only sustainable way to 
 
 - Slides as PDF: [download](ositowfm-rewired-dev-conf.pdf)
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2020-ositowfm-rewired-dev-conf)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 28](ositowfm-rewired-dev-conf.pdf#page=28): Openly published, peer reviewed, verifiable, audited
+- [PDF p. 43](ositowfm-rewired-dev-conf.pdf#page=43): If nobody can examine the code, how do we know this medical device is safe?
+- [PDF p. 52](ositowfm-rewired-dev-conf.pdf#page=52): If you want to improve something and don't have the skills, with OSS you can hire someone to do it.

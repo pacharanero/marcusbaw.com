@@ -24,3 +24,12 @@ Opening slides for the first UK health developer conference: why it exists, the 
 
 - Slides as PDF: [download](rewired-dev-conf-intro.pdf)
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2020-rewired-dev-conf-intro)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 5](rewired-dev-conf-intro.pdf#page=5): NHS Hack Day
+- [PDF p. 14](rewired-dev-conf-intro.pdf#page=14): Yes, jobs and notice board
+- [PDF p. 21](rewired-dev-conf-intro.pdf#page=21): National Record Locator API
+- [PDF p. 25](rewired-dev-conf-intro.pdf#page=25): Yes hashtag #DHRewired20

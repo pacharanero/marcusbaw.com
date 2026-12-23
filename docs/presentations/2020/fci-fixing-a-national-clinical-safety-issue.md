@@ -24,3 +24,11 @@ A webinar I chaired on the problems individual clinicians have in reporting and 
 [![First slide of the deck: Fixing a national clinical safety issue](fci-fixing-a-national-clinical-safety-issue.webp){ .deck-cover }](fci-fixing-a-national-clinical-safety-issue.pdf)
 
 - Recording: [Watch on YouTube](https://www.youtube.com/watch?v=lEhhv2qTxl8)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 5](fci-fixing-a-national-clinical-safety-issue.pdf#page=5): ‘Double-barreled’ drug names, aka compound preparations
+- [PDF p. 8](fci-fixing-a-national-clinical-safety-issue.pdf#page=8): It was not obvious how best to report the issue.
+- [PDF p. 9](fci-fixing-a-national-clinical-safety-issue.pdf#page=9): There are too many issues for anything other than a distributed “all clinical staff” surveillance response to be effective.

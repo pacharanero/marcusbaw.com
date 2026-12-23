@@ -35,6 +35,8 @@ Regenerate the year pages, the Presentations list and the Presentations nav from
 - `s/sync-talks` - rewrite them
 - `s/sync-talks --check` - fail if they are out of date (CI and the pre-commit hook)
 
+For a talk with public slides, add [selected slide text](../spec/site.md#searchable-slide-text-r49) to the talk page. To inspect a cleared PDF locally, run `pdftotext -f 6 -l 6 docs/presentations/2025/lets-talk-digital-clinical-safety.pdf -` (Poppler). Replace both numbers with the PDF page you want. Compare against the visible slide before adding a line such as `- [PDF p. 6](lets-talk-digital-clinical-safety.pdf#page=6): DCB0129 and DCB0160 (HSCA 2012)` under `## Slide text`. Recheck page links whenever a deck changes. After `s/build --strict`, run `.venv/bin/python s/test-discovery.py` to verify search and Markdown.
+
 ## `s/sync-youtube`
 
 Keep the YouTube pages (`docs/youtube/`) in step with the Everything Digital Health channel.
@@ -66,7 +68,7 @@ Replace a migrated forum topic with a pointer to the checked destination in `spe
 
 ## `s/new-talk`
 
-Create a talk page, register its short URL, and run `s/sync-talks`.
+Create a talk page, register its short URL, and run `s/sync-talks`. Fill in the description and summary. With `--slides`, replace the comment under `## Slide text` with reviewed extracts using the [procedure above](#ssync-talks).
 
 - `s/new-talk 2027 my-talk --title "My talk" --when "12 March 2027" --date 2027-03-12 --event "Event" --slides https://... --short mytalk --tag open-source`
 

@@ -23,3 +23,11 @@ The first version of my talk making the case for open source in medicine.
 
 - Slides as PDF: [download](nhsopensource-opensource.pdf)
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2014-nhsopensource-opensource)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 35](nhsopensource-opensource.pdf#page=35): Openly published, peer reviewed, verifiable, audited
+- [PDF p. 50](nhsopensource-opensource.pdf#page=50): If nobody can examine the code, how do we know this medical device is safe?
+- [PDF p. 59](nhsopensource-opensource.pdf#page=59): If you want to improve something and don't have the skills, with OSS you can hire someone to do it.

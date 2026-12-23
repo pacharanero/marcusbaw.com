@@ -116,6 +116,12 @@ A talk whose deck has no public web home still gets a talk page. If its PDF has 
 
 Every talk page has, in this order: title; date, event and location; a one-paragraph summary; an "Open slides" button with the short URL shown as text; the embedded deck in a 16:9 `deck-embed` frame (styled in `extra.css`); then links to the PDF, recording and source where they exist. Tags come from front matter. A PDF-only deck shows a first-page image linking to the PDF instead of an iframe; a Google Slides deck embeds its publish-to-web URL.
 
+### Searchable slide text (R49)
+
+Talk pages with public slides end with `## Slide text`. Select short passages that help someone find the talk by a term used on a slide. Link each to its PDF page (`#page=N`, counting from 1, including animation steps) or the corresponding slide in a public web deck. Keep period claims in context. Mark image descriptions explicitly. These are extracts, not transcripts of the speaker.
+
+Use only cleared, visible material. Compare the extracted text with the deck, correct broken ligatures and line breaks, and normalise capitals and punctuation for reading. Leave out speaker notes, hidden slides, personal details, third-party quotations and unreviewed OCR. Keep the existing rights and attribution of the deck. The [extraction procedure](../s/README.md#ssync-talks) runs locally when editing a talk. The build indexes the reviewed Markdown and exposes the section URL as `slide_text` in `content.json`.
+
 ### Where decks live
 
 Decision (Q25, 8 December 2026): Marcus's own web decks live in `pacharanero/presentations` and publish at `https://slides.marcusbaw.com/<year>-<slug>/`, where `<slug>` is the talk page's slug. Its specification owns the deck inventory and legacy redirects. This site owns the talk pages and PDFs, not the web decks.

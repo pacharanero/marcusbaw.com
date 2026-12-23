@@ -26,3 +26,12 @@ My slides for the debate: why the NHS should support front-line digital innovati
 
 - Slides as PDF: [download](lets-talk-digital-debate.pdf)
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2022-lets-talk-digital-debate)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 2](lets-talk-digital-debate.pdf#page=2): Why should we support front-line digital innovation?
+- [PDF p. 3](lets-talk-digital-debate.pdf#page=3): Mainstream doesn't start off mainstream.
+- [PDF p. 24](lets-talk-digital-debate.pdf#page=24): Openly advertise a willingness to support new ideas from within the organisation.
+- [PDF p. 30](lets-talk-digital-debate.pdf#page=30): Offer clinical, admin and patient user testing

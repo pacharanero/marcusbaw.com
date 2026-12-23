@@ -12,7 +12,7 @@
 #     --slides https://ohtf.github.io/rewired2027/ --short pews27 \
 #     --nav "Digital PEWS one year on (Rewired)" --tag child-health --tag open-source
 #
-# Then write the summary paragraph in the new page. Python rather than Bash
+# Then write the summary and select public slide text. Python rather than Bash
 # because it edits YAML and Markdown; see s/sync-talks.
 
 import argparse
@@ -106,7 +106,9 @@ def main():
                  + (f" Short URL: `marcusbaw.com/{args.short}`" if args.short else ""), "",
                  '<div class="deck-embed" markdown>',
                  f'<iframe src="{args.slides}" title="Slides: {args.title}" allow="fullscreen; screen-wake-lock" loading="lazy"></iframe>',
-                 "</div>", ""]
+                 "</div>", "",
+                 "## Slide text", "",
+                 "<!-- Add reviewed extracts: - [Slide N](direct slide URL): Text from the slide. -->", ""]
     else:
         body += ["- Slides: not online yet", ""]
 

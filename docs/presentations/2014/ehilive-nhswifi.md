@@ -27,3 +27,12 @@ The results of the 2014 national survey of WiFi access for NHS staff. Where WiFi
 - Slides as PDF: [download](ehilive-nhswifi.pdf)
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2014-ehilive-nhswifi)
 - Recording: [Watch on YouTube](https://www.youtube.com/watch?v=BcGu7kMHz-I)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 13](ehilive-nhswifi.pdf#page=13): In places where WiFi was present, local clinicians assumed everybody had similar levels of WiFi access.
+- [PDF p. 37](ehilive-nhswifi.pdf#page=37): Knowledge resources at the point of care
+- [PDF p. 65](ehilive-nhswifi.pdf#page=65): Information governance, security, device lockdown, authentication
+- [PDF p. 112](ehilive-nhswifi.pdf#page=112): Definite improvement over last year's results. Still only 50% of clinical staff have access though.

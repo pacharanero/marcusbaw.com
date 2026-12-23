@@ -23,3 +23,11 @@ My talk on why open source is the only sustainable way to build software for med
 
 - Slides as PDF: [download](opensourceistheonlyway.pdf)
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2015-opensourceistheonlyway)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 35](opensourceistheonlyway.pdf#page=35): Openly published, peer reviewed, verifiable, audited
+- [PDF p. 50](opensourceistheonlyway.pdf#page=50): If nobody can examine the code, how do we know this medical device is safe?
+- [PDF p. 59](opensourceistheonlyway.pdf#page=59): If you want to improve something and don't have the skills, with OSS you can hire someone to do it.

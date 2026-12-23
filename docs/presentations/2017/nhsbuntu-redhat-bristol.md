@@ -27,3 +27,12 @@ NHSbuntu, a group of enthusiasts building an open source desktop operating syste
 
 - Slides as PDF: [download](nhsbuntu-redhat-bristol.pdf)
 - Slides source: [NHSbuntu/nhsbuntu-redhat-bristol-2017.06.13](https://github.com/NHSbuntu/nhsbuntu-redhat-bristol-2017.06.13)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 8](nhsbuntu-redhat-bristol.pdf#page=8): NHSbuntu project: a group of enthusiasts, 6 months mainly volunteer effort
+- [PDF p. 60](nhsbuntu-redhat-bristol.pdf#page=60): Often heavily coupled to Windows ecosystem
+- [PDF p. 64](nhsbuntu-redhat-bristol.pdf#page=64): seamless clinical applications demo: TPP SystmOne
+- [PDF p. 80](nhsbuntu-redhat-bristol.pdf#page=80): Bioinformaticians deal in big genomic/phenotypic data. They routinely use Linux and OSS for this.

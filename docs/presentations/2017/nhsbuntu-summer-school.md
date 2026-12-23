@@ -25,3 +25,12 @@ NHSbuntu, the open source desktop operating system for the NHS, presented at the
 
 - Slides as PDF: [download](nhsbuntu-summer-school.pdf)
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2017-nhsbuntu-summer-school)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 8](nhsbuntu-summer-school.pdf#page=8): NHSbuntu project: a group of enthusiasts, 6 months mainly volunteer effort
+- [PDF p. 56](nhsbuntu-summer-school.pdf#page=56): PAS (Patient Administration Systems), EPR (Electronic Patient Record), GP Clinical Systems
+- [PDF p. 64](nhsbuntu-summer-school.pdf#page=64): seamless clinical applications demo: TPP SystmOne
+- [PDF p. 80](nhsbuntu-summer-school.pdf#page=80): Native Linux Identity Agent (for NHS Spine Smart cards)

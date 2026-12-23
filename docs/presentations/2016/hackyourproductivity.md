@@ -24,3 +24,12 @@ A hands-on workshop of simple ideas to speed up everyday computer work: password
 
 - Slides as PDF: [download](hackyourproductivity.pdf)
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2016-hackyourproductivity)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 40](hackyourproductivity.pdf#page=40): Pick an "incomplete": what most annoys, distracts, or interests you?
+- [PDF p. 48](hackyourproductivity.pdf#page=48): 5 stages: capture everything! Clarify, organize, plan, do.
+- [PDF p. 86](hackyourproductivity.pdf#page=86): Delete? Delegate? Respond? Defer?
+- [PDF p. 110](hackyourproductivity.pdf#page=110): How to make social media work for you

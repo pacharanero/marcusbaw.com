@@ -24,3 +24,14 @@ Practical rules for open sourcing a health software project: build a community, 
 
 - Slides as PDF: [download](howto-opensource-rewired-dev-conf.pdf)
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2020-howto-opensource-rewired-dev-conf)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 7](howto-opensource-rewired-dev-conf.pdf#page=7): Build a community around your code.
+- [PDF p. 18](howto-opensource-rewired-dev-conf.pdf#page=18): Use modern version control.
+- [PDF p. 21](howto-opensource-rewired-dev-conf.pdf#page=21): Be able to accept an external code contribution.
+- [PDF p. 24](howto-opensource-rewired-dev-conf.pdf#page=24): Write documentation that you can be proud of.
+- [PDF p. 31](howto-opensource-rewired-dev-conf.pdf#page=31): Be plugin-able. That way you don't need to develop everything that every user wants.
+- [PDF p. 40](howto-opensource-rewired-dev-conf.pdf#page=40): Embrace competition. You're not the only fish in a tiny pond any more.

@@ -4,8 +4,6 @@ Legend: [~] in progress, [ ] not started. Remove closed items and keep their his
 
 ## Archive
 
-- [~] **R49 - Searchable slide text.** Extract reviewed text from cleared slides into the talk pages and check site search and Markdown output.
-
 - [~] **R18 - Earlier presentations.** Fill in missing events and dates (Q20). Check the [early deck review](content-inventory.md#export-review-r40-20-december-2026) before clearing any slides for the presentations repository (Q26).
 - [~] **R23 - Recordings.** The cSUS results webinar and NHS Hack Day briefing need clearance before upload to Marcus's YouTube channel. See `.private/recordings/youtube-uploads.md`.
 - [~] **R24 - Older writing.** Choose further posts from [Open Health Hub candidates](other-writing.md#open-health-hub-candidates) with Marcus (Q23). Keep original dates and discussion links.

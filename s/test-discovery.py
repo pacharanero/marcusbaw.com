@@ -23,6 +23,39 @@ loader.exec_module(performance)
 
 
 class Discovery(unittest.TestCase):
+    def test_searchable_slides(self):
+        records = json.loads((SITE / "content.json").read_text())
+        index = json.loads((SITE / "search.json").read_text())
+        sections = {
+            BASE + item["location"]: item["text"]
+            for item in index["items"] if item["location"].endswith("#slide-text")
+        }
+        self.assertTrue(sections)
+        for talk in records:
+            if talk["type"] != "presentation":
+                continue
+            with self.subTest(url=talk["url"]):
+                anchor = talk["url"] + "#slide-text"
+                if not (talk.get("slides") or talk.get("pdf")):
+                    self.assertNotIn("slide_text", talk)
+                    self.assertNotIn(anchor, sections)
+                    continue
+                self.assertEqual(talk.get("slide_text"), anchor)
+                self.assertIn(anchor, sections)
+                entries = BeautifulSoup(sections[anchor], "html.parser").find_all("li")
+                self.assertTrue(entries)
+                md = (SITE / talk["markdown"].removeprefix(BASE)).read_text()
+                _, heading, extracts = md.partition("## Slide text\n")
+                self.assertTrue(heading)
+                links = re.findall(r"^- \[.+?\]\((https?://.+?)\): ", extracts, re.M)
+                self.assertEqual(len(links), len(entries))
+                for entry in entries:
+                    _, separator, passage = entry.get_text().partition(": ")
+                    self.assertTrue(separator and passage)
+                    self.assertIn(passage, extracts)
+                if "pdf" in talk:
+                    self.assertIn(talk["pdf"] + "#page=", extracts)
+
     def test_public_pages(self):
         records = json.loads((SITE / "content.json").read_text())
         urls = {r["url"] for r in records}

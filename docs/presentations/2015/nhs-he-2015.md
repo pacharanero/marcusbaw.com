@@ -25,3 +25,10 @@ A tour of my work at the time: why open source is the only way, the GP curriculu
 
 - Slides as PDF: [download](nhs-he-2015.pdf)
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2015-nhs-he-2015)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 4](nhs-he-2015.pdf#page=4): HANDIHealth, BCS Primary Health, RCGP Health Informatics Group
+- [PDF p. 10](nhs-he-2015.pdf#page=10): The GP curriculum update (& informatics), the state of staff WiFi in the NHS, software as a service in eHealth

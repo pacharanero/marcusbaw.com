@@ -24,3 +24,11 @@ Progress is making difficult things less difficult. Health IT is hard, and no mo
 
 - Slides as PDF: [download](handi-service-based-architecture.pdf)
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2015-handi-service-based-architecture)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 9](handi-service-based-architecture.pdf#page=9): Things that were hard in the past get made easier which enables the next innovators to tackle the next hard problem and make that easier.
+- [PDF p. 41](handi-service-based-architecture.pdf#page=41): Clinical calculator wraps clinical calculations in a simple API.
+- [PDF p. 56](handi-service-based-architecture.pdf#page=56): API based N3 storage, semantically-aware cloud storage (openEHR-aaS?), clinical decision support

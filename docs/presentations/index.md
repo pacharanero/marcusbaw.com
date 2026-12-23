@@ -5,7 +5,7 @@ description: Talks by Marcus Baw since 2003 on open source, clinical safety, chi
 
 # Presentations
 
-Every talk I have a record of, newest first, from clinical teaching in 2003 to open source health technology today. Where the slides are online, the talk page embeds them so you can read them without leaving the site. Use the years in the menu, or search, to find a talk.
+Every talk I have a record of, newest first, from clinical teaching in 2003 to open source health technology today. Use the years in the menu or search for a phrase from a talk. Search includes selected slide text, with links to the original slides. For example, [DCB0160 appears in the 2025 clinical safety talk](2025/lets-talk-digital-clinical-safety.md#slide-text).
 
 [Browse by topic](../topics/index.md) for talks alongside related articles and projects.
 

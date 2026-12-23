@@ -26,3 +26,11 @@ The apps and tools I recommend to GPs to make clinical and administrative work q
 
 - Slides as PDF: [download](phcsg-education-day-apps-for-gps.pdf)
 - Recording: [Watch on YouTube](https://www.youtube.com/watch?v=UBaqhKyyRbw)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 3](phcsg-education-day-apps-for-gps.pdf#page=3): A few good clinical apps? But would a GP really use these instead of the web?
+- [PDF p. 16](phcsg-education-day-apps-for-gps.pdf#page=16): Easy and convenient gathering of information for CPD, appraisal, revalidation, 360° feedback
+- [PDF p. 25](phcsg-education-day-apps-for-gps.pdf#page=25): Bookings APIs - GP, hospital, social care, ambulances, blood tests, physio

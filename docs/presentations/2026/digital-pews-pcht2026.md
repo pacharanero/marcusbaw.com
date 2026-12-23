@@ -32,3 +32,14 @@ The Digital PEWS chart shown is pre-alpha and not for clinical use. Patient data
 - Recording: [How to get Digital PEWS charts everywhere without the pain](https://www.youtube.com/watch?v=OxCY8Hgc3GQ), on Everything Digital Health
 - Slides source: [pacharanero/presentations](https://github.com/pacharanero/presentations/tree/live/2026-digital-pews-pcht2026), imported from [ohtf/pcht2026](https://github.com/ohtf/pcht2026)
 - Project: [ohtf/digital-pews](https://github.com/ohtf/digital-pews)
+
+## Slide text
+
+Selected extracts. Links open the corresponding slide.
+
+- [Slide 5](https://slides.marcusbaw.com/2026-digital-pews-pcht2026/#5): Who thinks we should have one standardised Digital PEWS Chart across the NHS?
+- [Slide 7](https://slides.marcusbaw.com/2026-digital-pews-pcht2026/#7): Clinical safety checks on complex and clinically risky functionality (escalations?!)
+- [Slide 13](https://slides.marcusbaw.com/2026-digital-pews-pcht2026/#13): One specification, thirty different Santas
+- [Slide 14](https://slides.marcusbaw.com/2026-digital-pews-pcht2026/#14): Designed to be embeddable in multiple EPRs
+- [Slide 20](https://slides.marcusbaw.com/2026-digital-pews-pcht2026/#20): Collate NHS PDF charts + all available SPOT specifications
+- [Slide 21](https://slides.marcusbaw.com/2026-digital-pews-pcht2026/#21): The riskiest part: escalation

@@ -26,3 +26,13 @@ Why assessing child growth matters, and how the RCPCH Digital Growth Charts API 
 </div>
 
 - Slides as PDF: [download](rcpch-dgc-bcs-phcsg-conference.pdf)
+
+## Slide text
+
+Selected extracts. Links open the corresponding page of the PDF.
+
+- [PDF p. 2](rcpch-dgc-bcs-phcsg-conference.pdf#page=2): Why assess child growth? Growth is a potent diagnostic marker of child health.
+- [PDF p. 9](rcpch-dgc-bcs-phcsg-conference.pdf#page=9): LMS = Series of Normal distributions
+- [PDF p. 27](rcpch-dgc-bcs-phcsg-conference.pdf#page=27): So we built a Growth Charts API Server digital-growth-charts-server
+- [PDF p. 33](rcpch-dgc-bcs-phcsg-conference.pdf#page=33): Making the APIs Sustainable
+- [PDF p. 43](rcpch-dgc-bcs-phcsg-conference.pdf#page=43): Centile curves are functions of L M and S curves. So if L M and S curves are smooth, centiles are too.

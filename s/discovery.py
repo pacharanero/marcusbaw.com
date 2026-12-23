@@ -184,6 +184,7 @@ def graph(record, meta):
         for prefix, name in (
             ("blog/", "Blog"),
             ("presentations/", "Presentations"),
+            ("topics/", "Topics"),
             ("making/", "Making"),
             ("youtube/", "YouTube"),
         ):
@@ -372,6 +373,7 @@ def main():
         "projects/",
         "publications/",
         "presentations/",
+        "topics/",
         "blog/",
         "media/",
         "youtube/",

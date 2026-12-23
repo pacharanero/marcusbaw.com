@@ -1,8 +1,10 @@
 # Roadmap
 
-Legend: [~] in progress, [ ] not started. Remove closed items and keep their history in Git. Never renumber or reuse codes. R1 to R47 and HS-1 to HS-9 have been assigned.
+Legend: [~] in progress, [ ] not started. Remove closed items and keep their history in Git. Never renumber or reuse codes. R1 to R49 and HS-1 to HS-9 have been assigned.
 
 ## Archive
+
+- [~] **R49 - Searchable slide text.** Extract reviewed text from cleared slides into the talk pages and check site search and Markdown output.
 
 - [~] **R18 - Earlier presentations.** Fill in missing events and dates (Q20). Check the [early deck review](content-inventory.md#export-review-r40-20-december-2026) before clearing any slides for the presentations repository (Q26).
 - [~] **R23 - Recordings.** The cSUS results webinar and NHS Hack Day briefing need clearance before upload to Marcus's YouTube channel. See `.private/recordings/youtube-uploads.md`.

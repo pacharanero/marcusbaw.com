@@ -52,9 +52,9 @@ Top-level tabs are organised by content type. Years appear in the sidebar inside
 | Making | `/making/`, `/making/wood-wash/` | Yes (R32): Instructables builds as photo cards, and Wood Wash as its own page |
 | Music | `/music/` | Yes (R32): recordings Marcus plays guitar on, and Cawoodstock |
 
-Nav order: Home, CV, Presentations, Projects, Publications, Media, YouTube, Blog, Making, Music, then Tags. The eleven tabs fit on one row at desktop widths (checked from 1220 px, where tabs appear); below 76.25em the theme moves them into the drawer menu. Professional sections come first in the nav; Making and Music come last, before the Tags utility page, so the site still reads as a professional home on first view (Q16, Q17).
+Nav order: Home, CV, Presentations, Projects, Publications, Media, YouTube, Blog, Making, Music, then Topics. The eleven tabs fit on one row at desktop widths (checked from 1220 px, where tabs appear); below 76.25em the theme moves them into the drawer menu.
 
-Tags (`/tags/`) give the cross-cutting topic view, for example open source, clinical safety or growth charts across talks, posts, appearances and projects. They come after the first release (R17).
+Topics (R48) gives readers a route through the archive by subject. Each page under `/topics/` connects selected work across sections and explains how it fits together. Keep these selections editorial. The full tag listing (R17) stays at `/tags/`, linked from the Topics menu and index.
 
 Decision: tabs by type, not by year. The first idea was a top tab per year for a presentations-only site, but with several content types and talks spread over more than 20 years, year tabs would crowd out the other sections.
 
@@ -142,7 +142,7 @@ Decision (Q1, Q2 and Q3, 4 December 2026):
 - Every current talk has a short URL at the top level, such as `marcusbaw.com/pews`, created with the `redirects` plugin. Older talks get one only if they need it.
 - A short URL opens the deck directly, because it is what the AV desk and the audience type. Where the deck repo is Marcus's own, its final slide links to the talk page.
 - GitHub Pages cannot issue server-side redirects, so these are HTML pages that redirect in the browser. Test them in an ordinary browser before relying on them at an event.
-- Reserved top-level names that a short URL must never use: `cv`, `blog`, `presentations`, `projects`, `publications`, `media`, `making`, `music`, `recipes`, `tags`, `youtube`, `assets`, `search`, `stylesheets`, `feed_rss_created.xml`, `feed_rss_updated.xml`, `feed_json_created.json`, `feed_json_updated.json`, `rss.xsl`, `search.json`, `sitemap.xml`, `robots.txt`, `llms.txt`, `index.md`, `content.json`, `redirect.json`, `404.html`, `CNAME`, and the old Hugo paths that now redirect: `about`, `archive`, `posts`, `_posts`, `categories`, `series`, `page`. Add any new top-level path here when it is created.
+- Reserved top-level names that a short URL must never use: `cv`, `blog`, `presentations`, `projects`, `publications`, `media`, `making`, `music`, `recipes`, `tags`, `topics`, `youtube`, `assets`, `search`, `stylesheets`, `feed_rss_created.xml`, `feed_rss_updated.xml`, `feed_json_created.json`, `feed_json_updated.json`, `rss.xsl`, `search.json`, `sitemap.xml`, `robots.txt`, `llms.txt`, `index.md`, `content.json`, `redirect.json`, `404.html`, `CNAME`, and the old Hugo paths that now redirect: `about`, `archive`, `posts`, `_posts`, `categories`, `series`, `page`. Add any new top-level path here when it is created.
 - Short URLs in use: `pews` (PCHT 2026).
 
 ### Rejected alternative: user-site custom domain

@@ -36,7 +36,7 @@ intro:
 
 </div>
 
-[All presentations](presentations/index.md) · [Media](media/index.md) · [Blog](blog/index.md)
+[All presentations](presentations/index.md) · [Media](media/index.md) · [Blog](blog/index.md) · [Browse by topic](topics/index.md)
 
 ## What I work on
 

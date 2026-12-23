@@ -311,4 +311,11 @@ nav:
       - making/index.md
       - Wood Wash: making/wood-wash.md
   - Music: music/index.md
-  - Tags: tags.md
+  - Topics:
+      - topics/index.md
+      - Open source in healthcare: topics/open-source.md
+      - Clinical safety: topics/clinical-safety.md
+      - SNOMED CT and clinical terminology: topics/clinical-terminology.md
+      - Growth charts and child health: topics/child-health.md
+      - AI and clinicians who code: topics/clinicians-who-code.md
+      - Tags: tags.md

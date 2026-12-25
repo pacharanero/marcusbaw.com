@@ -9,6 +9,12 @@ precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Marcus Baw"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
 
+[[annotations]]
+path = "docs/blog/posts/opengpsocs-2013-manifesto.md"
+precedence = "override"
+SPDX-FileCopyrightText = "2013 Ewan Davis, Rob Dyke and Marcus Baw"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
 # Slide decks published as PDFs and their first-slide images. Marcus's own
 # text in them may be reused under CC-BY-SA-4.0, but they also contain logos,
 # screenshots and photographs owned by others, so the files as a whole carry

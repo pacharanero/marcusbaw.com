@@ -147,10 +147,11 @@ def graph(record, meta):
     if route in ("", "cv/"):
         page.update({"@type": "ProfilePage", "mainEntity": PERSON})
     elif record["type"] == "post":
+        authors = [PERSON] + [{"@type": "Person", "name": name} for name in record.get("coauthors", [])]
         page["mainEntity"] = {
             "@type": "BlogPosting",
             "headline": record["title"],
-            "author": PERSON,
+            "author": authors if len(authors) > 1 else PERSON,
             "datePublished": record["date"],
             "url": url,
             "mainEntityOfPage": url,
@@ -234,7 +235,7 @@ def markdown(body, record):
         card.string = card.get_text(" · ", strip=True)
         card.wrap(BeautifulSoup("<p></p>", "html.parser").p)
     lines = [
-        f"Author: {AUTHOR}",
+        "Authors: " + ", ".join([AUTHOR, *record["coauthors"]]) if record.get("coauthors") else f"Author: {AUTHOR}",
         "Canonical: " + record["url"],
         f"Text licence: [CC BY-SA 4.0]({LICENCE}). Linked works and third-party material retain their own licences.",
     ]
@@ -301,6 +302,11 @@ def build_page(route, source, dates, repeated):
         record["modified"] = dates[src]
     if kind in ("presentation", "post") and meta.get("date"):
         record["date"] = str(meta["date"])
+    if kind == "post" and "coauthors" in meta:
+        names = meta["coauthors"]
+        if not isinstance(names, list) or not all(isinstance(n, str) and n.strip() for n in names):
+            raise ValueError(f"Expected a list of coauthor names: {url}")
+        record["coauthors"] = names
     if kind == "presentation":
         if body.select_one("h2#slide-text"):
             record["slide_text"] = url + "#slide-text"

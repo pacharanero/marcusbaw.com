@@ -14,6 +14,8 @@ description: The case for open source in medicine, with examples from NHSbuntu, 
 
 ## Who looks after the software?
 
+[The openGPSoC manifesto](../blog/posts/opengpsocs-2013-manifesto.md) proposed separating GP records from the software used to manage them so practices could change supplier without losing access to their data.
+
 The [NHSbuntu and NHoS timeline](../projects/index.md#nhsbuntu-and-nhos) follows an operating system for the NHS from launch to closure. The [RCPCH Incubator](../projects/index.md#rcpch-incubator) took a different approach, building components that other systems can use.
 
 - [RCPCH incubator: a new model for building open, sustainable digital health](../publications/index.md#journal-articles) (*Archives of Disease in Childhood*, 2026)

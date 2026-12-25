@@ -17,5 +17,6 @@ How do developers know when a change to software affects a clinical hazard? [Mak
 - [Fixing a national clinical safety issue](../presentations/2020/fci-fixing-a-national-clinical-safety-issue.md) (Faculty of Clinical Informatics, 2020)
 - [Clinical autocomplete: how not to do it](../blog/posts/clinical-autocomplete-how-not-to-do-it.md) examines the choices offered to a clinician entering a diagnosis.
 - [Digital PEWS](../presentations/2026/digital-pews-pcht2026.md) looks at escalation when a child deteriorates.
+- [The PDS sensitive flag](../blog/posts/the-s-flag-pds-sensitive-flag-and-the-summary-care-record.md) explains how protecting a patient’s location affects access to their Summary Care Record.
 
 More: [clinical safety videos](../youtube/topics.md#clinical-safety) and [clinical terminology](clinical-terminology.md).

@@ -224,3 +224,5 @@ Member of the Joint GP IT Committee's SNOMED CT expert group for the RCGP Health
 A community interest company proposing an open-source, foundation-governed alternative in the GP IT market, then dominated by a handful of suppliers.
 
 Talk: [openGPSoC: fixing a broken market](../presentations/2012/opengpsoc.md) (2012)
+
+[The 2013 manifesto](../blog/posts/opengpsocs-2013-manifesto.md), with Ewan Davis and Rob Dyke

@@ -27,6 +27,8 @@ Numbered candidates for Marcus to choose from (Q23, 8 December 2026). The number
 
 ### Guides
 
+Imported on 25 December 2026: [OHH-11 beginner’s guide](../docs/blog/posts/how-nhs-smart-cards-work-a-beginners-guide.md) and [technical extracts](../docs/blog/posts/how-nhs-smart-cards-work-a-slightly-more-technical-guide.md), [OHH-12](../docs/blog/posts/eli5-how-gp-connect-works.md) and [OHH-13](../docs/blog/posts/the-s-flag-pds-sensitive-flag-and-the-summary-care-record.md). OHH-13 is a dated snapshot of the public wiki.
+
 Imported on 21 December 2026: [OHH-9](../docs/blog/posts/build-your-own-ai-assisted-personal-health-record.md) and [OHH-10](../docs/blog/posts/coding-tools-in-2026.md). OHH-9 omits the local-only processing claim and adds a separate privacy note because Claude Code can send document contents to a remote service.
 
 | # | Topic | Date | Title | Suggested | Note |
@@ -51,6 +53,8 @@ Imported on 21 December 2026: [OHH-9](../docs/blog/posts/build-your-own-ai-assis
 | OHH-21 | [2906](https://openhealthhub.org/t/2014-original-centile-app-screenshots/2906) | 2025-12-27 | 2014 original centile app screenshots | Link | Two screenshots for the growth charts Projects entry |
 
 ### Project moments
+
+Imported on 25 December 2026: [OHH-22](../docs/blog/posts/opengpsocs-2013-manifesto.md), credited to Ewan Davis, Rob Dyke and Marcus Baw under the manifesto’s CC BY-SA notice. The post retains the 2015 forum date and links to the 2013 original.
 
 Imported on 21 December 2026: [OHH-30](../docs/blog/posts/sct-modern-fast-snomed-ct-tooling-for-the-agentic-age.md) and [OHH-31](../docs/blog/posts/do-we-need-an-open-health-technology-foundation.md).
 

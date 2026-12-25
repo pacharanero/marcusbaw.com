@@ -205,6 +205,10 @@ Burnt orange passes AA for text on paper only narrowly, so in the light scheme i
 - Later, the CV's talks and publications sections link to their site pages, and a PDF CV is produced from the same source (R16). Use WeasyPrint or a print stylesheet; the `with-pdf` plugin is unsupported in Zensical.
 - After launch, the three CV topics on bawmedical.co.uk are retired and redirected to `marcusbaw.com/cv/` like every other migrated topic (R34). That is a public change on another site and needs Marcus's approval.
 
+## Related work (R50)
+
+The production build appends a Related section to posts and talks after collecting the public pages. A guide that links to both works takes priority. Otherwise, suggestions need a shared tag. Shared words in titles and descriptions give more weight to specific terms. Show at most one post, one talk and one guide that includes this page. Skip links already in the body. Keep navigation out of article text, feeds and the search index. Use `s/build --strict` to preview the result, since `s/docs` serves Zensical without post-processing.
+
 ## Blog
 
 - Uses the Zensical `blog` plugin with posts in `docs/blog/posts/` and the default `{date}/{slug}` URLs. The `rss` plugin publishes the feed.

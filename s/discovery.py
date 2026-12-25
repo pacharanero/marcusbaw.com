@@ -15,6 +15,8 @@ import yaml
 from bs4 import BeautifulSoup, Comment, SoupStrainer
 from markdownify import MarkdownConverter
 
+from related import add_navigation
+
 SITE = Path("site")
 CONFIG = yaml.safe_load(Path("mkdocs.yml").read_text())
 BASE = CONFIG["site_url"]
@@ -249,7 +251,7 @@ def markdown(body, record):
     return "# " + record["title"] + "\n\n" + "  \n".join(lines) + "\n\n" + text + "\n"
 
 
-def build_page(route, source, dates, repeated):
+def build_page(route, source, dates, repeated, links=None):
     path = SITE / route / "index.html"
     html = path.read_text()
     url = BASE + route
@@ -267,6 +269,8 @@ def build_page(route, source, dates, repeated):
     ):
         raise ValueError(f"Invalid sitemap entry: {url}")
     body = article(soup, url)
+    if links is not None:
+        links[route] = {a["href"].split("#")[0] for a in body.select("a[href]")}
     src, meta = source
     title = body.h1.get_text(" ", strip=True)
     description = head.select_one('meta[name="description"]')["content"]
@@ -352,6 +356,7 @@ def main():
     dates = revisions()
     tree = ET.parse(SITE / "sitemap.xml")
     pages = {}
+    links = {}
     titles = set()
     for node in tree.findall(f"{{{NS}}}url"):
         url = node.findtext(f"{{{NS}}}loc")
@@ -359,7 +364,7 @@ def main():
         if not url.startswith(BASE) or ".." in route or route.startswith("/") or route in pages:
             raise ValueError(f"Invalid or duplicate URL: {url}")
         source = (None, {}) if re.fullmatch(r"blog/page/\d+/", route) else files[route]
-        record = build_page(route, source, dates, repeated)
+        record = build_page(route, source, dates, repeated, links)
         if record["title"] in titles:
             raise ValueError(f"Duplicate page title: {record['title']}")
         titles.add(record["title"])
@@ -369,6 +374,7 @@ def main():
     missing = files.keys() - pages.keys()
     if missing:
         raise ValueError(f"Public pages missing from sitemap: {sorted(missing)}")
+    add_navigation(SITE, pages, links)
     ET.register_namespace("", NS)
     ET.indent(tree)
     tree.write(SITE / "sitemap.xml", encoding="utf-8", xml_declaration=True)

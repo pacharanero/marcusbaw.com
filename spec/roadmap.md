@@ -1,6 +1,6 @@
 # Roadmap
 
-Legend: [~] in progress, [ ] not started. Remove closed items and keep their history in Git. Never renumber or reuse codes. R1 to R49 and HS-1 to HS-9 have been assigned.
+Legend: [~] in progress, [ ] not started. Remove closed items and keep their history in Git. Never renumber or reuse codes. R1 to R50 and HS-1 to HS-9 have been assigned.
 
 ## Archive
 

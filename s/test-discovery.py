@@ -14,7 +14,7 @@ from unittest.mock import patch
 from xml.etree import ElementTree
 
 import discovery
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, SoupStrainer
 from discovery import BASE, SITE
 
 loader = SourceFileLoader("performance", "s/search-performance")
@@ -23,6 +23,25 @@ loader.exec_module(performance)
 
 
 class Discovery(unittest.TestCase):
+    def test_related_navigation(self):
+        pages = json.loads((SITE / "content.json").read_text())
+        public = {row["url"].removeprefix(BASE): row for row in pages}
+        for route, page in public.items():
+            with self.subTest(route=route):
+                html = (SITE / route / "index.html").read_text()
+                related = SoupStrainer("nav", attrs={"aria-label": "Related"})
+                navs = BeautifulSoup(html, "html.parser", parse_only=related)
+                if page["type"] not in ("post", "presentation"):
+                    self.assertIsNone(navs.nav)
+                    continue
+                links = [a["href"].lstrip("/") for a in navs.select("a")]
+                self.assertTrue(links)
+                self.assertNotIn(route, links)
+                self.assertEqual(len(links), len({public[link]["type"] for link in links}))
+                for link in links:
+                    if public[link]["type"] == "page":
+                        self.assertTrue(link.startswith("topics/"))
+
     def test_searchable_slides(self):
         records = json.loads((SITE / "content.json").read_text())
         index = json.loads((SITE / "search.json").read_text())
@@ -88,9 +107,13 @@ class Discovery(unittest.TestCase):
                 self.assertEqual(page["isPartOf"]["@id"], website["@id"])
                 if row["type"] == "post":
                     self.assertEqual(page["mainEntity"]["datePublished"], row["date"])
+                    if row.get("coauthors"):
+                        self.assertEqual([a["name"] for a in page["mainEntity"]["author"][1:]], row["coauthors"])
                 if "pdf" in row:
                     self.assertTrue((SITE / row["pdf"].removeprefix(BASE)).is_file())
                 md = (folder / "index.md").read_text()
+                for name in row.get("coauthors", []):
+                    self.assertIn(name, md.split("Canonical:")[0])
                 self.assertIn("Canonical: " + url, md)
                 self.assertNotRegex(md, r"<!--|<script\b|\.private/|\]\((?:\.{0,2}/|javascript:)")
         self.assertIn("I build open-source software", (SITE / "index.md").read_text())

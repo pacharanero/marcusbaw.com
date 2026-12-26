@@ -24,6 +24,7 @@ Legend: [~] in progress, [ ] not started. Remove closed items and keep their his
 <details>
 <summary>R42 options and launch checks</summary>
 
+- **Signup form:** [Build Public](https://buildpublic.io/#join) uses an inline Framer form with separate consent for event emails. Its mailing-list provider is unknown. Consider an email-only HTML form on the homepage and below blog posts, with RSS alongside. Check whether [self-hosted listmonk](https://listmonk.app/) can handle double opt-in and unsubscribe within budget using the existing Mailgun account.
 - **Automatic sends:** check maintenance, first-run behaviour and permanent bounces for phpList with the [RSS Feed](https://github.com/bramley/phplist-plugin-rssfeed) and [Mailgun](https://github.com/bramley/phplist-plugin-mailgun) plugins. Compare Brevo Free and Buttondown Basic on daily limits and UK prices.
 - **Manual sends:** listmonk handles signup and unsubscribe but needs an RSS integration. Allow 3-5 engineer-days for a GitHub Actions and Mailgun alternative with a separate consent backend. Check Mailgun allowances and unsubscribe scope.
 - **Paid subscriptions:** consider [Ghost](https://ghost.org/pricing/) and Stripe fees. Check [self-hosted Ghost's Mailgun requirements](https://docs.ghost.org/newsletters), hosting costs, existing URLs and Git publishing.

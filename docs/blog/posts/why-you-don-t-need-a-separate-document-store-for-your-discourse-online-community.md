@@ -24,7 +24,7 @@ What the users *think* they want is a cloud based ‘directory structure’ into
 
 Having had a great deal of experience with this kind of file storage user request while running *Discourse-as-a-Service* for numerous professional communities in healthcare technology and related fields - **I’m going to tell you now why I don’t think you need it.**
 
-> ![Industry standard naming conventions for confusing and chaotic shared document stores (official, final, final v7.7)](why-you-don-t-need-a-separate-document-store-for-your-discourse-online-community/edxuG9bjBUfTDbizJ5ziQkDkui0.png)
+> ![Industry standard naming conventions for confusing and chaotic shared document stores (official, final, final v7.7)](why-you-don-t-need-a-separate-document-store-for-your-discourse-online-community/edxuG9bjBUfTDbizJ5ziQkDkui0.png){ width="431" height="216" }
 > <small>Industry standard naming conventions for confusing and chaotic shared document stores (official, final, final v7.7)</small>
 
 ### The Tragedy of The Commons

@@ -1095,9 +1095,14 @@ html [data-md-color-scheme] .md-footer-meta.md-typeset a:is(:focus, :hover),
 }
 
 .md-typeset .source-note p:has(.md-button) {
-  flex: 0 0 auto;
+  flex: 0 1 auto;
+  min-width: 0;
 }
 
 .md-typeset .source-note .md-button {
   margin: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
 }

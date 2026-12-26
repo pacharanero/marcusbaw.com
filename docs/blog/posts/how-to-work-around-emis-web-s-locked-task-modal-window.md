@@ -19,4 +19,4 @@ I thought of a simple way round this which is to compose your referral (or other
 
 This workaround also gets round some of the text editing bugs in the EMIS Web Task window (text selection and overwriting actually *inserts* which is a concern as it would be very easy to think you had deleted some text but inadvertently it is still included; also copy-and-paste on top of existing text fails in the same way). I would report this bug to EMIS - if there was some kind of open bug reporting facility…..
 
-![emis-web-notepad-tasks](how-to-work-around-emis-web-s-locked-task-modal-window/jjOTWYiEcf1mTKnOYQq4xqN5QMd.png)
+![emis-web-notepad-tasks](how-to-work-around-emis-web-s-locked-task-modal-window/jjOTWYiEcf1mTKnOYQq4xqN5QMd.png){ width="1023" height="620" }

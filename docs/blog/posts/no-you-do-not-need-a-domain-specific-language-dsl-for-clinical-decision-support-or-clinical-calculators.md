@@ -10,7 +10,7 @@ nav_title: "No DSL needed for clinical decision support"
 
 # No, you do not need a Domain Specific Language (DSL) for Clinical Decision Support or Clinical Calculators.
 
-> ![A Swiss Army knife fitted with a full-size machete, an axe, a pipe wrench and a corkscrew](no-you-do-not-need-a-domain-specific-language-dsl-for-clinical-decision-support-or-clinical-calculators/iQQic0kgxLMOr5tS9iZ2MlLA2Lf.jpeg)
+> ![A Swiss Army knife fitted with a full-size machete, an axe, a pipe wrench and a corkscrew](no-you-do-not-need-a-domain-specific-language-dsl-for-clinical-decision-support-or-clinical-calculators/iQQic0kgxLMOr5tS9iZ2MlLA2Lf.jpeg){ width="570" height="427" }
 > <small>Image credit - unknown (image [link](https://www.bladeforums.com/threads/useless-knives.1615076/page-5)) - found through searching ‘useless tools’</small>
 
 Otherwise known as Computable Biomedical Knowledge artefacts, or perhaps less pompously as Digital Clinical Tools, clinical decision support and clinical calculators *could* be built quite simply using mainstream programming languages. This is what I would regard as positive effort towards solving a problem. Libraries of testable, open source, reusable code, each solving one problem in the huge problem space of medicine.

@@ -9,7 +9,7 @@ forum_topic: 116
 
 # Clinical Software Usability Questions
 
-![cSUS-logo-finalRGB](clinical-software-usability-questions/kt9Pd2wkJt6583r77bjkk8N6uXe.jpeg) 
+![cSUS-logo-finalRGB](clinical-software-usability-questions/kt9Pd2wkJt6583r77bjkk8N6uXe.jpeg){ width="842" height="370" }
 
 Mirrored here from <https://www.openhealthhub.org/t/clinical-software-usability-questions/456>
 

@@ -46,7 +46,7 @@ paste()
 
 * [Terminator](https://terminator-gtk3.readthedocs.io/en/latest/) for 4-panel terminal and lots of layout presets. I have presets for when I want one huge terminal for demoing online, and for bright outdoor sunlight!)
 
-![Terminator terminal split into four panes](what-i-use-2021/fc15TH9zHTFGI9FPHeEqISKe7dH.jpeg) ![Terminator with one large terminal and big text, for demonstrating online](what-i-use-2021/aodkbKpNvTB7Mleb0F9sbhLv4am.png) 
+![Terminator terminal split into four panes](what-i-use-2021/fc15TH9zHTFGI9FPHeEqISKe7dH.jpeg){ width="3840" height="2096" loading="lazy" } ![Terminator with one large terminal and big text, for demonstrating online](what-i-use-2021/aodkbKpNvTB7Mleb0F9sbhLv4am.png){ width="3840" height="2093" loading="lazy" }
 
 * [ZSH](https://www.zsh.org/) and [Oh-My-Zsh](https://ohmyz.sh/)
 

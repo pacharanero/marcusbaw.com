@@ -222,6 +222,14 @@ The production build appends a Related section to posts and talks after collecti
   - `<div class="timeline" markdown>` around a Markdown list whose items start with `<time datetime="…">` and a short text, for brief events (the "What happened next" section of *An Open Clinical Terminology?*).
   - `<div class="timeline-sections" markdown>` around a run of dated sections, where each event is a heading with prose under it: the top heading level inside gets the dots, so headings and the page contents are unchanged. Used for histories told year by year (*SAFETY.md*, *NHS Staff WiFi - an overview*) and for posts with more than one dated update (*Royal Colleges 3.0*, *Open Source Is The Only Way For Medicine*, the MagicMouse post). A post with a single "Update" is not a sequence and stays as it is.
 
+### Blog layout checks (R51-R53)
+
+When changing blog styles or upgrading Zensical, check these pages in the built site:
+
+- At 320 and 390 px, the [NHS messaging post](../docs/blog/posts/the-nhs-npfit-messaging-implementation-manual-mim.md) must fit without horizontal scrolling. The whole discussion link should wrap inside the source note.
+- Give each image its original `width` and `height` in the Markdown attribute list. Add `loading="lazy"` only for images below the first screen on phone, tablet and desktop. On the Linux launchers post, check that the first screenshot loads immediately and the text below it stays in place.
+- On the GP computing museum post, check that the previous link's accessible name includes “Wigan & Leigh” even at widths where only the arrow appears.
+
 ## Migration from bawmedical.co.uk
 
 Decision (4 December 2026): the `cv`, `blog` and `marcus-baw` categories move here in full, including the personal items. `services` stays on the forum. `forum-migration.md` lists every topic with its proposed target section and tracks its state.

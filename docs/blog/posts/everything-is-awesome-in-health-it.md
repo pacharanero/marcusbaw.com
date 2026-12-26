@@ -9,7 +9,7 @@ forum_topic: 83
 
 # Everything Is Awesome! in Health IT
 
-> ![Emmet and Wyldstyle, Lego minifigures from The Lego Movie, dancing on a green baseplate](everything-is-awesome-in-health-it/everything-is-awesome.jpg)
+> ![Emmet and Wyldstyle, Lego minifigures from The Lego Movie, dancing on a green baseplate](everything-is-awesome-in-health-it/everything-is-awesome.jpg){ width="1280" height="720" }
 > <small>[**TL;DR:**](https://en.wikipedia.org/wiki/Wikipedia:Too_long;_didn%27t_read) Everything is not Awesome.</small>
 
 If you were at the recent [EHI Live digital health conference/trade-show](http://ehilive.co.uk/), you’d be forgiven for thinking that we are poised at an **unique point in medical history** - within a few years every single disease and affliction will be eradicated by the simple application of the proprietary technology they’re selling, and we as a human race will ascend to the stars on a pillar of unicorn-flavoured glitter.
@@ -33,7 +33,7 @@ As an aside, every one of those stands costs tens of thousands of pounds, by the
 -----
 ## Smart Cards
 
-> ![An NHS Care Records Service smartcard in an Omnikey card reader](everything-is-awesome-in-health-it/phFTiTPZB8ywvDTEBK9KV1Ohxa.jpeg)
+> ![An NHS Care Records Service smartcard in an Omnikey card reader](everything-is-awesome-in-health-it/phFTiTPZB8ywvDTEBK9KV1Ohxa.jpeg){ width="715" height="165" loading="lazy" }
 
 ### The ‘Everything Is Awesome’ version
 All NHS staff have an NHS Smart Card and the problem of staff identity and roles is solved.
@@ -50,7 +50,7 @@ As a locum doctor, although I have my **own** NHS Smart Card, I am often asked t
 -----
 ## A Paperless NHS
 
->![A row of tiny, unreadable thumbnails of scanned documents in a GP clinical system](everything-is-awesome-in-health-it/wbBARaVqXn1IwZNZ7mHQ9MprfL0.png)
+>![A row of tiny, unreadable thumbnails of scanned documents in a GP clinical system](everything-is-awesome-in-health-it/wbBARaVqXn1IwZNZ7mHQ9MprfL0.png){ width="998" height="132" loading="lazy" }
 > <small>Some **reality** - crappy thumbnails of scanned documents in a GP clinical system</small>
 
 ### The ‘Everything Is Awesome’ version

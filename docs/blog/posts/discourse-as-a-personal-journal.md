@@ -9,7 +9,7 @@ forum_topic: 1261
 
 # Discourse as a Personal Journal
 
-![Discourse header showing a private journal category and a topic called Marcus Journal](discourse-as-a-personal-journal/yabtTrX4wCWca67hpWnyUyy6v7T.png)
+![Discourse header showing a private journal category and a topic called Marcus Journal](discourse-as-a-personal-journal/yabtTrX4wCWca67hpWnyUyy6v7T.png){ width="1302" height="372" }
 
 I have a personal Discourse instance which I use for multiple purposes, I recently talked about some tips and tricks for using [Discourse as a Personal Notebook](discourse-as-a-personal-notebook.md). This blog is another instalment in my series of articles describing some more niche uses for Discourse forums.
 
@@ -47,9 +47,9 @@ Make your Journal Topic easily accessible in the left sidebar, by clicking 'More
 * When you put the topic link in the input box you can discard everything before the `/t/` - it only needs to be a *relative* link. 
 * As a little trick, if you add `/10000` on the end, this will link to the 10000th Post in the Topic, which means that **it will always take you to the bottom of the last post**. So the complete relative URL should look like `t/my-journal/1060/10000`
 
-![Customize menu](discourse-as-a-personal-journal/A0HlSQKIh4zL6rtQb1AQAWlYEMG.png)
-![Add an entry](discourse-as-a-personal-journal/weLxEls6UucvyyHbJfJ2uPpZuEi.png)
-![This is what it looks like](discourse-as-a-personal-journal/h5W8Hr08Z2KJZgVL6qEpGbIGJRP.png)
+![Customize menu](discourse-as-a-personal-journal/A0HlSQKIh4zL6rtQb1AQAWlYEMG.png){ width="492" height="684" loading="lazy" }
+![Add an entry](discourse-as-a-personal-journal/weLxEls6UucvyyHbJfJ2uPpZuEi.png){ width="1116" height="722" loading="lazy" }
+![This is what it looks like](discourse-as-a-personal-journal/h5W8Hr08Z2KJZgVL6qEpGbIGJRP.png){ width="460" height="670" loading="lazy" }
 #### If you need to 'backdate' a diary entry
 
 If for example you forget to make your entry one day, you can make a retrospective entry. Sadly it's a bit of a workaround because there's currently no way to change the timestamp of an individual Post **when it's in situ** in a Topic. However, there is a hack for this:

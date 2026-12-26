@@ -9,7 +9,7 @@ forum_topic: 80
 
 # Open Source Is The Only Way For Medicine
 
-![Engraving of four pairs of obstetric forceps](open-source-is-the-only-way-for-medicine/dv5aziplk75qv8anrNI3B8C0ZCE.jpeg)
+![Engraving of four pairs of obstetric forceps](open-source-is-the-only-way-for-medicine/dv5aziplk75qv8anrNI3B8C0ZCE.jpeg){ width="1024" height="771" }
 **The Chamberlen forceps** (image credit: [public domain via Wikipedia](https://en.m.wikipedia.org/wiki/Forceps_in_childbirth#))
 
 I believe that closed-source, proprietary clinical software is fundamentally unethical, going beyond even the pharmaceutical industry in how closed source clinical software subverts the duty to share medical knowledge, and protects intellectual property to the detriment of patients.
@@ -68,7 +68,7 @@ Using closed-source software subverts the scientific process by preventing resea
 
 Medicine nowadays is a relatively conservative profession, deliberately slow to jump onto the latest exciting technological trend, for very good reasons - much of the harms of the latest tech is not immediately apparent, and may take decades to be obvious. After radiation was discovered in the early 20th century, an incredible array of quack cures sprang up - [radium and radon as a general tonic](https://en.wikipedia.org/wiki/History_of_radiation_therapy#Commercialization,_quackery,_and_the_end_of_an_era_(1915%E2%80%931935)), X-rays to treat TB - only for the appalling harms of radiation to become apparent in the decades to come.
 
-![radioactive-toothpaste](open-source-is-the-only-way-for-medicine/lljyBsT4HPt3Qe4bLMGDOJRKAef.jpeg)
+![radioactive-toothpaste](open-source-is-the-only-way-for-medicine/lljyBsT4HPt3Qe4bLMGDOJRKAef.jpeg){ width="364" height="139" loading="lazy" }
 **Radioactive Toothpaste**
 
 In order for the benefits and harms of a new intervention to become apparent it takes careful adherence to the scientific process, repeated studies, replication and extension of existing studies, and most importantly: **complete access to the thing you’re studying. It’s hard to study and understand a ‘black box’.**

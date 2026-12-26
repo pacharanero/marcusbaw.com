@@ -10,7 +10,7 @@ nav_title: "Launchers on Linux in 2017"
 
 # There’s no such thing as a free Launch (or maybe there is)… Launchers on Linux in 2017
 
-![Albert launcher on Linux Mint, listing matches for the search goo](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/zlSEDBd6GoEMCU60j3lnFRNfKBH.png)
+![Albert launcher on Linux Mint, listing matches for the search goo](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/zlSEDBd6GoEMCU60j3lnFRNfKBH.png){ width="828" height="624" }
 The winner - Albert Launcher - on Linux Mint 18.2
 
 > **Confession: I once owned a MacBook Pro.**
@@ -25,13 +25,13 @@ I thought I’d share the results of my hunt for a free launch here. I had some 
 
 > For those not familiar with launchers - a launcher is a text box which pops up when you use a particular key combination (often Ctrl + Space, Alt + Space, anything that is very quick and easy to execute). You can then type into the text box to launch applications, find files, play music, execute shell commands, search the web, and many other activities. **It keeps your hands on the keyboard** and makes it fast and easy to switch tasks, open new browser searches, and accomplish tasks.
 
-![Ulauncher listing LibreOffice applications for the search li](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/9LtaUYjNhMTPyK3VsAkMuyAEHKz.png)
+![Ulauncher listing LibreOffice applications for the search li](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/9LtaUYjNhMTPyK3VsAkMuyAEHKz.png){ width="719" height="399" loading="lazy" }
 A launcher (in this case [uLauncher](http://ulauncher.io/))
 
 Here’s my run-through of the available options for cross-platform launchers on Ubuntu Linux. Your mileage may vary, and your comments are welcome.
 
 ## [Synapse](https://launchpad.net/synapse-project)
-![Synapse launcher's search box on a purple desktop](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/fSQBECZpx3GxzzPifOt9wIwgpKx.png)
+![Synapse launcher's search box on a purple desktop](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/fSQBECZpx3GxzzPifOt9wIwgpKx.png){ width="823" height="591" loading="lazy" }
 **Synapse launcher**
 
 * For a long time this is what I used for my own system, I have since then ‘auditioned’ every launcher on this list that I could get to work. Synapse remains a solid and great launcher.
@@ -40,7 +40,7 @@ Here’s my run-through of the available options for cross-platform launchers on
 * **Suitability for NHoS:** Moderate-High
 
 ## [Zazu](http://zazuapp.org/)
-![Zazu launcher listing Photoshop, Photos and Photo Booth for the search photo](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/rIQLVuD0eWRPerJkKCxg8DhX6C9.png)
+![Zazu launcher listing Photoshop, Photos and Photo Booth for the search photo](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/rIQLVuD0eWRPerJkKCxg8DhX6C9.png){ width="806" height="360" loading="lazy" }
 **Zazu** - a self-confessed Alfred clone, but beautifully done, cross-platform, and incredibly extensible.
 
 * **Zazu** is a relatively new entrant, being based on based on the [Electron](https://electron.atom.io/) cross-platform native application framework and is written in Javascript/HTML/CSS. Named after the Rowan Atkinson character from the Lion King, apparently.
@@ -51,7 +51,7 @@ Here’s my run-through of the available options for cross-platform launchers on
 * **Suitability for NHoS:** High
 
 ## [Albert](https://albertlauncher.github.io/)
-![Albert launcher on Linux listing applications that match au](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/pgZ4oJQViWsAFndequ5nojSQ0Cu.png)
+![Albert launcher on Linux listing applications that match au](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/pgZ4oJQViWsAFndequ5nojSQ0Cu.png){ width="706" height="439" loading="lazy" }
 **Albert on Linux**
 
 * **Language:** C++, Qt5
@@ -61,7 +61,7 @@ Here’s my run-through of the available options for cross-platform launchers on
 * **Suitability for NHoS:** **It’s what we’re going with!**
 
 ## [Ulauncher](http://ulauncher.io/)
-![Ulauncher browsing the folders under /var/](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/xuiA5Gn34Ov9YXgCjo52xDFViOb.png)
+![Ulauncher browsing the folders under /var/](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/xuiA5Gn34Ov9YXgCjo52xDFViOb.png){ width="762" height="440" loading="lazy" }
 **Ulauncher on Linux**
 
 * **Language:** Python
@@ -70,7 +70,7 @@ Here’s my run-through of the available options for cross-platform launchers on
 * **Suitability for NHoS:** Moderate
 
 ## [Unity Dash](https://help.ubuntu.com/stable/ubuntu-help/unity-dash-intro.html)
-![Ubuntu's Unity Dash showing recently used and installed applications](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/1fPoIa3dIqC8S69iL7qnkiPJZvu.png)
+![Ubuntu's Unity Dash showing recently used and installed applications](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/1fPoIa3dIqC8S69iL7qnkiPJZvu.png){ width="1090" height="718" loading="lazy" }
 **Unity Dash on Ubuntu**
 
 * **Pro** : Looks nice, works very well with Unity I’m told
@@ -79,7 +79,7 @@ Here’s my run-through of the available options for cross-platform launchers on
 * **License:** GNU GPL v3 (I’m presuming - same as Ubuntu)
 
 ## [Kupfer](https://kupferlauncher.github.io/)
-![Kupfer launcher with Shotwell selected and the action Launch](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/6tU5O8NVdcIgz1Joy1dilf9MLD0.png)
+![Kupfer launcher with Shotwell selected and the action Launch](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/6tU5O8NVdcIgz1Joy1dilf9MLD0.png){ width="766" height="350" loading="lazy" }
 **Kupfer launcher**
 
 * **Language:** Python
@@ -89,7 +89,7 @@ Here’s my run-through of the available options for cross-platform launchers on
 * **License:** GNU GPL v3
 
 ## [Gnome Do](http://do.cooperteam.net/)
-![Gnome Do launcher showing Firefox on an Ubuntu desktop](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/oO7EcJRXJ1NmRnIKuKdDTjNEkLP.png)
+![Gnome Do launcher showing Firefox on an Ubuntu desktop](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/oO7EcJRXJ1NmRnIKuKdDTjNEkLP.png){ width="1000" height="597" loading="lazy" }
 **Gnome Do on Ubuntu**
 * **Pro** : Well, the screenshots look nice…
 * **Con** : It’s a dead project, [no recent updates on Launchpad](https://launchpad.net/~do-core/+archive/ubuntu/ppa) since ~2009
@@ -97,7 +97,7 @@ Here’s my run-through of the available options for cross-platform launchers on
 * **License:** GNU GPL v3
 
 ## [Launchy](https://www.launchy.net/)
-![Launchy listing matches for c, with the code folder selected](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/zu4tnRnf78LoGCs99ev81caOPii.png)
+![Launchy listing matches for c, with the code folder selected](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/zu4tnRnf78LoGCs99ev81caOPii.png){ width="394" height="304" loading="lazy" }
 **Launchy on Linux Mint 18 using default theme.**
 
 * **Pro** : Nice launcher, cross platform, fast enough.
@@ -106,7 +106,7 @@ Here’s my run-through of the available options for cross-platform launchers on
 * **License:** GNU GPLv2
 
 ## [Dext](https://github.com/vutran/dext)
-![Dext launcher converting 10 miles to km: 16.09344 km](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/dext.webp)
+![Dext launcher converting 10 miles to km: 16.09344 km](there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/dext.webp){ width="480" height="466" loading="lazy" }
 * **Dext** is another cross-platform launcher app that is powered by the [Electron](https://electron.atom.io/) platform (Chromium browser + node.js). There are quite a few of these now and I don’t really have time to review them all here.
 * **Language:** Javascript
 * **Pro** : Visually great, lots of plugins and has its own CLI package manager for adding plugins. Lovely GIF animation of it in use is really illustrative to people who haven’t used a launcher.

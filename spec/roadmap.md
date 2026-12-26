@@ -11,9 +11,6 @@ Legend: [~] in progress, [ ] not started. Remove closed items and keep their his
 
 ## Site and GitHub profile
 
-- [ ] **R51 - Mobile discussion links.** Allow long source buttons to wrap within their containing note. On the [NHS messaging post](../docs/blog/posts/the-nhs-npfit-messaging-implementation-manual-mim.md), the button expands a 390 px viewport to 512 px. Check the archive at 320 and 390 px.
-- [ ] **R52 - Blog image loading.** Reserve space for screenshots and lazy-load those below the fold. On [Linux launchers](https://marcusbaw.com/blog/2017/11/14/there-s-no-such-thing-as-a-free-launch-or-maybe-there-is-launchers-on-linux-in-2017/), a Chromium experiment reduced initial PNG transfer from 1.70 MB to 0.54 MB and layout shift from 0.192 to 0.013. Check first-screen images still load promptly and keep full-size originals available.
-- [ ] **R53 - Footer link names.** The previous link on [the GP computing museum post](https://marcusbaw.com/blog/2012/11/19/an-internet-museum-of-general-practice-computing/) double-escapes the ampersand in “Wigan & Leigh”. Check Zensical’s footer template and verify accessible names against visible link text across posts.
 - [~] **R37 - GitHub profile.** Set the website to `https://marcusbaw.com` in [profile settings](https://github.com/settings/profile). The CLI login lacks the `user` scope.
 - [ ] **HS-6 - Directory name.** Rename the local checkout from `marcusbaw.com-website` to `marcusbaw.com` to match the repository.
 - [~] **HS-7 - Social preview.** Marcus to upload `design/social-preview.png` (1200 × 630) under the GitHub repository's Settings, Social preview. Check the shared link shows the branded card.

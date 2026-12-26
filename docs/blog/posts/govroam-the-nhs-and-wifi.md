@@ -9,7 +9,7 @@ forum_topic: 47
 
 # Govroam, the NHS, and WiFi
 
-> ![Me, presenting this talk at EHI Live in about 2013](govroam-the-nhs-and-wifi/nKb1j3v3JDu4jvlVjqk022nZ5OT.jpeg)
+> ![Me, presenting this talk at EHI Live in about 2013](govroam-the-nhs-and-wifi/nKb1j3v3JDu4jvlVjqk022nZ5OT.jpeg){ width="1633" height="874" }
 > <small>Originally published as a guest blog for JISC Govroam <https://govroam.jiscinvolve.org/wp/2017/03/govroam-the-nhs-and-wifi/></small>
 
 Hi, I’m [Dr Marcus Baw](http://www.bawmedical.co.uk/) and I’m a locum (freelance) GP and Emergency Physician in the North West of England. I’m also a health tech specialist, and a [programmer](http://www.github.com/pacharanero). Being a locum means I work in a number of different NHS settings, which makes for very varied day-to-day work. It means I get to experience a wide range of NHS organisations and see how they vary in terms of their [lack of] provision of WiFi for staff.

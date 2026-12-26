@@ -23,6 +23,32 @@ loader.exec_module(performance)
 
 
 class Discovery(unittest.TestCase):
+    def test_blog_images_and_footer(self):
+        for row in json.loads((SITE / "content.json").read_text()):
+            if row["type"] != "post":
+                continue
+            route = row["url"].removeprefix(BASE)
+            with self.subTest(route=route):
+                html = (SITE / route / "index.html").read_text()
+                page = BeautifulSoup(html[html.index("<article "):], "html.parser")
+                images = page.select("article img")
+                for image in images:
+                    for dimension in ("width", "height"):
+                        self.assertGreater(int(image[dimension]), 0, image["src"])
+                if "launchers-on-linux" in route:
+                    self.assertGreater(len(images), 1)
+                    self.assertEqual(images[0].get("loading", "eager"), "eager")
+                    for image in images[1:]:
+                        self.assertEqual(image.get("loading"), "lazy")
+
+                links = page.select(".md-footer__link")
+                self.assertTrue(links)
+                for link in links:
+                    title = link.select_one(".md-footer__title")
+                    self.assertEqual(link["aria-labelledby"], title["id"])
+                    self.assertEqual(len(page.find_all(id=title["id"])), 1)
+                    self.assertNotIn("&amp;", title.get_text())
+
     def test_related_navigation(self):
         pages = json.loads((SITE / "content.json").read_text())
         public = {row["url"].removeprefix(BASE): row for row in pages}

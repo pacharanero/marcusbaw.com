@@ -19,6 +19,6 @@ WiFi access we believe to be essential for development of new ways of working, o
 
 *The full results with free-text comments, and the raw data, are no longer published: they include workplace postcodes that, with job roles, could identify respondents.*
 
-![Map of the UK with a pie chart for each NHS region showing how many respondents had WiFi access at work: most answered no, London had the largest share answering yes](may-2013-national-nhs-wifi-survey/nhs-wifi-survey-2013-map.png)
+![Map of the UK with a pie chart for each NHS region showing how many respondents had WiFi access at work: most answered no, London had the largest share answering yes](may-2013-national-nhs-wifi-survey/nhs-wifi-survey-2013-map.png){ width="1650" height="1650" }
 
 [Original document detailing the questions being asked in the survey](may-2013-national-nhs-wifi-survey/nhs-wifi-survey-2013-questions.pdf) (this document was jointly created by [Anne-Marie Cunningham](http://twitter.com/amcunningham), myself, and others from the NHS Hack Day community)

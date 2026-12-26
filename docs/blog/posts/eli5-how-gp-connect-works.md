@@ -15,7 +15,7 @@ I couldn't find any good introductory articles for the beginner on how to query 
 
 <!-- more -->
 
-![Whiteboard sketch of a GP Connect consumer querying the PDS and SDS before contacting a GP system through the Spine Security Proxy](eli5-how-gp-connect-works/gp-connect.webp)
+![Whiteboard sketch of a GP Connect consumer querying the PDS and SDS before contacting a GP system through the Spine Security Proxy](eli5-how-gp-connect-works/gp-connect.webp){ width="820" height="461" }
 
 ## 1) Spine Personal Demographics Service (PDS)
 

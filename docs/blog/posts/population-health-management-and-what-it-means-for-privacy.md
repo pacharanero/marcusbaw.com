@@ -10,7 +10,7 @@ nav_title: "Population health management and privacy"
 
 # "Population Health Management" and what it means for Privacy
 
-![Screengrab from a blog released by NHS England in 2022](population-health-management-and-what-it-means-for-privacy/vg0vvEsCwJTZ2XPCtdvGWek4caR.png)
+![Screengrab from a blog released by NHS England in 2022](population-health-management-and-what-it-means-for-privacy/vg0vvEsCwJTZ2XPCtdvGWek4caR.png){ width="1543" height="612" }
 
 ---
 

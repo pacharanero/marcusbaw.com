@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: CC-BY-SA-4.0
 #
 # Zensical bundles all the plugins enabled in mkdocs.yml.
-zensical==0.1.6
+zensical==0.1.7
 # Read public page metadata and convert the rendered article to Markdown.
 PyYAML==6.0.5
 beautifulsoup4==4.15.0

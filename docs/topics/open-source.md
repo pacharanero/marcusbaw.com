@@ -21,6 +21,6 @@ The [NHSbuntu and NHoS timeline](../projects/index.md#nhsbuntu-and-nhos) follows
 The [RCPCH Incubator](../projects/index.md#rcpch-incubator) took a different approach, building components that other systems can use.
 
 - [RCPCH incubator: a new model for building open, sustainable digital health](../publications/index.md#journal-articles) (*Archives of Disease in Childhood*, 2026)
-- [Do we need an Open Health Technology Foundation?](../blog/posts/do-we-need-an-open-health-technology-foundation.md) (July 2026) and [the resulting foundation](../projects/index.md#open-health-technology-foundation)
+- [Do we need an Open Health Technology Foundation?](../blog/posts/do-we-need-an-open-health-technology-foundation.md) (July 2026) and [the resulting foundation](../projects/open-health-technology-foundation.md)
 
 See also [growth charts and child health](child-health.md) and [clinical safety](clinical-safety.md).

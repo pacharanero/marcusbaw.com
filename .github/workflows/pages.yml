@@ -29,7 +29,9 @@ on:
       - "mkdocs.yml"
       - "requirements.txt"
       - "s/build"
+      - "s/archive.py"
       - "s/discovery.py"
+      - "s/related.py"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 

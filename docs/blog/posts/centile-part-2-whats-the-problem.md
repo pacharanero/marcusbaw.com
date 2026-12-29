@@ -18,7 +18,7 @@ Paper charts for growth are increasingly incompatible with modern digital workfl
 
 <aside class="source-note" markdown>
 
-From the archive, May 2016. This describes clinical software and data access at the time, before the [RCPCH Digital Growth Charts project](../../projects/index.md#rcpch-digital-growth-charts).
+From the archive, May 2016. This describes clinical software and data access at the time, before the [RCPCH Digital Growth Charts project](../../projects/rcpch-digital-growth-charts.md).
 
 </aside>
 

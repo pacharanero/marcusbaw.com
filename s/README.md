@@ -37,6 +37,10 @@ Regenerate the year pages, the Presentations list and the Presentations nav from
 
 For a talk with public slides, add [selected slide text](../spec/site.md#searchable-slide-text-r49) to the talk page. To inspect a cleared PDF locally, run `pdftotext -f 6 -l 6 docs/presentations/2025/lets-talk-digital-clinical-safety.pdf -` (Poppler). Replace both numbers with the PDF page you want. Compare against the visible slide before adding a line such as `- [PDF p. 6](lets-talk-digital-clinical-safety.pdf#page=6): DCB0129 and DCB0160 (HSCA 2012)` under `## Slide text`. Recheck page links whenever a deck changes. After `s/build --strict`, run `.venv/bin/python s/test-discovery.py` to verify search and Markdown.
 
+## `s/timeline.py`
+
+Both `s/sync-blog` and `s/sync-talks` regenerate `docs/timeline.md`. Run either after editing milestones in `data/timeline.yml`. Commit the generated page with the change. Both commands check it with `--check`.
+
 ## `s/sync-youtube`
 
 Keep the YouTube pages (`docs/youtube/`) in step with the Everything Digital Health channel.

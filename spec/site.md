@@ -43,10 +43,11 @@ Top-level tabs are organised by content type. Years appear in the sidebar inside
 | --- | --- | --- |
 | Home | `/` | Yes |
 | CV | `/cv/` | Yes |
+| Timeline | `/timeline/` | Under CV. Combine selected public milestones with all published posts and talks, oldest first. Preserve date precision and link to the sources. |
 | Presentations | `/presentations/` | Yes, 2026 only |
 | Media | `/media/` | Later: appearances (podcasts, webinars, panel debates, broadcast interviews) and press (articles that quote or cover Marcus) |
 | Blog | `/blog/` | Yes, two migrated Hugo posts; the 40 forum posts follow (R30) |
-| Projects | `/projects/` | Yes (R21) |
+| Projects | `/projects/` | Yes (R21). Keep existing heading anchors when adding a dedicated project page. |
 | Publications | `/publications/` | Yes (R22) |
 | YouTube | `/youtube/`, `/youtube/topics/` | Yes (R39): every Everything Digital Health episode |
 | Making | `/making/`, `/making/wood-wash/` | Yes (R32): Instructables builds as photo cards, and Wood Wash as its own page |
@@ -148,7 +149,7 @@ Decision (Q1, Q2 and Q3, 4 December 2026):
 - Every current talk has a short URL at the top level, such as `marcusbaw.com/pews`, created with the `redirects` plugin. Older talks get one only if they need it.
 - A short URL opens the deck directly, because it is what the AV desk and the audience type. Where the deck repo is Marcus's own, its final slide links to the talk page.
 - GitHub Pages cannot issue server-side redirects, so these are HTML pages that redirect in the browser. Test them in an ordinary browser before relying on them at an event.
-- Reserved top-level names that a short URL must never use: `cv`, `blog`, `presentations`, `projects`, `publications`, `media`, `making`, `music`, `recipes`, `tags`, `topics`, `youtube`, `assets`, `search`, `stylesheets`, `feed_rss_created.xml`, `feed_rss_updated.xml`, `feed_json_created.json`, `feed_json_updated.json`, `rss.xsl`, `search.json`, `sitemap.xml`, `robots.txt`, `llms.txt`, `index.md`, `content.json`, `redirect.json`, `404.html`, `CNAME`, and the old Hugo paths that now redirect: `about`, `archive`, `posts`, `_posts`, `categories`, `series`, `page`. Add any new top-level path here when it is created.
+- Reserved top-level names that a short URL must never use: `cv`, `timeline`, `blog`, `presentations`, `projects`, `publications`, `media`, `making`, `music`, `recipes`, `tags`, `topics`, `youtube`, `assets`, `search`, `stylesheets`, `feed_rss_created.xml`, `feed_rss_updated.xml`, `feed_json_created.json`, `feed_json_updated.json`, `rss.xsl`, `search.json`, `sitemap.xml`, `robots.txt`, `llms.txt`, `index.md`, `content.json`, `redirect.json`, `404.html`, `CNAME`, and the old Hugo paths that now redirect: `about`, `archive`, `posts`, `_posts`, `categories`, `series`, `page`. Add any new top-level path here when it is created.
 - Short URLs in use: `pews` (PCHT 2026).
 
 ### Rejected alternative: user-site custom domain

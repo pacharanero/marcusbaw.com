@@ -15,6 +15,7 @@ import yaml
 from bs4 import BeautifulSoup, Comment, SoupStrainer
 from markdownify import MarkdownConverter
 
+from archive import sources
 from related import add_navigation
 
 SITE = Path("site")
@@ -26,22 +27,6 @@ WEBSITE = {"@id": BASE + "#website"}
 LICENCE = "https://creativecommons.org/licenses/by-sa/4.0/"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 CONVERTER = MarkdownConverter(heading_style="ATX", bullets="-", escape_underscores=False)
-
-
-def sources():
-    """Map published routes to source files. Only selected fields may leave this module."""
-    for path in Path("docs").rglob("*.md"):
-        front = re.match(r"---\n(.*?)\n---\n", path.read_text(), re.DOTALL)
-        meta = (yaml.safe_load(front[1]) or {}) if front else {}
-        if meta.get("draft") or meta.get("private"):
-            continue
-        route = path.relative_to("docs").with_suffix("")
-        if route.parts[:2] == ("blog", "posts"):
-            date = meta["date"]
-            route = Path(f"blog/{date:%Y/%m/%d}", meta.get("slug", path.stem))
-        elif route.name == "index":
-            route = route.parent
-        yield (route.as_posix() + "/" if route.parts else ""), (path, meta)
 
 
 def revisions():
@@ -75,11 +60,13 @@ def catalogue(route, body):
             "rcpch-audit-engine-and-epilepsy12-platform",
             "google-groups-to-discourse-importer",
         }
+        links = {a["href"] for a in body.select("a[href]")}
         for heading in body.select("h3[id]"):
+            detail = BASE + route + heading["id"] + "/"
             item = {
                 "@type": "Thing",
                 "name": heading.get_text(strip=True),
-                "url": BASE + route + "#" + heading["id"],
+                "url": detail if detail in links else BASE + route + "#" + heading["id"],
             }
             if heading["id"] in software:
                 repo = heading.find_next_sibling("p").select_one('a[href^="https://github.com/"]')
@@ -187,6 +174,7 @@ def graph(record, meta):
         for prefix, name in (
             ("blog/", "Blog"),
             ("presentations/", "Presentations"),
+            ("projects/", "Projects"),
             ("topics/", "Topics"),
             ("making/", "Making"),
             ("youtube/", "YouTube"),
@@ -384,6 +372,7 @@ def main():
     for route in (
         "",
         "cv/",
+        "timeline/",
         "projects/",
         "publications/",
         "presentations/",

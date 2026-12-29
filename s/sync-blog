@@ -81,7 +81,10 @@ def expected():
 
 
 def main():
+    import timeline
+
     new = expected()
+    timeline.sync(check="--check" in sys.argv[1:])
     if MKDOCS.read_text() == new:
         print("blog nav is up to date")
         return

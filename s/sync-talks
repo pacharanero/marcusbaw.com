@@ -136,6 +136,8 @@ def expected_files(data):
 
 
 def main():
+    import timeline
+
     check = "--check" in sys.argv[1:]
     stale = []
     for path, content in expected_files(talks()).items():
@@ -147,6 +149,7 @@ def main():
     if check and stale:
         print("Out of date; run s/sync-talks:", *stale, sep="\n  ", file=sys.stderr)
         sys.exit(1)
+    timeline.sync(check)
     print(("updated: " + ", ".join(map(str, stale))) if stale else "talk lists and nav are up to date")
 
 

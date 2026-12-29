@@ -17,7 +17,7 @@ Plotting a child's height on paper takes a pencil and a chart. What does a clini
 
 - [Why we chose Python for the RCPCH Digital Growth Charts project](../blog/posts/why-we-chose-python-for-the-rcpch-digital-growth-charts-project.md) (2021)
 - [RCPCH Digital Growth Charts API](../presentations/2023/rcpch-dgc-bcs-phcsg-conference.md) (BCS Primary Health Care Specialist Group, 2023)
-- [Growth chart software and documentation](../projects/index.md#rcpch-digital-growth-charts)
+- [Growth chart software and documentation](../projects/rcpch-digital-growth-charts.md)
 - [The RCPCH Incubator paper](../publications/index.md#journal-articles) (*Archives of Disease in Childhood*, 2026)
 
 ## Paediatric early warning systems

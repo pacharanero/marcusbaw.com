@@ -28,7 +28,7 @@ My initial sketch of the idea would be to set it up as a UK CIC (Community Inter
 
 </div>
 
-[Open Health Technology Foundation](../../projects/index.md#open-health-technology-foundation)
+[Open Health Technology Foundation](../../projects/open-health-technology-foundation.md)
 
 <aside class="source-note" markdown>
 

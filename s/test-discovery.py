@@ -11,9 +11,11 @@ from importlib.machinery import SourceFileLoader
 from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
 from unittest.mock import patch
+from urllib.parse import urljoin
 from xml.etree import ElementTree
 
 import discovery
+import timeline
 from bs4 import BeautifulSoup, SoupStrainer
 from discovery import BASE, SITE
 
@@ -23,6 +25,35 @@ loader.exec_module(performance)
 
 
 class Discovery(unittest.TestCase):
+    def test_archive_indexes(self):
+        pages = json.loads((SITE / "content.json").read_text())
+        for section in ("projects", "topics"):
+            index = BASE + section + "/"
+            children = {p["url"] for p in pages if p["url"].startswith(index) and p["url"] != index}
+            html = (SITE / section / "index.html").read_text()
+            body = BeautifulSoup(html, "html.parser", parse_only=SoupStrainer("article"))
+            links = {urljoin(index, a["href"]) for a in body.select("a[href]")}
+            self.assertFalse(children - links, children - links)
+            if section == "projects":
+                catalogue = next(p["items"] for p in pages if p["url"] == index)
+                self.assertTrue(children <= {item["url"] for item in catalogue})
+                for url in children:
+                    self.assertIsNotNone(body.find(id=url.rstrip("/").split("/")[-1]), url)
+
+    def test_timeline(self):
+        self.assertEqual(timeline.OUTPUT.read_text(), timeline.render(), "Run python s/timeline.py")
+        html = (SITE / "timeline/index.html").read_text()
+        page = BeautifulSoup(html, "html.parser", parse_only=SoupStrainer("article"))
+        dates = [t["datetime"] for t in page.select(".timeline time")]
+        self.assertEqual(dates, sorted(dates))
+        self.assertIn("2015-09", dates)
+        self.assertIn("2003", dates)
+        links = [urljoin(BASE + "timeline/", a["href"]) for a in page.select(".timeline a")]
+        records = json.loads((SITE / "content.json").read_text())
+        for row in records:
+            if row["type"] in ("post", "presentation"):
+                self.assertEqual(links.count(row["url"]), 1, row["url"])
+
     def test_blog_images_and_footer(self):
         for row in json.loads((SITE / "content.json").read_text()):
             if row["type"] != "post":

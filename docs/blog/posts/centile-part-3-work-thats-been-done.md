@@ -18,7 +18,7 @@ It's about a year since my last article about child health and centile calculati
 
 <aside class="source-note" markdown>
 
-From the archive, May 2017. This is an excerpt about the projects and integrations available at the time. For the later work, see [RCPCH Digital Growth Charts](../../projects/index.md#rcpch-digital-growth-charts).
+From the archive, May 2017. This is an excerpt about the projects and integrations available at the time. For the later work, see [RCPCH Digital Growth Charts](../../projects/rcpch-digital-growth-charts.md).
 
 </aside>
 

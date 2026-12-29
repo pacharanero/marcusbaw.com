@@ -47,7 +47,7 @@ intro:
 - **[Koloki Ltd](https://koloki.co/)**: founder and director. Digital health consultancy and managed Discourse community platforms.
 - **[Baw Medical Ltd](https://bawmedical.co.uk/)**: my consultancy company.
 
-More detail is in my [CV](cv/index.md).
+See my [CV](cv/index.md) or follow the [timeline of my work](timeline.md) from clinical practice to open-source software.
 
 ## Elsewhere
 

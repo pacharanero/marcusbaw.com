@@ -60,7 +60,7 @@ I make videos about NHS technology and digital health reform on [Everything Digi
   "It is always pleasing to see the NHS make greater use of open source software."
 - [Forth Valley goes live with RCPCH GrowthAPI, Morse EPR integration](https://www.digitalhealth.net/2024/02/forth-valley-goes-live-with-rcpch-growthapi-morse-epr-integration/)
   <span class="talk-meta">February 2024 · Digital Health News</span>
-  An NHS board puts the [RCPCH Digital Growth Charts](../projects/index.md#rcpch-digital-growth-charts) API into its electronic patient record.
+  An NHS board puts the [RCPCH Digital Growth Charts](../projects/rcpch-digital-growth-charts.md) API into its electronic patient record.
 - [Concerns over new laws that could end use of WhatsApp in the NHS](https://medicalxpress.com/news/2024-01-laws-whatsapp-nhs.html)
   <span class="talk-meta">January 2024 · Medical Xpress</span>
   If WhatsApp were to disappear, "we'd have an NHS-wide problem immediately"; an NHS-approved, end-to-end encrypted app would have avoided it. See also [Reasons not to use WhatsApp for professional purposes](../blog/posts/reasons-not-to-use-whatsapp-for-professional-purposes.md).
@@ -111,7 +111,7 @@ I make videos about NHS technology and digital health reform on [Everything Digi
   A feature on clinicians who write software, for which I was interviewed.
 - [NHS Hack Day presses for free wi-fi](https://www.digitalhealth.net/2013/04/nhs-hack-day-presses-for-free-wi-fi/)
   <span class="talk-meta">April 2013 · eHealth Insider</span>
-  First results of the [NHS staff WiFi survey](../projects/index.md#nhs-staff-wifi-survey) I set up with the NHS Hack Day community.
+  First results of the [NHS staff WiFi survey](../projects/nhs-staff-wifi-survey.md) I set up with the NHS Hack Day community.
 - [Open source GP project takes off](https://www.openhealthnews.com/news-clipping/2012-10-18/open-source-gp-project-takes-uk)
   <span class="talk-meta">October 2012 · eHealth Insider (copy at Open Health News)</span>
   An interview about [openGPSoC](../projects/index.md#opengpsoc).

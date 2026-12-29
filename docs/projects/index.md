@@ -5,7 +5,7 @@ description: Software, standards and communities that Marcus Baw has started or 
 
 # Projects
 
-Software, standards and communities I have started or worked on. Talks about a project are linked from it; the full list is under [Presentations](../presentations/index.md).
+Software, standards and communities I have started or worked on. Follow the [timeline](../timeline.md) to see projects alongside my clinical work, writing and talks.
 
 ## Now
 
@@ -15,7 +15,7 @@ Founder and director, 2026 to now · [openhealthtechnology.org](https://openheal
 
 A neutral, long-term home for open-source health technology. Its projects include Digital PEWS, the `nhs-number` Python package, `clincalc` and Open Clinical Terminology.
 
-[Do we need an Open Health Technology Foundation?](../blog/posts/do-we-need-an-open-health-technology-foundation.md) (July 2026)
+[From the original proposal to the Foundation](open-health-technology-foundation.md)
 
 ### Digital PEWS
 
@@ -31,22 +31,7 @@ Initiated in 2020; developer and Clinical Safety Officer · [growth.rcpch.ac.uk]
 
 An open-source API that returns accurate child growth centiles and related calculations, so clinical systems can plot children's growth without each supplier implementing the statistics separately.
 
-Talks: [HTN Now](../presentations/2020/htn-now-digital-child-growth.md) (2020), [HETT](../presentations/2021/hett-dgc-rc3-ositowfm.md) (2021), [BCS PHCSG conference](../presentations/2023/rcpch-dgc-bcs-phcsg-conference.md) (2023). It grew out of earlier work: [Centiles: a problem too small to bother with](../presentations/2014/nhsopensource-centiles.md) (2014) and the [clinical calculation API](../presentations/2015/clinical-calculator-nhs-expo-2015.md) (2015).
-
-Earlier writing on centiles:
-
-<div class="timeline" markdown>
-
-- <time datetime="2014-05-09">9 May 2014</time>
-  [Child health centiles… doing them in code part 1](../blog/posts/child-health-centiles-doing-them-in-code-part-1.md)
-
-- <time datetime="2016-05-17">17 May 2016</time>
-  [Part 1: What Are Centiles?](../blog/posts/centile-part-1-what-are-centiles.md) and [Part 2: What's the Problem?](../blog/posts/centile-part-2-whats-the-problem.md)
-
-- <time datetime="2017-05-10">10 May 2017</time>
-  [Part 3: Work That's Been Done](../blog/posts/centile-part-3-work-thats-been-done.md)
-
-</div>
+[From the first centile calculations to the RCPCH API](rcpch-digital-growth-charts.md)
 
 ### RCPCH Incubator
 
@@ -151,7 +136,7 @@ Talks: [Red Hat, Bristol](../presentations/2017/nhsbuntu-redhat-bristol.md), [Su
 
 A national survey in which NHS clinicians rated the usability of the clinical systems they use, using the System Usability Scale plus five questions written for clinical software.
 
-Talks: [CCIO Summer School](../presentations/2015/ccio-summer-school.md) (2015), [EHI Live](../presentations/2015/csus-ehi-live-2015.md) (2015), [results webinar](../presentations/2016/csus-results-webinar.md) (2016), [Introduction to clinical usability](../presentations/2016/ehilive-clinical-usability.md) (2016)
+[The five questions, survey results and workshops](clinical-software-usability-survey.md)
 
 ### NHS staff WiFi survey
 
@@ -159,7 +144,7 @@ Talks: [CCIO Summer School](../presentations/2015/ccio-summer-school.md) (2015),
 
 National surveys of WiFi access for NHS staff, which showed how patchy access was: where WiFi was present, clinicians assumed everyone had it, and where it was absent, they assumed nobody did.
 
-Talks: [#nhswifi2014](../presentations/2014/ehilive-nhswifi.md) (EHI Live, 2014), [#nhswifi2015](../presentations/2015/nhswifi2015.md) (2015)
+[The regional map, results and talks](nhs-staff-wifi-survey.md)
 
 ### NHS Hack Day Manchester
 
